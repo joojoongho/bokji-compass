@@ -1,10 +1,10 @@
 {
   "schemaVersion": "0.3",
-  "generatedAt": "2026-11-30T19:42:59.502576+00:00",
+  "generatedAt": "2026-12-07T20:04:05.613377+00:00",
   "status": "official_snapshot",
   "coverage": "정부24 공공서비스 API 조회 결과 (실제 전체 포괄성 미검증)",
-  "expectedTotal": 10895,
-  "count": 10895,
+  "expectedTotal": 10892,
+  "count": 10892,
   "sourceUrl": "https://www.data.go.kr/data/15113968/openapi.do",
   "items": [
     {
@@ -2076,7 +2076,7 @@
       "apply": "기타 온라인신청||직접입력",
       "deadline": "상시신청",
       "type": "서비스(돌봄)",
-      "modifiedAt": "20261103161401",
+      "modifiedAt": "20261207104713",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2189824&bnefType=all&svcId=134200005050",
       "source": "행정안전부 공공서비스(혜택) 정보",
       "eligibilityStatus": "unverified"
@@ -4150,7 +4150,7 @@
       "apply": "방문신청",
       "deadline": "연중",
       "type": "문화/여가지원||현금(감면)",
-      "modifiedAt": "20261111145544",
+      "modifiedAt": "20261203185605",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=510252&bnefType=all&svcId=140000000171",
       "source": "행정안전부 공공서비스(혜택) 정보",
       "eligibilityStatus": "unverified"
@@ -11069,7 +11069,7 @@
       "apply": "정부24온라인신청||신청불필요",
       "deadline": "2026.10.01~2026.10.30",
       "type": "현금",
-      "modifiedAt": "20261127181139",
+      "modifiedAt": "20261207170644",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=808591&bnefType=all&svcId=174100000034",
       "source": "행정안전부 공공서비스(혜택) 정보",
       "eligibilityStatus": "unverified"
@@ -11545,7 +11545,7 @@
       "apply": "방문신청||직접입력",
       "deadline": "상시신청",
       "type": "기타(교육)||현금",
-      "modifiedAt": "20261127160514",
+      "modifiedAt": "20261130163154",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2186021&bnefType=all&svcId=183000000024",
       "source": "행정안전부 공공서비스(혜택) 정보",
       "eligibilityStatus": "unverified"
@@ -13931,6 +13931,23 @@
       "eligibilityStatus": "unverified"
     },
     {
+      "id": "gov24:304000000108",
+      "name": "첫돌(출산)축하금 지원",
+      "provider": "서울특별시 광진구",
+      "providerType": "시군구",
+      "category": "임신·출산",
+      "audience": "2025. 1. 1.이후 출생아로 출생일 포함하여 지원일까지 계속하여 동일세대로 광진구 거주하고 있는 부모 또는 보호자",
+      "criteria": "",
+      "benefit": "첫돌축하금 지원\r\n지원연령 : 2025. 1. 1.이후 출생아\r\n지원대상 : 출생일 포함하여 지원일까지 계속하여 동일세대로 광진구에 거주하고 있는 부모 또는 보호자\r\n신청방법 : 출생일 기준 1년 경과 후 6개월 이내 동주민센터 방문 접수\r\n지원내용 : 첫째 둘째 셋째 100만원/넷째 200만원/다섯째 이상 300만원 ※지급형태: 광진사랑상품권",
+      "apply": "정부24온라인신청||방문신청",
+      "deadline": "출생일 기준 1년 경과 후 6개월 이내",
+      "type": "이용권",
+      "modifiedAt": "20261204003000",
+      "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1001591&bnefType=all&svcId=304000000108",
+      "source": "행정안전부 공공서비스(혜택) 정보",
+      "eligibilityStatus": "unverified"
+    },
+    {
       "id": "gov24:304000000109",
       "name": "입양축하금 지원(구비)",
       "provider": "서울특별시 광진구",
@@ -14843,7 +14860,7 @@
       "apply": "방문신청",
       "deadline": "상시신청",
       "type": "기타",
-      "modifiedAt": "20261110134050",
+      "modifiedAt": "20261207174359",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=808089&bnefType=all&svcId=304000000196",
       "source": "행정안전부 공공서비스(혜택) 정보",
       "eligibilityStatus": "unverified"
@@ -14860,7 +14877,7 @@
       "apply": "방문신청",
       "deadline": "상시신청",
       "type": "기타",
-      "modifiedAt": "20261110134029",
+      "modifiedAt": "20261207174414",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=808090&bnefType=all&svcId=304000000197",
       "source": "행정안전부 공공서비스(혜택) 정보",
       "eligibilityStatus": "unverified"
@@ -15013,7 +15030,7 @@
       "apply": "직접입력",
       "deadline": "상하반기 2기 운영(기수별 8~10회차 운영)",
       "type": "서비스(의료)",
-      "modifiedAt": "20261110170743",
+      "modifiedAt": "20261204110137",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2186917&bnefType=all&svcId=304000000238",
       "source": "행정안전부 공공서비스(혜택) 정보",
       "eligibilityStatus": "unverified"
@@ -17869,7 +17886,7 @@
       "apply": "방문신청",
       "deadline": "상시신청",
       "type": "현금(보험)",
-      "modifiedAt": "20261110151220",
+      "modifiedAt": "20261202131949",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1003995&bnefType=all&svcId=308000000120",
       "source": "행정안전부 공공서비스(혜택) 정보",
       "eligibilityStatus": "unverified"
@@ -18007,6 +18024,23 @@
       "type": "현금(보험)",
       "modifiedAt": "20261021172751",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2128726&bnefType=all&svcId=308000000266",
+      "source": "행정안전부 공공서비스(혜택) 정보",
+      "eligibilityStatus": "unverified"
+    },
+    {
+      "id": "gov24:308000000268",
+      "name": "강북구 임산부 및 배우자, 산후조리원종사자 백일해 예방접종 지원",
+      "provider": "서울특별시 강북구",
+      "providerType": "시군구",
+      "category": "보건·의료",
+      "audience": "-  임신부: 강북구에 주민등록을 둔 임신 27~36주(36주+6일) 임신부\r\n-  산모: 강북구에 주민등록을 둔 분만 후 2개월 이내 산모로 임신 중 백일해 예방접종을 하지 않은 자\r\n-  배우자: 지원 대상 임산부의 배우자로 최근 10년 이내 백일해 접종 이력이 없는 자(거주지 무관)\r\n    ※ 부부 중 최소 1명은 대한민국 국적 소지자여야 함\r\n-  산후조리원 종사자: 관내 산후조리원 종사자 및 채용예정자로 최근 10년 이내 백일해 접종 이력이 없는 자(거주지 무관)",
+      "criteria": "",
+      "benefit": "○ 접종대상  \r\n-  임신부: 강북구에 주민등록을 둔 임신 27~36주(36주+6일) 임신부\r\n-  산모: 강북구에 주민등록을 둔 분만 후 2개월 이내 산모로 임신 중 백일해 예방접종을 하지 않은 자\r\n-  배우자: 지원 대상 임산부의 배우자로 최근 10년 이내 백일해 접종 이력이 없는 자(거주지 무관)\r\n    ※ 부부 중 최소 1명은 대한민국 국적 소지자여야 함\r\n-  산후조리원 종사자: 관내 산후조리원 종사자 및 채용예정자로 최근 10년 이내 백일해 접종 이력이 없는 자(거주지 무관)\r\n\r\n○ 지원내용: 백일해(Tdap) 무료 예방접종\r\n  ※ 임산부는 임신 시마다 1회, 배우자·산후조리원 종사(예정)자는 1인 1회 한정\r\n\r\n○ 접종장소: 관내 위탁 산부인과 \r\n\r\n○ 준비서류 (※ 신분증 공통 지참)\r\n  - 임신부: 임신확인서\r\n  - 산  모: 출생증명서\r\n  - 배우자(법률혼): 임산부 서류 및 가족관계증명서(또는 혼인관계증명서)\r\n  - 배우자(사실혼): 임산부 서류 및 사실상의 혼인관계확인서(보증인 2명의 신분증 사본 포함)\r\n    ( *강북구보건소 홈페이지 > 진료안내 > 예방접종 > 성인 예방접종 > 확인서 양식 다운로드)\r\n  - 산후조리원 종사자: 재직증명서(또는 채용예정확인서)",
+      "apply": "방문신청",
+      "deadline": "2027.01.01~2039.12.31",
+      "type": "서비스(의료)",
+      "modifiedAt": "20261202130616",
+      "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2191321&bnefType=all&svcId=308000000268",
       "source": "행정안전부 공공서비스(혜택) 정보",
       "eligibilityStatus": "unverified"
     },
@@ -19243,10 +19277,10 @@
       "audience": "법률서비스 접근이 취약한 구민 누구나",
       "criteria": "",
       "benefit": "주민생활에서 발생하는 각종 법률문제에 있어 주민의 이익과 권리를 보호하기 위하여 법률상담을 무료로 제공하는 서비스입니다.\r\n\r\n민사, 가사, 행정, 형사, 그 밖의 생활법률에 대하여 변호사가 상담서비스를 제공합니다.",
-      "apply": "방문신청||직접입력",
+      "apply": "기타 온라인신청||방문신청||직접입력",
       "deadline": "상시신청",
       "type": "기타(상담)",
-      "modifiedAt": "20261125093226",
+      "modifiedAt": "20261130180502",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2100998&bnefType=all&svcId=311000000146",
       "source": "행정안전부 공공서비스(혜택) 정보",
       "eligibilityStatus": "unverified"
@@ -19637,7 +19671,7 @@
       "apply": "정부24온라인신청||방문신청||직접입력",
       "deadline": "상시신청",
       "type": "현금",
-      "modifiedAt": "20261021150827",
+      "modifiedAt": "20261203162347",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2108203&bnefType=all&svcId=312000000125",
       "source": "행정안전부 공공서비스(혜택) 정보",
       "eligibilityStatus": "unverified"
@@ -20283,7 +20317,7 @@
       "apply": "정부24온라인신청||방문신청",
       "deadline": "상시신청",
       "type": "현금",
-      "modifiedAt": "20261109145828",
+      "modifiedAt": "20261202153010",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1001724&bnefType=all&svcId=314000000103",
       "source": "행정안전부 공공서비스(혜택) 정보",
       "eligibilityStatus": "unverified"
@@ -20555,7 +20589,7 @@
       "apply": "기타 온라인신청",
       "deadline": "상시신청",
       "type": "기타(상담)",
-      "modifiedAt": "20261106160449",
+      "modifiedAt": "20261202153031",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2160616&bnefType=all&svcId=314000000253",
       "source": "행정안전부 공공서비스(혜택) 정보",
       "eligibilityStatus": "unverified"
@@ -20606,7 +20640,7 @@
       "apply": "기타 온라인신청||방문신청",
       "deadline": "전입신고한 날부터 3개월 이내",
       "type": "현물",
-      "modifiedAt": "20261111143518",
+      "modifiedAt": "20261202152956",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2161826&bnefType=all&svcId=314000000256",
       "source": "행정안전부 공공서비스(혜택) 정보",
       "eligibilityStatus": "unverified"
@@ -21088,23 +21122,6 @@
       "eligibilityStatus": "unverified"
     },
     {
-      "id": "gov24:315000000263",
-      "name": "강서 생활민원기동대 서비스",
-      "provider": "서울특별시 강서구",
-      "providerType": "시군구",
-      "category": "주거·자립",
-      "audience": "○ 지원대상: 사회적 취약계층 지원\r\n\r\n    - 재료비 지원대상자: 국민기초생활보장법에 따른 수급자. 법정차상위계층, 장애정도가 심한 장애인, 한부모가족 지원법에 의한 한부모가족,\r\n                                      65세이상 독거노인, 65세이상 조부모와 만18세 이하인 손자녀로 구성된 조손가정\r\n   - 재료비 본인부담대상자: 65세이상 노약자로 구성된 세대, 가구내 등록장애인이 포함된 세대, 다세대 다가구 주택 거주 1인 가구, 동장 추천 세대\r\n\r\n    *제외대상: 150세대 이상 공동주택(아파트) 거주자, 빈집, 오피스텔, 사업장, 상시 관리업체가 있는 주택은 제외",
-      "criteria": "",
-      "benefit": "○ 지원대상: 사회적 취약계층 지원\r\n\r\n    - 재료비 지원대상자: 국민기초생활보장법에 따른 수급자. 법정차상위계층, 장애정도가 심한 장애인, 한부모가족 지원법에 의한 한부모가족,\r\n                                      65세이상 독거노인, 65세이상 조부모와 만18세 이하인 손자녀로 구성된 조손가정\r\n   - 재료비 본인부담대상자: 65세이상 노약자로 구성된 세대, 가구내 등록장애인이 포함된 세대, 다세대 다가구 주택 거주 1인 가구\r\n\r\n    *제외대상: 150세대 이상 공동주택(아파트) 거주자, 빈집, 오피스텔, 사업장, 상시 관리업체가 있는 주택은 제외\r\n\r\n○ 지원내용: 가정 내 전기 설비 분야의 소규모 정비\r\n  - 전구 형광등 콘센트 등 교체, 수도꼭지, 수전, 세면대 부속 교체, 못박기, 실리콘 보수 등\r\n\r\n○ 지원규모: 1가구당 연4회 이내(1회 재료비 5만원상당)",
-      "apply": "기타 온라인신청||직접입력",
-      "deadline": "상시신청",
-      "type": "현물",
-      "modifiedAt": "20261126174146",
-      "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2112702&bnefType=all&svcId=315000000263",
-      "source": "행정안전부 공공서비스(혜택) 정보",
-      "eligibilityStatus": "unverified"
-    },
-    {
       "id": "gov24:315000000264",
       "name": "무인민원발급기 수수료 일부 면제",
       "provider": "서울특별시 강서구",
@@ -21439,7 +21456,7 @@
       "apply": "방문신청",
       "deadline": "접수기관 별 상이",
       "type": "현금(감면)",
-      "modifiedAt": "20261124122047",
+      "modifiedAt": "20261204164035",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2169628&bnefType=all&svcId=315000000297",
       "source": "행정안전부 공공서비스(혜택) 정보",
       "eligibilityStatus": "unverified"
@@ -21830,7 +21847,7 @@
       "apply": "직접입력",
       "deadline": "상시신청",
       "type": "기타",
-      "modifiedAt": "20261111171804",
+      "modifiedAt": "20261204170039",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2166616&bnefType=all&svcId=316000000137",
       "source": "행정안전부 공공서비스(혜택) 정보",
       "eligibilityStatus": "unverified"
@@ -21898,7 +21915,7 @@
       "apply": "직접입력",
       "deadline": "상시신청",
       "type": "현금",
-      "modifiedAt": "20261106154344",
+      "modifiedAt": "20261207111808",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2166721&bnefType=all&svcId=316000000141",
       "source": "행정안전부 공공서비스(혜택) 정보",
       "eligibilityStatus": "unverified"
@@ -22085,7 +22102,7 @@
       "apply": "방문신청",
       "deadline": "정기모집 연 1회, 수시모집 연 1~2회",
       "type": "이용권",
-      "modifiedAt": "20261103102352",
+      "modifiedAt": "20261203155556",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2168017&bnefType=all&svcId=316000000153",
       "source": "행정안전부 공공서비스(혜택) 정보",
       "eligibilityStatus": "unverified"
@@ -22221,7 +22238,7 @@
       "apply": "방문신청",
       "deadline": "정기모집 연 1회, 수시모집 연 1~2회",
       "type": "이용권",
-      "modifiedAt": "20261109172600",
+      "modifiedAt": "20261203155835",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2191020&bnefType=all&svcId=316000000165",
       "source": "행정안전부 공공서비스(혜택) 정보",
       "eligibilityStatus": "unverified"
@@ -22459,7 +22476,7 @@
       "apply": "정부24온라인신청||방문신청",
       "deadline": "상시신청",
       "type": "현금",
-      "modifiedAt": "20261109174159",
+      "modifiedAt": "20261207200109",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1006584&bnefType=all&svcId=317000000118",
       "source": "행정안전부 공공서비스(혜택) 정보",
       "eligibilityStatus": "unverified"
@@ -22833,7 +22850,7 @@
       "apply": "방문신청",
       "deadline": "상시신청",
       "type": "현물",
-      "modifiedAt": "20261111171606",
+      "modifiedAt": "20261205150254",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1005702&bnefType=all&svcId=318000000121",
       "source": "행정안전부 공공서비스(혜택) 정보",
       "eligibilityStatus": "unverified"
@@ -23020,7 +23037,7 @@
       "apply": "방문신청",
       "deadline": "상시신청",
       "type": "서비스(돌봄)",
-      "modifiedAt": "20261106155412",
+      "modifiedAt": "20261207175729",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2167422&bnefType=all&svcId=318000000410",
       "source": "행정안전부 공공서비스(혜택) 정보",
       "eligibilityStatus": "unverified"
@@ -23966,13 +23983,13 @@
       "provider": "서울특별시 동작구",
       "providerType": "시군구",
       "category": "생활안정",
-      "audience": "지원 대상: 신생아 출생일 전·후 6개월 연속하여 신청일까지  계속하여 동작구에 주민등록상 주소를 두고 실제 거주하고 있는 신생아의 부 또는 모\r\n                *동작구 출생등록\r\n신청 기한: 서비스 종료후 12개월이내 신청",
+      "audience": "지원 대상: 신생아 출생일 전·후 6개월 연속하여 신청일까지  계속하여 동작구에 주민등록상 주소를 두고 실제 거주하고 있는 신생아의 부 또는 모\r\n                *동작구 출생신고\r\n신청 기한: 서비스 종료후 12개월이내 신청",
       "criteria": "",
-      "benefit": "지원대상: 신생아 출생일을 기준으로 6개월 전부터 신청일까지 계속하여  동작구 거주하는 신생아의 부 또는 모, 동작구 출생등록\r\n지원내용: 산모신생아 건강관리지원 본인부담금 지원\r\n지원방법: 산모신생아 서비스 종료 후 보건소에 환급 신청 -> 지원여부 결정 -> 개별 지급계좌에 본인부담금 현금 지원\r\n ※서울형 산후조리경비 지원사업에 따른 산모·신생아 본인부담금\r\n     지원대상자는 출산유형별 본인부담금 차액을 추가 지원",
+      "benefit": "지원대상: 신생아 출생일을 기준으로 6개월 전부터 신청일까지 계속하여  동작구 거주하는 신생아의 부 또는 모, 동작구 출생신고\r\n지원내용: 산모신생아 건강관리지원 본인부담금 지원\r\n지원방법: 산모신생아 서비스 종료 후 보건소에 환급 신청 -> 지원여부 결정 -> 개별 지급계좌에 본인부담금 현금 지원\r\n ※서울형 산후조리경비 바우처 사용 시 본인부담금 차액 지원",
       "apply": "정부24온라인신청||방문신청",
       "deadline": "상시신청",
       "type": "현금",
-      "modifiedAt": "20261110090652",
+      "modifiedAt": "20261207172303",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2120919&bnefType=all&svcId=319000000162",
       "source": "행정안전부 공공서비스(혜택) 정보",
       "eligibilityStatus": "unverified"
@@ -24261,7 +24278,7 @@
       "apply": "방문신청",
       "deadline": "상시신청",
       "type": "서비스(의료)",
-      "modifiedAt": "20261109163658",
+      "modifiedAt": "20261203095152",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1001492&bnefType=all&svcId=320000000104",
       "source": "행정안전부 공공서비스(혜택) 정보",
       "eligibilityStatus": "unverified"
@@ -24278,7 +24295,7 @@
       "apply": "기타 온라인신청||방문신청",
       "deadline": "상시신청",
       "type": "서비스(의료)",
-      "modifiedAt": "20261109163756",
+      "modifiedAt": "20261203142415",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1001493&bnefType=all&svcId=320000000105",
       "source": "행정안전부 공공서비스(혜택) 정보",
       "eligibilityStatus": "unverified"
@@ -24448,7 +24465,7 @@
       "apply": "정부24온라인신청||방문신청",
       "deadline": "상시신청",
       "type": "현금",
-      "modifiedAt": "20261109130902",
+      "modifiedAt": "20261204110359",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2110221&bnefType=all&svcId=320000000119",
       "source": "행정안전부 공공서비스(혜택) 정보",
       "eligibilityStatus": "unverified"
@@ -24482,7 +24499,7 @@
       "apply": "방문신청",
       "deadline": "사망 후 1년 이내 신청가능",
       "type": "현금",
-      "modifiedAt": "20261111111038",
+      "modifiedAt": "20261208003000",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2110223&bnefType=all&svcId=320000000121",
       "source": "행정안전부 공공서비스(혜택) 정보",
       "eligibilityStatus": "unverified"
@@ -25128,7 +25145,7 @@
       "apply": "기타 온라인신청",
       "deadline": "상시신청",
       "type": "현물",
-      "modifiedAt": "20261109112942",
+      "modifiedAt": "20261201173845",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2187116&bnefType=all&svcId=321000000146",
       "source": "행정안전부 공공서비스(혜택) 정보",
       "eligibilityStatus": "unverified"
@@ -25502,7 +25519,7 @@
       "apply": "방문신청",
       "deadline": "상시신청",
       "type": "현금",
-      "modifiedAt": "20261109145921",
+      "modifiedAt": "20261203175346",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1001723&bnefType=all&svcId=323000000108",
       "source": "행정안전부 공공서비스(혜택) 정보",
       "eligibilityStatus": "unverified"
@@ -25740,7 +25757,7 @@
       "apply": "방문신청",
       "deadline": "상시신청",
       "type": "이용권",
-      "modifiedAt": "20261109164007",
+      "modifiedAt": "20261204110308",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1001534&bnefType=all&svcId=324000000105",
       "source": "행정안전부 공공서비스(혜택) 정보",
       "eligibilityStatus": "unverified"
@@ -25844,23 +25861,6 @@
       "type": "현금(감면)",
       "modifiedAt": "20261029191323",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1001042&bnefType=all&svcId=325000000101",
-      "source": "행정안전부 공공서비스(혜택) 정보",
-      "eligibilityStatus": "unverified"
-    },
-    {
-      "id": "gov24:325000000103",
-      "name": "부산 중구 교복구입비 지원",
-      "provider": "부산광역시 중구",
-      "providerType": "시군구",
-      "category": "보육·교육",
-      "audience": "○ 기준일(2026.3.1.) 현재 중구 주민등록 되어있는 고등학교 입학생 등",
-      "criteria": "",
-      "benefit": "* 대상자 1인당 1회, 30만원 지급\r\n- 신청인(부모 및 보호자) 통장사본 제출 필요\r\n\r\n○ 고등학교 신입생 교복구입비 지원\r\n○ 부산 시외 소재 중학교 신입생 및 교복을 구입한 대안교육기관 신입생 교복구입비 지원",
-      "apply": "정부24온라인신청||방문신청",
-      "deadline": "2026.3.3.~11.30.",
-      "type": "현금",
-      "modifiedAt": "20261029190118",
-      "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1001748&bnefType=all&svcId=325000000103",
       "source": "행정안전부 공공서비스(혜택) 정보",
       "eligibilityStatus": "unverified"
     },
@@ -25980,23 +25980,6 @@
       "type": "기타",
       "modifiedAt": "20261029191240",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2128731&bnefType=all&svcId=325000000245",
-      "source": "행정안전부 공공서비스(혜택) 정보",
-      "eligibilityStatus": "unverified"
-    },
-    {
-      "id": "gov24:325000000249",
-      "name": "부산 중구 초등학교 입학준비금 지원",
-      "provider": "부산광역시 중구",
-      "providerType": "시군구",
-      "category": "보육·교육",
-      "audience": "2026년 3월 1일 기준 중구에 1년 이상 주민등록을 둔 초등학교 입학생",
-      "criteria": "",
-      "benefit": "2026년 3월 1일 기준 중구에 1년 이상 주민등록을 둔 초등학교 입학생\r\n1인당 20만원, 동백전 정책지원금 지급",
-      "apply": "정부24온라인신청||방문신청",
-      "deadline": "2026.03.03~2026.11.30",
-      "type": "기타",
-      "modifiedAt": "20261110160651",
-      "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2173635&bnefType=all&svcId=325000000249",
       "source": "행정안전부 공공서비스(혜택) 정보",
       "eligibilityStatus": "unverified"
     },
@@ -26216,7 +26199,7 @@
       "apply": "직접입력",
       "deadline": "매월신청(자체산정)",
       "type": "현금(보험)",
-      "modifiedAt": "20261111160243",
+      "modifiedAt": "20261207102533",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1001151&bnefType=all&svcId=327000000102",
       "source": "행정안전부 공공서비스(혜택) 정보",
       "eligibilityStatus": "unverified"
@@ -26284,7 +26267,7 @@
       "apply": "방문신청",
       "deadline": "상시신청",
       "type": "현금",
-      "modifiedAt": "20261109150007",
+      "modifiedAt": "20261203142041",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1001737&bnefType=all&svcId=327000000106",
       "source": "행정안전부 공공서비스(혜택) 정보",
       "eligibilityStatus": "unverified"
@@ -26318,7 +26301,7 @@
       "apply": "방문신청",
       "deadline": "별도안내",
       "type": "서비스(돌봄)",
-      "modifiedAt": "20261111170037",
+      "modifiedAt": "20261202130213",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1004024&bnefType=all&svcId=327000000109",
       "source": "행정안전부 공공서비스(혜택) 정보",
       "eligibilityStatus": "unverified"
@@ -26522,7 +26505,7 @@
       "apply": "기타 온라인신청||방문신청",
       "deadline": "매년 12월말 ~ 익년 1월초",
       "type": "현금",
-      "modifiedAt": "20261022102018",
+      "modifiedAt": "20261205190552",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=806467&bnefType=all&svcId=328000000106",
       "source": "행정안전부 공공서비스(혜택) 정보",
       "eligibilityStatus": "unverified"
@@ -27440,7 +27423,7 @@
       "apply": "방문신청",
       "deadline": "상시신청",
       "type": "현금",
-      "modifiedAt": "20261105145853",
+      "modifiedAt": "20261203102658",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1005038&bnefType=all&svcId=331000000108",
       "source": "행정안전부 공공서비스(혜택) 정보",
       "eligibilityStatus": "unverified"
@@ -28188,7 +28171,7 @@
       "apply": "방문신청",
       "deadline": "상시신청",
       "type": "현금",
-      "modifiedAt": "20261109133858",
+      "modifiedAt": "20261202101157",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1000608&bnefType=all&svcId=336000000198",
       "source": "행정안전부 공공서비스(혜택) 정보",
       "eligibilityStatus": "unverified"
@@ -28341,7 +28324,7 @@
       "apply": "정부24온라인신청||직접입력",
       "deadline": "2026.  3.  3. 09:00 ~ 2026. 11. 30. 23:59",
       "type": "이용권",
-      "modifiedAt": "20260715100528",
+      "modifiedAt": "20261201094548",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2124002&bnefType=all&svcId=336000000280",
       "source": "행정안전부 공공서비스(혜택) 정보",
       "eligibilityStatus": "unverified"
@@ -28392,7 +28375,7 @@
       "apply": "신청불필요",
       "deadline": "상시신청",
       "type": "현물",
-      "modifiedAt": "20260810111919",
+      "modifiedAt": "20261206152742",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1000037&bnefType=all&svcId=337000000114",
       "source": "행정안전부 공공서비스(혜택) 정보",
       "eligibilityStatus": "unverified"
@@ -28409,7 +28392,7 @@
       "apply": "방문신청",
       "deadline": "상시신청",
       "type": "현물",
-      "modifiedAt": "20260828214519",
+      "modifiedAt": "20261206152630",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1000133&bnefType=all&svcId=337000000115",
       "source": "행정안전부 공공서비스(혜택) 정보",
       "eligibilityStatus": "unverified"
@@ -28426,7 +28409,7 @@
       "apply": "방문신청",
       "deadline": "상시신청",
       "type": "현금",
-      "modifiedAt": "20261109171215",
+      "modifiedAt": "20261206152540",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1002526&bnefType=all&svcId=337000000118",
       "source": "행정안전부 공공서비스(혜택) 정보",
       "eligibilityStatus": "unverified"
@@ -28443,7 +28426,7 @@
       "apply": "신청불필요",
       "deadline": "대상자 추천 검토 후 선정",
       "type": "현금(보험)",
-      "modifiedAt": "20260805135151",
+      "modifiedAt": "20261206152959",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1003247&bnefType=all&svcId=337000000119",
       "source": "행정안전부 공공서비스(혜택) 정보",
       "eligibilityStatus": "unverified"
@@ -28460,7 +28443,7 @@
       "apply": "기타 온라인신청||방문신청",
       "deadline": "2026. 03. 03. ~ 2026. 12. 11.",
       "type": "현금",
-      "modifiedAt": "20260805132238",
+      "modifiedAt": "20261206153033",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1003258&bnefType=all&svcId=337000000120",
       "source": "행정안전부 공공서비스(혜택) 정보",
       "eligibilityStatus": "unverified"
@@ -28477,7 +28460,7 @@
       "apply": "방문신청",
       "deadline": "상하반기 1회씩",
       "type": "현금(융자)",
-      "modifiedAt": "20260806144440",
+      "modifiedAt": "20261206152840",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1004215&bnefType=all&svcId=337000000121",
       "source": "행정안전부 공공서비스(혜택) 정보",
       "eligibilityStatus": "unverified"
@@ -28494,7 +28477,7 @@
       "apply": "방문신청",
       "deadline": "상시신청",
       "type": "현금",
-      "modifiedAt": "20260805170423",
+      "modifiedAt": "20261206152850",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1004216&bnefType=all&svcId=337000000122",
       "source": "행정안전부 공공서비스(혜택) 정보",
       "eligibilityStatus": "unverified"
@@ -28511,7 +28494,7 @@
       "apply": "방문신청",
       "deadline": "출생일로부터 3개월 이내",
       "type": "현금",
-      "modifiedAt": "20260805170322",
+      "modifiedAt": "20261206152903",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2114901&bnefType=all&svcId=337000000480",
       "source": "행정안전부 공공서비스(혜택) 정보",
       "eligibilityStatus": "unverified"
@@ -28528,25 +28511,8 @@
       "apply": "직접입력",
       "deadline": "상시신청",
       "type": "기타",
-      "modifiedAt": "20260811105207",
+      "modifiedAt": "20261206152728",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2128719&bnefType=all&svcId=337000000483",
-      "source": "행정안전부 공공서비스(혜택) 정보",
-      "eligibilityStatus": "unverified"
-    },
-    {
-      "id": "gov24:337000000484",
-      "name": "연제구 면접사진 촬영비 지원",
-      "provider": "부산광역시 연제구",
-      "providerType": "시군구",
-      "category": "고용·창업",
-      "audience": "○ 지원대상\r\n - 연령기준: 18세 이상 ~ 65세 미만(연나이 기준) \r\n - 거주기준: 신청일 기준 연제구에 6개월 이상 주민등록 되어있는 자\r\n - 자격기준➊ 신청일 기준 미취업자 ➋ 「고용24」에 구직등록한 자 ➌ 부산광역시 내 구인업체에 입사지원 또는 면접을 본 자\r\n - 신청기한: 사진촬영비 결제일로부터 한달이내 신청",
-      "criteria": "",
-      "benefit": "○ 지원대상\r\n - 연령기준: 18세 이상 ~ 65세 미만(연나이 기준)\r\n - 거주기준: 신청일 기준 연제구에 6개월 이상 주민등록 되어있는 자\r\n - 자격기준➊ 신청일 기준 미취업자 ➋ 「고용24」에 구직등록한 자 ➌ 부산광역시 내 구인업체에 입사지원 또는 면접을 본 자\r\n - 신청기한: 사진촬영비 결제일로부터 한달이내 신청\r\n○ 신청시기: 2026년 1월 ~ 2026년 12월\r\n  ※ 예산소진 시 조기 종료될 수 있음\r\n○ 지원내용: 2026년 1월 이후 촬영업체에 지급한 실비 ▷3만원 한도\r\n○ 선정 및 지급: 매월 말일 계좌입금\r\n○ 신청방법: 홈페이지 내 신청서 작성 및 증빙서류 업로드\r\n○ 지급일자: 매월 20일 전 신청시 해당월 말일 지급 예정.",
-      "apply": "방문신청",
-      "deadline": "2026.01.01~2026.12.16",
-      "type": "현금",
-      "modifiedAt": "20261104101849",
-      "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2132621&bnefType=all&svcId=337000000484",
       "source": "행정안전부 공공서비스(혜택) 정보",
       "eligibilityStatus": "unverified"
     },
@@ -30194,7 +30160,7 @@
       "apply": "방문신청",
       "deadline": "상시신청",
       "type": "현금",
-      "modifiedAt": "20261109100602",
+      "modifiedAt": "20261204091043",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=803892&bnefType=all&svcId=343000000122",
       "source": "행정안전부 공공서비스(혜택) 정보",
       "eligibilityStatus": "unverified"
@@ -30613,13 +30579,13 @@
       "provider": "대구광역시 수성구",
       "providerType": "시군구",
       "category": "생활안정",
-      "audience": "○ 참전 유공자 유족",
+      "audience": "○ 참전 유공자 유족(1순위 배우자, 2순위 자녀)",
       "criteria": "",
       "benefit": "○ 참전유공자 사망시 유족 위로금 지원\r\n\r\n - 지원금액 : 30만원\r\n - 대상자 사망일로부터 1년 이내 신청",
       "apply": "방문신청",
       "deadline": "상시신청",
       "type": "현금",
-      "modifiedAt": "20261109112402",
+      "modifiedAt": "20261202111951",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1000463&bnefType=all&svcId=346000000102",
       "source": "행정안전부 공공서비스(혜택) 정보",
       "eligibilityStatus": "unverified"
@@ -30959,7 +30925,7 @@
       "apply": "정부24온라인신청||방문신청",
       "deadline": "주민등록상 출생일 기준 1년 이내",
       "type": "현물",
-      "modifiedAt": "20261021103008",
+      "modifiedAt": "20261202145333",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2109107&bnefType=all&svcId=347000000118",
       "source": "행정안전부 공공서비스(혜택) 정보",
       "eligibilityStatus": "unverified"
@@ -31299,7 +31265,7 @@
       "apply": "방문신청",
       "deadline": "2025-12-26 ~ 2026-02-13",
       "type": "현물",
-      "modifiedAt": "20261111165856",
+      "modifiedAt": "20261204110937",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1003263&bnefType=all&svcId=348000000358",
       "source": "행정안전부 공공서비스(혜택) 정보",
       "eligibilityStatus": "unverified"
@@ -32744,7 +32710,7 @@
       "apply": "정부24온라인신청||방문신청",
       "deadline": "상시신청",
       "type": "현금",
-      "modifiedAt": "20261110145703",
+      "modifiedAt": "20261201101609",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1005745&bnefType=all&svcId=351050000111",
       "source": "행정안전부 공공서비스(혜택) 정보",
       "eligibilityStatus": "unverified"
@@ -33441,7 +33407,7 @@
       "apply": "정부24온라인신청||방문신청",
       "deadline": "상시신청",
       "type": "현금",
-      "modifiedAt": "20260807100656",
+      "modifiedAt": "20261204115344",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2127702&bnefType=all&svcId=353000000191",
       "source": "행정안전부 공공서비스(혜택) 정보",
       "eligibilityStatus": "unverified"
@@ -33662,7 +33628,7 @@
       "apply": "방문신청",
       "deadline": "상시신청",
       "type": "현물",
-      "modifiedAt": "20261109133816",
+      "modifiedAt": "20261203093545",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1000600&bnefType=all&svcId=355000000101",
       "source": "행정안전부 공공서비스(혜택) 정보",
       "eligibilityStatus": "unverified"
@@ -33883,7 +33849,7 @@
       "apply": "정부24온라인신청||방문신청",
       "deadline": "서비스 종료일 기준 60일 이내",
       "type": "현금",
-      "modifiedAt": "20260915112826",
+      "modifiedAt": "20261204153205",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1000147&bnefType=all&svcId=356000000101",
       "source": "행정안전부 공공서비스(혜택) 정보",
       "eligibilityStatus": "unverified"
@@ -35736,7 +35702,7 @@
       "apply": "방문신청",
       "deadline": "상시신청",
       "type": "현물",
-      "modifiedAt": "20261110140208",
+      "modifiedAt": "20261202105745",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1004441&bnefType=all&svcId=362000000106",
       "source": "행정안전부 공공서비스(혜택) 정보",
       "eligibilityStatus": "unverified"
@@ -36061,23 +36027,6 @@
       "type": "현금(장학금)",
       "modifiedAt": "20261030102758",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1006673&bnefType=all&svcId=364000000105",
-      "source": "행정안전부 공공서비스(혜택) 정보",
-      "eligibilityStatus": "unverified"
-    },
-    {
-      "id": "gov24:364000000448",
-      "name": "임신부 및 배우자 백일해 접종비 지원",
-      "provider": "대전광역시 동구",
-      "providerType": "시군구",
-      "category": "보건·의료",
-      "audience": "주민등록상 대전광역시 동구에 주소지가 있는 임신부 및 거주자",
-      "criteria": "",
-      "benefit": "대전광역시 동구에 등본상 주소지가 있는 임신부 및 배우자 백일해 접종비 지원",
-      "apply": "직접입력",
-      "deadline": "접수불가",
-      "type": "현금",
-      "modifiedAt": "20261109142036",
-      "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2115109&bnefType=all&svcId=364000000448",
       "source": "행정안전부 공공서비스(혜택) 정보",
       "eligibilityStatus": "unverified"
     },
@@ -36535,7 +36484,7 @@
       "apply": "방문신청",
       "deadline": "상시신청",
       "type": "현금",
-      "modifiedAt": "20261104143034",
+      "modifiedAt": "20261202091208",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1004700&bnefType=all&svcId=367000000117",
       "source": "행정안전부 공공서비스(혜택) 정보",
       "eligibilityStatus": "unverified"
@@ -36739,7 +36688,7 @@
       "apply": "정부24온라인신청||방문신청",
       "deadline": "상시신청",
       "type": "현금",
-      "modifiedAt": "20261112092230",
+      "modifiedAt": "20261207103600",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2128823&bnefType=all&svcId=368000000497",
       "source": "행정안전부 공공서비스(혜택) 정보",
       "eligibilityStatus": "unverified"
@@ -38099,7 +38048,7 @@
       "apply": "기타 온라인신청||방문신청",
       "deadline": "상시신청",
       "type": "현물",
-      "modifiedAt": "20261110112135",
+      "modifiedAt": "20261203132819",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1003761&bnefType=all&svcId=373000000123",
       "source": "행정안전부 공공서비스(혜택) 정보",
       "eligibilityStatus": "unverified"
@@ -38351,10 +38300,10 @@
       "audience": "○ 수원시 관내 농업인",
       "criteria": "",
       "benefit": "○ 수원시에 주소를 두고 관내 농지를 1000㎡ 이상 경작하는 관내 농업인을 대상으로 농업기계 구입 비용의 50%를 지원",
-      "apply": "방문신청",
+      "apply": "정부24온라인신청||방문신청",
       "deadline": "상시신청",
       "type": "현금",
-      "modifiedAt": "20261110094859",
+      "modifiedAt": "20261203165214",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1000706&bnefType=all&svcId=374000000104",
       "source": "행정안전부 공공서비스(혜택) 정보",
       "eligibilityStatus": "unverified"
@@ -38402,10 +38351,10 @@
       "audience": "○ 수원시 관내 농업인",
       "criteria": "",
       "benefit": "○ 수원시에 주소를 두고 관내 농지를 1000㎡ 이상 경작하는 관내 농업인을 대상으로 농업용 관리기 구입 비용의 50%를 지원",
-      "apply": "방문신청",
+      "apply": "정부24온라인신청||방문신청",
       "deadline": "상시신청",
       "type": "현금",
-      "modifiedAt": "20261110094721",
+      "modifiedAt": "20261203165138",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1001327&bnefType=all&svcId=374000000110",
       "source": "행정안전부 공공서비스(혜택) 정보",
       "eligibilityStatus": "unverified"
@@ -38813,7 +38762,7 @@
       "apply": "정부24온라인신청||방문신청||직접입력",
       "deadline": "상시신청",
       "type": "현물",
-      "modifiedAt": "20261110113504",
+      "modifiedAt": "20261207180124",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2165217&bnefType=all&svcId=374000000566",
       "source": "행정안전부 공공서비스(혜택) 정보",
       "eligibilityStatus": "unverified"
@@ -38830,7 +38779,7 @@
       "apply": "정부24온라인신청||직접입력",
       "deadline": "상시신청",
       "type": "현물",
-      "modifiedAt": "20261110094649",
+      "modifiedAt": "20261207155554",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2165218&bnefType=all&svcId=374000000567",
       "source": "행정안전부 공공서비스(혜택) 정보",
       "eligibilityStatus": "unverified"
@@ -38844,10 +38793,10 @@
       "audience": "○ 주민등록상 수원시에 거주하며, 출산 후 1개월 이내 산모\r\n ※ 부 또는 모의 주민등록상 주소지가 수원시여야 함\r\n ※ 부모 중 한 명은 반드시 대한민국 국적(주민등록)이어야함",
       "criteria": "",
       "benefit": "- 대상자: 주민등록 상 수원시에 거주하는 출산 후 1개월 이내 산모 \r\n     ※ 부 또는 모의 주민등록상 주소지가 수원시여야하고, 부모 중 한 명은 반드시 대한민국 국적(주민등록)이어야 함 \r\n  - 신청방법: 방문접수 또는 FAX접수\r\n  - 대여기간: 1개월(30일)",
-      "apply": "방문신청||직접입력",
+      "apply": "정부24온라인신청||방문신청||직접입력",
       "deadline": "상시신청",
       "type": "현물",
-      "modifiedAt": "20261110094447",
+      "modifiedAt": "20261203173610",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2165219&bnefType=all&svcId=374000000568",
       "source": "행정안전부 공공서비스(혜택) 정보",
       "eligibilityStatus": "unverified"
@@ -39031,10 +38980,10 @@
       "audience": "○ 수원시에 거주하는 만 18세 미만의 영유아 및 청소년 \r\n○ 아토피피부염(L20), 알레르기비염(J30), 천식(J45-45)으로 진단받은 자\r\n○ 국민기초생활수급자·의료급여수급자, 차상위계층 또는 기준 중위소득의 80% 이하인 가구",
       "criteria": "",
       "benefit": "○ 수원시에 거주하는 만18세 미만 저소득층 청소년 및 영유아 아토피 질환 지원 \r\n - 1인 최대 30만원 지원",
-      "apply": "방문신청",
+      "apply": "정부24온라인신청||방문신청",
       "deadline": "상시신청",
       "type": "현금",
-      "modifiedAt": "20261110094552",
+      "modifiedAt": "20261203171501",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2168323&bnefType=all&svcId=374000000592",
       "source": "행정안전부 공공서비스(혜택) 정보",
       "eligibilityStatus": "unverified"
@@ -39374,7 +39323,7 @@
       "apply": "방문신청",
       "deadline": "상시신청",
       "type": "현금",
-      "modifiedAt": "20261105193131",
+      "modifiedAt": "20261204102922",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1004837&bnefType=all&svcId=378000000155",
       "source": "행정안전부 공공서비스(혜택) 정보",
       "eligibilityStatus": "unverified"
@@ -41142,7 +41091,7 @@
       "apply": "기타 온라인신청||방문신청",
       "deadline": "상시신청",
       "type": "현금",
-      "modifiedAt": "20261104195335",
+      "modifiedAt": "20261207074228",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1004492&bnefType=all&svcId=390000000115",
       "source": "행정안전부 공공서비스(혜택) 정보",
       "eligibilityStatus": "unverified"
@@ -42111,7 +42060,7 @@
       "apply": "방문신청",
       "deadline": "2026. 3. 9.(월) 09:00 ~ 2026. 3. 23.(월) 18:00",
       "type": "현금(장학금)",
-      "modifiedAt": "20261111160347",
+      "modifiedAt": "20261207103803",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1001829&bnefType=all&svcId=392000000103",
       "source": "행정안전부 공공서비스(혜택) 정보",
       "eligibilityStatus": "unverified"
@@ -42417,7 +42366,7 @@
       "apply": "방문신청",
       "deadline": "상시신청",
       "type": "기타(교육)",
-      "modifiedAt": "20261111142203",
+      "modifiedAt": "20261207103737",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2188625&bnefType=all&svcId=392000000170",
       "source": "행정안전부 공공서비스(혜택) 정보",
       "eligibilityStatus": "unverified"
@@ -42485,7 +42434,7 @@
       "apply": "방문신청",
       "deadline": "2월~4월 신청, 사업추진 중 사업포기자 발생 및 집행잔액 발생 시 상시신청",
       "type": "현물",
-      "modifiedAt": "20261111160751",
+      "modifiedAt": "20261203185744",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1001261&bnefType=all&svcId=393000000107",
       "source": "행정안전부 공공서비스(혜택) 정보",
       "eligibilityStatus": "unverified"
@@ -42757,7 +42706,7 @@
       "apply": "방문신청",
       "deadline": "11월 중 ~ 다음년도 12월 중",
       "type": "현물",
-      "modifiedAt": "20261120093018",
+      "modifiedAt": "20261203110711",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1004540&bnefType=all&svcId=393000000130",
       "source": "행정안전부 공공서비스(혜택) 정보",
       "eligibilityStatus": "unverified"
@@ -42808,7 +42757,7 @@
       "apply": "방문신청",
       "deadline": "접수기관 별 상이",
       "type": "현금",
-      "modifiedAt": "20261110162952",
+      "modifiedAt": "20261203110833",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1004879&bnefType=all&svcId=393000000133",
       "source": "행정안전부 공공서비스(혜택) 정보",
       "eligibilityStatus": "unverified"
@@ -44134,7 +44083,7 @@
       "apply": "방문신청",
       "deadline": "상시신청",
       "type": "기타",
-      "modifiedAt": "20261110151759",
+      "modifiedAt": "20261204091759",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1003404&bnefType=all&svcId=398000000117",
       "source": "행정안전부 공공서비스(혜택) 정보",
       "eligibilityStatus": "unverified"
@@ -44491,7 +44440,7 @@
       "apply": "방문신청",
       "deadline": "남양주시 국가보훈명예수당으로 받고 있는 자는 별도의 신청 절차 없이 지급(단, 남양주시 국가보훈명예수당 기 지급자여야함)",
       "type": "현금",
-      "modifiedAt": "20261111134402",
+      "modifiedAt": "20261202142416",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1006350&bnefType=all&svcId=399000000116",
       "source": "행정안전부 공공서비스(혜택) 정보",
       "eligibilityStatus": "unverified"
@@ -45001,7 +44950,7 @@
       "apply": "정부24온라인신청||방문신청",
       "deadline": "신청 공고 시",
       "type": "현물",
-      "modifiedAt": "20261112072506",
+      "modifiedAt": "20261202151623",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1005278&bnefType=all&svcId=401000000114",
       "source": "행정안전부 공공서비스(혜택) 정보",
       "eligibilityStatus": "unverified"
@@ -45086,7 +45035,7 @@
       "apply": "정부24온라인신청||기타 온라인신청||방문신청",
       "deadline": "상시신청",
       "type": "서비스(돌봄)",
-      "modifiedAt": "20261028085157",
+      "modifiedAt": "20261130113850",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2106901&bnefType=all&svcId=401000000123",
       "source": "행정안전부 공공서비스(혜택) 정보",
       "eligibilityStatus": "unverified"
@@ -45137,7 +45086,7 @@
       "apply": "직접입력",
       "deadline": "상시신청",
       "type": "현금",
-      "modifiedAt": "20261112072431",
+      "modifiedAt": "20261201164614",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2129012&bnefType=all&svcId=401000000487",
       "source": "행정안전부 공공서비스(혜택) 정보",
       "eligibilityStatus": "unverified"
@@ -45205,7 +45154,7 @@
       "apply": "기타 온라인신청||방문신청",
       "deadline": "2026.07.27~2026.08.18",
       "type": "현금",
-      "modifiedAt": "20261127003000",
+      "modifiedAt": "20261202003000",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2169618&bnefType=all&svcId=401000000496",
       "source": "행정안전부 공공서비스(혜택) 정보",
       "eligibilityStatus": "unverified"
@@ -45256,7 +45205,7 @@
       "apply": "방문신청",
       "deadline": "상시신청",
       "type": "현금(융자)",
-      "modifiedAt": "20261026133346",
+      "modifiedAt": "20261130133318",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2169620&bnefType=all&svcId=401000000500",
       "source": "행정안전부 공공서비스(혜택) 정보",
       "eligibilityStatus": "unverified"
@@ -45426,7 +45375,7 @@
       "apply": "직접입력",
       "deadline": "2026.03.03~2026.10.30",
       "type": "기타",
-      "modifiedAt": "20261106152228",
+      "modifiedAt": "20261130175643",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2169694&bnefType=all&svcId=401000000513",
       "source": "행정안전부 공공서비스(혜택) 정보",
       "eligibilityStatus": "unverified"
@@ -45602,23 +45551,6 @@
       "eligibilityStatus": "unverified"
     },
     {
-      "id": "gov24:402000000115",
-      "name": "군포시 신혼부부 전월세 보증금 대출이자 지원",
-      "provider": "경기도 군포시",
-      "providerType": "시군구",
-      "category": "주거·자립",
-      "audience": "- 부부합산 소득 기준 중위소득 180% 이하 무주택 신혼부부\r\n- 전용면적 85㎡ 이하 주택 임차거주\r\n- 군포시 주민등록(임대차 계약서 주소지)",
-      "criteria": "",
-      "benefit": "전월세 보증금 대출잔액의 2%, 연 최대 300만원 (최대 4회) 지원",
-      "apply": "방문신청",
-      "deadline": "2026.10.12~2026.10.30",
-      "type": "현금",
-      "modifiedAt": "20261031094810",
-      "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1005710&bnefType=all&svcId=402000000115",
-      "source": "행정안전부 공공서비스(혜택) 정보",
-      "eligibilityStatus": "unverified"
-    },
-    {
       "id": "gov24:402000000117",
       "name": "지역화폐(군포시)",
       "provider": "경기도 군포시",
@@ -45649,57 +45581,6 @@
       "type": "현금",
       "modifiedAt": "20261109170625",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=806314&bnefType=all&svcId=402000000119",
-      "source": "행정안전부 공공서비스(혜택) 정보",
-      "eligibilityStatus": "unverified"
-    },
-    {
-      "id": "gov24:402000000122",
-      "name": "저소득층 교육바우처 지원",
-      "provider": "경기도 군포시",
-      "providerType": "시군구",
-      "category": "생활안정",
-      "audience": "- 군포시 주민등록이 되어 있는 초,중,고등학생\r\n- 국민기초생활수급자, 차상위계층, 한부모가족\r\n- 1세대 1명 지원, 전년도 지원대상자 및 타 바우처수혜 중복자제외",
-      "criteria": "",
-      "benefit": "❍ 사업기간 : 2026. 1. ~ 12.\r\n  ❍ 대    상 : 300명 (초·중·고 각 100명)\r\n    - 군포시 주민등록이 되어 있는 저소득층 초,중,고등학생\r\n    - 저소득층(기초생활수급자, 차상위계층, 한부모가족) 1세대 1명 지원\r\n    - 소득수준, 다자녀 등 가구원 구성형태 감안하여 우선순위 선정\r\n  ❍ 선정방법 : 각 동 행정복지센터에서 저소득층 대상자 추천\r\n  ❍ 사 업 비 : 432백만원(시비)\r\n    - 초등학생 : 1인당 월 100,000원\r\n    - 중·고등학생 : 1인당 월 130,000원\r\n  ❍ 지원방법 : 지역화폐(군포愛머니) 월 지원액 충전\r\n  ❍ 지원내용\r\n    - 학원 수강료(교과목, 예체능, 평생교육, 컴퓨터, 제2외국어,\r\n      논술 등 특기적성, 기타 진로 및 취업관련 학원 수업료)\r\n    - 서점 교재비\r\n  ❍ 저소득층 학생수요에 맞는 각종 교과목 및 예체능, 평생교육, 정보화 등 다양한 범위 내 학원 수강료 및 서점 도서비를 지원\r\n  ❍ 카드형 지역화폐를 지급하여 골목경제 활성화에 기여\r\n  ❍ 저소득층 가정 1세대 1명 지원을 원칙으로 하여 수혜가구 확대\r\n     ※ 전년도 기 지원 수혜자 및 타 바우처수혜 중복자 제외",
-      "apply": "방문신청",
-      "deadline": "2026.1.2. ~ 2026. 1. 9.",
-      "type": "기타(교육)",
-      "modifiedAt": "20261027162913",
-      "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=810367&bnefType=all&svcId=402000000122",
-      "source": "행정안전부 공공서비스(혜택) 정보",
-      "eligibilityStatus": "unverified"
-    },
-    {
-      "id": "gov24:402000000123",
-      "name": "군포시 초등학교 입학축하금 지원",
-      "provider": "경기도 군포시",
-      "providerType": "시군구",
-      "category": "보육·교육",
-      "audience": "입학일(3. 3.)부터 신청일까지 군포시에 주민등록(외국인은 체류지등록)을 둔 초등학교 1학년 입학생(초‧중등교육법 상 학교 및 이와 유사한 초등교육시설, 외국인등록자 포함)",
-      "criteria": "",
-      "benefit": "○ 지원대상: 입학일로부터 신청일 현재까지 군포시에 거주하는 초등학교(초‧중등교육법 상 학교 및 이와 유사한 초등교육시설) 1학년 신입생\r\n○ 지원내용: 입학축하금 10만원 지원(1회)\r\n○ 지원방법: 신청인 계좌로 지급",
-      "apply": "정부24온라인신청||방문신청",
-      "deadline": "2026. 3. 3. ~ 2026. 11. 30.",
-      "type": "현금",
-      "modifiedAt": "20261109171309",
-      "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2110602&bnefType=all&svcId=402000000123",
-      "source": "행정안전부 공공서비스(혜택) 정보",
-      "eligibilityStatus": "unverified"
-    },
-    {
-      "id": "gov24:402000000126",
-      "name": "군포시 청년 전월세 보증금 대출이자 지원",
-      "provider": "경기도 군포시",
-      "providerType": "시군구",
-      "category": "주거·자립",
-      "audience": "- 기준 중위소득 180% 이하 무주택세대구성 청년(19세~39세)\r\n- 전용면적 85㎡ 이하 주택 임차거주\r\n- 군포시 주민등록(임대차 계약서 주소지)",
-      "criteria": "",
-      "benefit": "전월세 보증금 대출잔액의 1%, 연 최대 100만원(최대 4회) 지원",
-      "apply": "방문신청",
-      "deadline": "2026.10.12~2026.10.30",
-      "type": "현금",
-      "modifiedAt": "20261031094757",
-      "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2116910&bnefType=all&svcId=402000000126",
       "source": "행정안전부 공공서비스(혜택) 정보",
       "eligibilityStatus": "unverified"
     },
@@ -45828,13 +45709,13 @@
       "provider": "경기도 군포시",
       "providerType": "시군구",
       "category": "보건·의료",
-      "audience": "- 군포시에 주민등록을 둔 만 50~64세 기초생활수급자\r\n- 군포시에 주민등록을 둔 만 14~64세 중증 장애인(1~3급)",
+      "audience": "- 군포시에 주민등록을 둔 50~64세 기초생활수급자\r\n- 군포시에 주민등록을 둔 15~64세 중증 장애인(1~3급)",
       "criteria": "",
-      "benefit": "취약계층 무료독감 예방접종\r\n\r\n-대상 \r\n  1. 군포시에 주민등록을 둔 만 50~64세 기초생활수급자\r\n  2. 군포시에 주민등록을 둔 만 14~64세 중증장애인(1~3급) 에게 무료로 독감 예방접종 서비스 지원\r\n\r\n- 기간 : 25.10.22~26.4.30.\r\n- 접종기관 :국포시 내 지정 위탁의료기관 58개소\r\n-준비사항 : 신분증 및 해당 증명서(수급자 증명서 또는 장애인 등록증 등)",
+      "benefit": "취약계층 무료독감 예방접종\r\n\r\n-대상 \r\n  1. 군포시에 주민등록을 둔 50~64세 기초생활수급자\r\n  2. 군포시에 주민등록을 둔 15~64세 중증장애인(1~3급) 에게 무료로 독감 예방접종 서비스 지원\r\n\r\n- 기간 : 26.10.15.~27.4.30.\r\n- 접종기관 :국포시 내 지정 위탁의료기관 58개소\r\n-준비사항 : 신분증 및 해당 증명서(수급자 증명서 또는 장애인 등록증 등)",
       "apply": "신청불필요",
-      "deadline": "2025.10.22~2026.04.30",
+      "deadline": "2026.10.15~2027.04.30",
       "type": "서비스(의료)",
-      "modifiedAt": "20261027161448",
+      "modifiedAt": "20261207175325",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2169696&bnefType=all&svcId=402000000142",
       "source": "행정안전부 공공서비스(혜택) 정보",
       "eligibilityStatus": "unverified"
@@ -45887,40 +45768,6 @@
       "type": "현금",
       "modifiedAt": "20261109171011",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2170323&bnefType=all&svcId=402000000145",
-      "source": "행정안전부 공공서비스(혜택) 정보",
-      "eligibilityStatus": "unverified"
-    },
-    {
-      "id": "gov24:402000000146",
-      "name": "청년 학자금대출 장기연체자 학자금상환 지원",
-      "provider": "경기도 군포시",
-      "providerType": "시군구",
-      "category": "보육·교육",
-      "audience": "□ 장기연체자 학자금상환 지원\r\n - 군포시에 1년 이상 주민등록을 두고 계속 거주중인 만19세 – 만39세 청년\r\n - 분활상환약정 1년 이상 유지하고 약정금액의 50%이상을 상환한 장기연체자 중 가구소득인정액이 기준중위소득 150% 이하인 자\r\n※ 장기연체채권 보유여부 등은 한국장학재단에서 별도심사",
-      "criteria": "",
-      "benefit": "❍ 사 업 명: 청년 학자금대출 장기연체자 지원사업\r\n  ❍ 사업기간: 2026년 상반기 예정\r\n  ❍ 추진방법: 공개모집\r\n  ❍ 사업내용 : 장기연체자 신용회복 지원, 장기연체자 학자금 상환 지원\r\n\r\n□ 장기연체자 학자금상환 지원\r\n - 지원액: 채무액 범위 내 최대 100만원\r\n - 주요내용: 부실채무를 꾸준히 변제한 청년의 경제적 재기를 위한 학자금 조기 상환 지원\r\n - 추진방법: 시에서 학자금 대출 원리금 일부를 지원\r\n                      ※  한국장학재단에 소요금액 교부[개인계좌로 지급되지 않음]\r\n - 예산액: 15,000천원(이차보전금)",
-      "apply": "기타 온라인신청",
-      "deadline": "2026년 상반기 예정",
-      "type": "현금",
-      "modifiedAt": "20261028164912",
-      "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2170518&bnefType=all&svcId=402000000146",
-      "source": "행정안전부 공공서비스(혜택) 정보",
-      "eligibilityStatus": "unverified"
-    },
-    {
-      "id": "gov24:402000000147",
-      "name": "청년 학자금대출 장기연체자 신용회복 지원",
-      "provider": "경기도 군포시",
-      "providerType": "시군구",
-      "category": "주거·자립",
-      "audience": "□ 장기연체자 신용회복 지원\r\n  - 군포시에 1년 이상 주민등록을 두고 계속 거주중인 만19세 – 만39세 청년\r\n  - 학자금대출 장기연체로 신용도판단정보가 등록된 자 ※신용도판단정보 등록여부 확인 한국장학재단 ☎1599-2250\r\n  ※ 장기연체채권 보유여부 등은 한국장학재단에서 별도심사",
-      "criteria": "",
-      "benefit": "❍ 사 업 명: 청년 학자금대출 장기연체자 지원사업\r\n  ❍ 사업기간: 2026년 상반기 예정\r\n  ❍ 추진방법: 공개모집\r\n  ❍ 사업내용 : 장기연체자 신용회복 지원, 장기연체자 학자금 상환 지원\r\n\r\n□ 장기연체자 신용회복 지원\r\n - 지원액: 채무액 범위 내 최대 100만원\r\n - 주요내용: 신용도판단정보를 해제하기 위한 분활상환약정 체결 시 필요한 초입금 및 원리금 지원으로 신용회복 기회 제공\r\n - 추진방법: 시에서 원리금 일부 지원, 한국장학재단은 신용도판단정보 등록 해제 및 대상자와 분할상환약정(지연배상금 전액 감면) 체결\r\n                     ※ 한국장학재단에 소요금액 교부[개인계좌로 지급되지 않음] \r\n- 예산액: 15,000천원(이차보전금)",
-      "apply": "기타 온라인신청",
-      "deadline": "2026년 상반기 예정",
-      "type": "현금",
-      "modifiedAt": "20261028164903",
-      "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2170519&bnefType=all&svcId=402000000147",
       "source": "행정안전부 공공서비스(혜택) 정보",
       "eligibilityStatus": "unverified"
     },
@@ -47276,10 +47123,10 @@
       "audience": "○ 지원대상: 입학일부터 신청일까지 하남시에 주민등록(외국인등록)을 둔 초등학교 1학년 입학생\r\n *초·중등교육법 제2조에 따른 학교 및 대안교육기관 포함\r\n * 하머니 카드 소지 후 신청인 명의 휴대전화에 경기지역화폐 앱 회원가입 및 카드 등록까지 완료 필수",
       "criteria": "",
       "benefit": "○ 지원대상 : 입학일부터 신청일 현재까지 계속하여 하남시에 주민등록을 둔 초등학교 1학년 신입생\\\r\n○ 신청자격 : 지원 대상자의 보호자(부모, 친권자, 후견인 등)\r\n○ 지원내용 : 1인당 지역화폐(하머니) 10만원\r\n★ 신청 전 하머니 카드를 소지하여야 합니다.(신청인 명의 휴대전화에 경기지역화폐 앱 회원가입 및 카드 등록까지 완료)                                                                           \r\n* 하머니 미소지자 중 최초 발급일 경우 주소지로 카드 발송 > 경기지역화폐 앱에 카드 등록 필수(재발급은 해당없음)\r\n○ 사  용  처 : 입학 관련 물품 판매 지역화폐 가맹점(문구, 서적, 안경, 의류, 가방 등)\r\n* 초등학교 입학 준비와 무관한 업종 사용 제한(음식점, 숙박업소, 약국, 학원, 병원 등)\r\n○ 사용기한 : 26년 12월 31까지 \r\n※ 방문 신청 필수 대상 : 관내 주소를 체류지로 외국인등록이 되어 있는 외국인 또는 부모가 아닌 법정대리인(후견인)이 신청하는 경우, 지역화폐를 최초로 발급받아야 하는 경우",
-      "apply": "정부24온라인신청||방문신청",
+      "apply": "방문신청",
       "deadline": "2026. 3. 3. ~  2026. 11. 30.",
       "type": "기타",
-      "modifiedAt": "20261102174758",
+      "modifiedAt": "20261130234900",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2168531&bnefType=all&svcId=404000000132",
       "source": "행정안전부 공공서비스(혜택) 정보",
       "eligibilityStatus": "unverified"
@@ -47398,7 +47245,7 @@
       "apply": "방문신청",
       "deadline": "신청시기 별도공고",
       "type": "현물",
-      "modifiedAt": "20261111161439",
+      "modifiedAt": "20261202091213",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1001615&bnefType=all&svcId=405000000635",
       "source": "행정안전부 공공서비스(혜택) 정보",
       "eligibilityStatus": "unverified"
@@ -48186,6 +48033,23 @@
       "eligibilityStatus": "unverified"
     },
     {
+      "id": "gov24:406000000515",
+      "name": "파주시 청년월세 지원",
+      "provider": "경기도 파주시",
+      "providerType": "시군구",
+      "category": "주거·자립",
+      "audience": "- 대상 : 19~39세 이하 부모와 별도 거주하는 무주택 청년가구\r\n  (주택기준) 임차보증금 1억원 이하, 월세 50만원 이하\r\n  (소득기준) 기준중위소득 120% 이하\r\n  (재산기준) 일반재산 1억5,000만원 이하(차량 2,500만원 이하)\r\n- 지원내용 : 월 10만원(가구당 최대 120만원/ 생애1회)",
+      "criteria": "",
+      "benefit": "- 대상 : 19~39세 이하 부모와 별도 거주하는 무주택 청년가구\r\n  (소득기준) 기준중위소득 120% 이하\r\n  (재산기준) 임차보증금 1억원 이하, 월세 50만원 이하\r\n- 지원내용 : 월 10만원(가구당 최대 120만원/ 생애1회)",
+      "apply": "기타 온라인신청",
+      "deadline": "상·하반기 모집 (모집기간 별도 공고)",
+      "type": "현금",
+      "modifiedAt": "20261204003000",
+      "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2167318&bnefType=all&svcId=406000000515",
+      "source": "행정안전부 공공서비스(혜택) 정보",
+      "eligibilityStatus": "unverified"
+    },
+    {
       "id": "gov24:406000000520",
       "name": "돌봄 취약가구 반려동물 의료서비스 등 지원",
       "provider": "경기도 파주시",
@@ -48216,23 +48080,6 @@
       "type": "기타",
       "modifiedAt": "20261104092738",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2168932&bnefType=all&svcId=406000000526",
-      "source": "행정안전부 공공서비스(혜택) 정보",
-      "eligibilityStatus": "unverified"
-    },
-    {
-      "id": "gov24:406000000532",
-      "name": "파주시 초등학교 입학축하금 지원",
-      "provider": "경기도 파주시",
-      "providerType": "시군구",
-      "category": "보육·교육",
-      "audience": "2026. 3. 1. 기준으로 파주시에 주민등록을 두고 초등학교 등에 최초로 입학하는 신입생(대안교육기관 초등과정 포함)\r\n*제외대상: 외국인등록번호를 부여받은 아동, 타시군 지급아동, 홈스쿨링 등",
-      "criteria": "",
-      "benefit": "초등학교 1학년 최초 입학아동이 있는 가정에 아동1인당 지역화폐 10만원을 지원",
-      "apply": "기타 온라인신청||방문신청",
-      "deadline": "온라인: 2026. 3. 1. ~ 8. 31. 오프라인: 2026.4. 16. ~ 8. 31.",
-      "type": "기타",
-      "modifiedAt": "20261130003000",
-      "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2168940&bnefType=all&svcId=406000000532",
       "source": "행정안전부 공공서비스(혜택) 정보",
       "eligibilityStatus": "unverified"
     },
@@ -52220,13 +52067,13 @@
       "provider": "강원특별자치도 강릉시",
       "providerType": "시군구",
       "category": "보육·교육",
-      "audience": "○ 공고일 현재 주민등록 주소지가 1년 이상 강릉시에 등록된 시민 또는 그 자녀로서,\r\n\r\n○ 고등학생 : 관내 고등학교에 재학중인 학생\r\n\r\n○ 대학생 : 다음 중 어느 하나에 해당하는 관내‧관외 소재 대학생\r\n - 관내 고등학교를 졸업한 자\r\n - 선발 공고일 현재 강릉시에 1년 이상 주소를 두고 계속 거주 중인 자\r\n - 부모‧친권자가 강릉시에 10년 이상 주소를 두고 계속 거주 중인 자\r\n\r\n○ 고등학생\r\n - 관내 학교에 재학 중인 학생으로서 입학, 재학 성적순위가 상위 3% 이내인 자(재학생은 전년도 1·2학기 성적으로 함)로, 장학금지원대상자 추천서(학교장 추천) 필요\r\n\r\n○ 대학생\r\n - 관내에서 고등학교를 졸업하였거나, 관내ㆍ관외 소재 대학생으로 선발\r\n - 재학생 : 직전 두 학기 평균 학업성적이 4.5기준에 4.2이상인 사람",
+      "audience": "○ 공고일 현재 주민등록 주소지가 1년 이상 강릉시에 등록된 시민 또는 그 자녀로서,\r\n\r\n○ 고등학생 : 관내 고등학교에 재학중인 학생\r\n\r\n○ 대학생 : 다음 중 어느 하나에 해당하는 관내‧관외 소재 대학생\r\n - 관내 고등학교를 졸업한 자\r\n - 선발 공고일 현재 강릉시에 1년 이상 주소를 두고 계속 거주 중인 자\r\n - 부모‧친권자가 강릉시에 10년 이상 주소를 두고 계속 거주 중인 자\r\n ※ 재학생 신청 자격\r\n         - 잔여 학기 수가 2개 학기 이상, 이수 학기 수가 2개 학기 이상인 자\r\n         - 학기당 최소 15학점 이상 취득자(직전 두 학기 기준, 계절학기 제외)\r\n\r\n○ 고등학생\r\n - 관내 학교에 재학 중인 학생으로서 입학, 재학 성적순위가 상위 3% 이내인 자(재학생은 전년도 1·2학기 성적으로 함)로, 장학금지원대상자 추천서(학교장 추천) 필요\r\n\r\n○ 대학생\r\n - 관내에서 고등학교를 졸업하였거나, 관내ㆍ관외 소재 대학생으로 선발\r\n - 재학생 : 직전 두 학기 평균 학업성적이 4.5기준에 4.2이상인 사람",
       "criteria": "",
       "benefit": "○ 지원대상 : 고등학생, 대학교 재학생 성적 우수자\r\n\r\n○ 지원내용 : 상반기, 하반기 2회 분납 형태로 장학금 지급\r\n - (고등학생) 100만원 / (대학생) 150만원\r\n\r\n○ 지원형태 : 현금 계좌이체",
       "apply": "방문신청||직접입력",
       "deadline": "접수기관 별 상이",
       "type": "현금(장학금)",
-      "modifiedAt": "20260507172430",
+      "modifiedAt": "20261207140530",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1001918&bnefType=all&svcId=420000000157",
       "source": "행정안전부 공공서비스(혜택) 정보",
       "eligibilityStatus": "unverified"
@@ -52254,13 +52101,13 @@
       "provider": "강원특별자치도 강릉시",
       "providerType": "시군구",
       "category": "보육·교육",
-      "audience": "○ 공고일 현재 주민등록 주소지가 1년이상 강릉시에 등록된 시민 또는 그 자녀로서,\r\n\r\n○ 대학생 : 다음 중 어느 하나에 해당하는 관내‧관외 소재 대학생\r\n - 관내 고등학교를 졸업한 자\r\n - 선발 공고일 현재 강릉시에 1년 이상 주소를 두고 계속 거주 중인 자\r\n - 부모‧친권자가 강릉시에 10년 이상 주소를 두고 계속 거주 중인 자\r\n\r\n○ 대학교 신입생\r\n - 수능성적 대학 입학생 : 수능영역(국어/수학/탐구(2과목)) 중 1등급 2개 영역 이상\r\n - 내신성적 대학 입학생 : 내신성적 상위 3%이내",
+      "audience": "○ 공고일 현재 주민등록 주소지가 1년이상 강릉시에 등록된 시민 또는 그 자녀로서,\r\n\r\n○ 대학생 : 다음 중 어느 하나에 해당하는 관내‧관외 소재 대학생\r\n - 관내 고등학교를 졸업한 자\r\n - 선발 공고일 현재 강릉시에 1년 이상 주소를 두고 계속 거주 중인 자\r\n - 부모‧친권자가 강릉시에 10년 이상 주소를 두고 계속 거주 중인 자\r\n ※ 재학생 신청 자격\r\n         - 잔여 학기 수가 2개 학기 이상, 이수 학기 수가 2개 학기 이상인 자\r\n         - 학기당 최소 15학점 이상 취득자(직전 두 학기 기준, 계절학기 제외)\r\n\r\n○ 대학교 신입생\r\n - 수능성적 대학 입학생 : 수능영역(국어/수학/탐구(2과목)) 중 1등급 2개 영역 이상\r\n - 내신성적 대학 입학생 : 내신성적 상위 3%이내",
       "criteria": "",
       "benefit": "○ 지원대상 : 대학교 신입생, 수능성적 및 내신성적에 따른 성적 우수자\r\n\r\n○ 지원내용 : 상반기, 하반기 2회 분납 형태로 장학금 지급\r\n - (대학생) 150만원\r\n\r\n○ 지원형태 : 현금 계좌이체",
       "apply": "방문신청||직접입력",
       "deadline": "접수기관 별 상이",
       "type": "현금(장학금)",
-      "modifiedAt": "20260507172500",
+      "modifiedAt": "20261207140416",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1002166&bnefType=all&svcId=420000000159",
       "source": "행정안전부 공공서비스(혜택) 정보",
       "eligibilityStatus": "unverified"
@@ -52277,7 +52124,7 @@
       "apply": "신청불필요",
       "deadline": "상시신청",
       "type": "현금(보험)",
-      "modifiedAt": "20260810105100",
+      "modifiedAt": "20261207110319",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1002168&bnefType=all&svcId=420000000160",
       "source": "행정안전부 공공서비스(혜택) 정보",
       "eligibilityStatus": "unverified"
@@ -52311,7 +52158,7 @@
       "apply": "방문신청",
       "deadline": "2026.01.01~2026.11.30",
       "type": "현금",
-      "modifiedAt": "20260810120653",
+      "modifiedAt": "20261207104338",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1002189&bnefType=all&svcId=420000000162",
       "source": "행정안전부 공공서비스(혜택) 정보",
       "eligibilityStatus": "unverified"
@@ -52407,13 +52254,13 @@
       "provider": "강원특별자치도 강릉시",
       "providerType": "시군구",
       "category": "보육·교육",
-      "audience": "○ 공고일 현재 주민등록 주소지가 1년이상 강릉시에 등록된 시민 또는 그 자녀로서,\r\n\r\n○ 고등학생 : 관내 고등학교에 재학중인 학생\r\n\r\n○ 대학생 : 다음 중 어느 하나에 해당하는 관내‧관외 소재 대학생\r\n - 관내 고등학교를 졸업한 자\r\n - 선발 공고일 현재 강릉시에 1년 이상 주소를 두고 계속 거주 중인 자\r\n - 부모‧친권자가 강릉시에 10년 이상 주소를 두고 계속 거주 중인 자\r\n\r\n○ 과학·수학·언어·예체능 등 특정분야 개인종목으로 전년도 광역시·도 단위 공인 대회에서 1위 또는 국제·전국 단위 공인대회에서 3위 이내 입상한 고등학생 및 대학생",
+      "audience": "○ 공고일 현재 주민등록 주소지가 1년이상 강릉시에 등록된 시민 또는 그 자녀로서,\r\n\r\n○ 고등학생 : 관내 고등학교에 재학중인 학생\r\n\r\n○ 대학생 : 다음 중 어느 하나에 해당하는 관내‧관외 소재 대학생\r\n - 관내 고등학교를 졸업한 자\r\n - 선발 공고일 현재 강릉시에 1년 이상 주소를 두고 계속 거주 중인 자\r\n - 부모‧친권자가 강릉시에 10년 이상 주소를 두고 계속 거주 중인 자\r\n ※ 재학생 신청 자격\r\n         - 잔여 학기 수가 2개 학기 이상, 이수 학기 수가 2개 학기 이상인 자\r\n         - 학기당 최소 15학점 이상 취득자(직전 두 학기 기준, 계절학기 제외)\r\n\r\n○ 과학·수학·언어·예체능 등 특정분야 개인종목으로 전년도 광역시·도 단위 공인 대회에서 1위 또는 국제·전국 단위 공인대회에서 3위 이내 입상한 고등학생 및 대학생",
       "criteria": "",
       "benefit": "○ 지원대상 : 고등학생 및 대학생 중 과학·수학·언어·예체능 등 특정분야의 우수자\r\n\r\n○ 지원내용 : 상반기, 하반기 2회 분납 형태로 장학금 지급\r\n - (고등학생) 100만원 / (대학생) 150만원\r\n\r\n○ 지원형태 : 현금 계좌이체",
       "apply": "방문신청||직접입력",
       "deadline": "접수기관 별 상이",
       "type": "현금(장학금)",
-      "modifiedAt": "20260507172448",
+      "modifiedAt": "20261207141013",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1004352&bnefType=all&svcId=420000000168",
       "source": "행정안전부 공공서비스(혜택) 정보",
       "eligibilityStatus": "unverified"
@@ -52458,13 +52305,13 @@
       "provider": "강원특별자치도 강릉시",
       "providerType": "시군구",
       "category": "보육·교육",
-      "audience": "○ 공고일 현재 주민등록 주소지가 1년 이상 강릉시에 등록된 시민 또는 그 자녀\r\n\r\n○ 고등학생 : 관내 고등학교에 재학중인 학생\r\n\r\n○ 대학생 : 다음 중 어느 하나에 해당하는 관내‧관외 소재 대학생\r\n - 관내 고등학교를 졸업한 자\r\n - 선발 공고일 현재 강릉시에 1년 이상 주소를 두고 계속 거주 중인 자\r\n - 부모‧친권자가 강릉시에 10년 이상 주소를 두고 계속 거주 중인 자\r\n\r\n○ 국민기초생활수급자 및 차상위 계층의 자녀 또는 본인",
+      "audience": "○ 공고일 현재 주민등록 주소지가 1년 이상 강릉시에 등록된 시민 또는 그 자녀\r\n\r\n○ 고등학생 : 관내 고등학교에 재학중인 학생\r\n\r\n○ 대학생 : 다음 중 어느 하나에 해당하는 관내‧관외 소재 대학생\r\n - 관내 고등학교를 졸업한 자\r\n - 선발 공고일 현재 강릉시에 1년 이상 주소를 두고 계속 거주 중인 자\r\n - 부모‧친권자가 강릉시에 10년 이상 주소를 두고 계속 거주 중인 자\r\n ※ 재학생 신청 자격\r\n         - 잔여 학기 수가 2개 학기 이상, 이수 학기 수가 2개 학기 이상인 자\r\n         - 학기당 최소 15학점 이상 취득자(직전 두 학기 기준, 계절학기 제외)\r\n\r\n○ 국민기초생활수급자 및 차상위 계층의 자녀 또는 본인\r\n\r\n○ 고등학생\r\n - 입학생 및 재학생으로 성적이 상위 40% 이내(전년도 1‧2학기 성적)\r\n - 품행이 단정하고 타의 모범이 되는 학생중 학교장이 추천하는 자\r\n\r\n○ 대학생\r\n - 입학생으로 대학 수능성적이 수능영역 중 4등급이 2개 영역 이상\r\n ※ 수능영역: 국어/수학/탐구(2과목)\r\n - 입학생으로 대학 내신성적이 상위 40% 이내\r\n - 재학생으로 직전 두 학기 평균 성적이 3.0 이상(4.5 기준)",
       "criteria": "",
       "benefit": "○ 지원대상 : 고등학생 및 대학생 중 가정형편이 어려운 자\r\n\r\n○ 지원내용 : 상반기, 하반기 2회 분납 형태로 장학금 지급\r\n - (고등학생) 100만원 / (대학생) 150만원\r\n\r\n○ 지원형태 : 현금 계좌이체",
       "apply": "방문신청||직접입력",
       "deadline": "접수기관 별 상이",
       "type": "현금(장학금)",
-      "modifiedAt": "20260507172510",
+      "modifiedAt": "20261207140931",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1006038&bnefType=all&svcId=420000000174",
       "source": "행정안전부 공공서비스(혜택) 정보",
       "eligibilityStatus": "unverified"
@@ -52498,7 +52345,7 @@
       "apply": "방문신청",
       "deadline": "상시신청",
       "type": "현금",
-      "modifiedAt": "20260831191245",
+      "modifiedAt": "20261207104401",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1006357&bnefType=all&svcId=420000000176",
       "source": "행정안전부 공공서비스(혜택) 정보",
       "eligibilityStatus": "unverified"
@@ -52549,7 +52396,7 @@
       "apply": "정부24온라인신청||방문신청",
       "deadline": "상시신청",
       "type": "이용권",
-      "modifiedAt": "20261111175842",
+      "modifiedAt": "20261207104145",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2133718&bnefType=all&svcId=420100000006",
       "source": "행정안전부 공공서비스(혜택) 정보",
       "eligibilityStatus": "unverified"
@@ -52566,7 +52413,7 @@
       "apply": "방문신청",
       "deadline": "2026.02.19~2026.04.30",
       "type": "이용권",
-      "modifiedAt": "20260930234900",
+      "modifiedAt": "20261207104153",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2172833&bnefType=all&svcId=420100000007",
       "source": "행정안전부 공공서비스(혜택) 정보",
       "eligibilityStatus": "unverified"
@@ -52668,7 +52515,7 @@
       "apply": "기타 온라인신청||방문신청",
       "deadline": "별도 공고에 따름(매년 연초)",
       "type": "현금(장학금)",
-      "modifiedAt": "20261111164052",
+      "modifiedAt": "20261202130200",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1002218&bnefType=all&svcId=421000000632",
       "source": "행정안전부 공공서비스(혜택) 정보",
       "eligibilityStatus": "unverified"
@@ -52685,7 +52532,7 @@
       "apply": "방문신청",
       "deadline": "상시신청",
       "type": "현물",
-      "modifiedAt": "20261106131705",
+      "modifiedAt": "20261202143329",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1002219&bnefType=all&svcId=421000000633",
       "source": "행정안전부 공공서비스(혜택) 정보",
       "eligibilityStatus": "unverified"
@@ -52719,7 +52566,7 @@
       "apply": "방문신청",
       "deadline": "상시신청",
       "type": "현물",
-      "modifiedAt": "20261106132824",
+      "modifiedAt": "20261202143309",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1003822&bnefType=all&svcId=421000000635",
       "source": "행정안전부 공공서비스(혜택) 정보",
       "eligibilityStatus": "unverified"
@@ -52736,7 +52583,7 @@
       "apply": "방문신청",
       "deadline": "상시신청",
       "type": "현물",
-      "modifiedAt": "20261106132913",
+      "modifiedAt": "20261202143251",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1004590&bnefType=all&svcId=421000000637",
       "source": "행정안전부 공공서비스(혜택) 정보",
       "eligibilityStatus": "unverified"
@@ -53518,7 +53365,7 @@
       "apply": "방문신청",
       "deadline": "상시신청",
       "type": "현금",
-      "modifiedAt": "20261109150424",
+      "modifiedAt": "20261204100032",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1001837&bnefType=all&svcId=423000000471",
       "source": "행정안전부 공공서비스(혜택) 정보",
       "eligibilityStatus": "unverified"
@@ -53603,7 +53450,7 @@
       "apply": "방문신청",
       "deadline": "상시신청",
       "type": "현금",
-      "modifiedAt": "20261104143502",
+      "modifiedAt": "20261207131006",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1004707&bnefType=all&svcId=423000000482",
       "source": "행정안전부 공공서비스(혜택) 정보",
       "eligibilityStatus": "unverified"
@@ -54249,7 +54096,7 @@
       "apply": "방문신청",
       "deadline": "상시신청",
       "type": "현물",
-      "modifiedAt": "20261109104917",
+      "modifiedAt": "20261203132532",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1000019&bnefType=all&svcId=425000000625",
       "source": "행정안전부 공공서비스(혜택) 정보",
       "eligibilityStatus": "unverified"
@@ -54566,13 +54413,13 @@
       "provider": "강원특별자치도 홍천군",
       "providerType": "시군구",
       "category": "주거·자립",
-      "audience": "○ 청년\r\n- 18세 이상 39세 이하의 무주택자로서 소득·자동차 등 입주자격을 충족하는 사람\r\n- 혼인 중이 아닐 것\r\n○ 신혼부부 및 한부모가정\r\n- 혼인 중인 사람으로서 혼인기간이 7년(전 배우자였던 사람과 재혼하는 경우에는 이전 혼인기간을 포함) 이내인 사람 \r\n- 예비신혼부부 (혼인을 계획 중이며 해당 주택의 입주 전까지 혼인사실을 증명할 수 있는 사람)\r\n- 6세 이하 자녀(2019.11.30. 이후 출생)를 둔 한부모가족 (자녀가 신청자와 동일한 세대별 주민등록표에 등재된 경우에 한함)\r\n○ 주거약자\r\n- 「장애인복지법」 제2조제2항에 해당하는 장애인\r\n- 「국가유공자 등 예우 및 지원에 관한 법률」에 따른 국가유공자로서 상이등급 1급부터 7급까지의 판정을 받은 자\r\n- 「보훈보상대상자 지원에 관한 법률」에 따른 보훈보상대상자로서 상이등급 1급부터 7급까지의 판정을 받은 자\r\n-「5ㆍ18민주유공자예우에 관한 법률」에 따라 등록된 5ㆍ18민주화운동부상자로서 신체장해등급 1급부터 14급까지의 판정을 받은 자\r\n- 종전의 「국가유공자 등 예우 및 지원에 관한 법률」(법률 제11041호로 개정되기 전의 것을 말함) 제73조의2에 따라 국가유공자에 준하는 군경 등으로 등록된 사람(법률 제11041호 국가유공자 등 예우 및 지원에 관한 법률 일부개정법률 부칙 제12조제2항에 따라 등록된 사람을 포함)으로서 상이등급 1급부터 7급까지의 판정을 받은 사람",
+      "audience": "○ 청년\r\n- 18세 이상 39세 이하의 무주택자로서 소득·자동차 등 입주자격을 충족하는 사람\r\n- 혼인 중이 아닐 것\r\n○ 신혼부부 및 한부모가정\r\n- 혼인 중인 사람으로서 혼인기간이 7년(전 배우자였던 사람과 재혼하는 경우에는 이전 혼인기간을 포함) 이내인 사람 \r\n- 예비신혼부부 (혼인을 계획 중이며 해당 주택의 입주 전까지 혼인사실을 증명할 수 있는 사람)\r\n- 6세 이하 자녀(2019.12.02. 이후 출생)를 둔 한부모가족 (자녀가 신청자와 동일한 세대별 주민등록표에 등재된 경우에 한함)\r\n○ 주거약자\r\n- 「장애인복지법」 제2조제2항에 해당하는 장애인\r\n- 「국가유공자 등 예우 및 지원에 관한 법률」에 따른 국가유공자로서 상이등급 1급부터 7급까지의 판정을 받은 자\r\n- 「보훈보상대상자 지원에 관한 법률」에 따른 보훈보상대상자로서 상이등급 1급부터 7급까지의 판정을 받은 자\r\n-「5ㆍ18민주유공자예우에 관한 법률」에 따라 등록된 5ㆍ18민주화운동부상자로서 신체장해등급 1급부터 14급까지의 판정을 받은 자\r\n- 종전의 「국가유공자 등 예우 및 지원에 관한 법률」(법률 제11041호로 개정되기 전의 것을 말함) 제73조의2에 따라 국가유공자에 준하는 군경 등으로 등록된 사람(법률 제11041호 국가유공자 등 예우 및 지원에 관한 법률 일부개정법률 부칙 제12조제2항에 따라 등록된 사람을 포함)으로서 상이등급 1급부터 7급까지의 판정을 받은 사람",
       "criteria": "",
       "benefit": "통합공공임대주택 80세대(37㎡ 66호, 47㎡ 14호)\r\n대지면적 3,653㎡, 연면적 7,326.58㎡, 지하1층/지상13층 1동\r\n청년 62호, 신혼부부 14호, 주거약자 4호",
-      "apply": "정부24온라인신청||방문신청",
+      "apply": "방문신청",
       "deadline": "2026.12.14~2026.12.18",
       "type": "기타",
-      "modifiedAt": "20261125094226",
+      "modifiedAt": "20261207175957",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2191622&bnefType=all&svcId=425100000009",
       "source": "행정안전부 공공서비스(혜택) 정보",
       "eligibilityStatus": "unverified"
@@ -55320,7 +55167,7 @@
       "apply": "방문신청",
       "deadline": "1월 중",
       "type": "현금",
-      "modifiedAt": "20261111151510",
+      "modifiedAt": "20261204093802",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1000564&bnefType=all&svcId=427000000198",
       "source": "행정안전부 공공서비스(혜택) 정보",
       "eligibilityStatus": "unverified"
@@ -55405,7 +55252,7 @@
       "apply": "방문신청",
       "deadline": "1월 중",
       "type": "현물",
-      "modifiedAt": "20261111162509",
+      "modifiedAt": "20261204093904",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1002081&bnefType=all&svcId=427000000206",
       "source": "행정안전부 공공서비스(혜택) 정보",
       "eligibilityStatus": "unverified"
@@ -56204,7 +56051,7 @@
       "apply": "방문신청",
       "deadline": "상시신청",
       "type": "현금",
-      "modifiedAt": "20261111091203",
+      "modifiedAt": "20261204093643",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1000426&bnefType=all&svcId=428000000103",
       "source": "행정안전부 공공서비스(혜택) 정보",
       "eligibilityStatus": "unverified"
@@ -56238,7 +56085,7 @@
       "apply": "방문신청",
       "deadline": "상시신청",
       "type": "현물",
-      "modifiedAt": "20261112103817",
+      "modifiedAt": "20261204085147",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1000654&bnefType=all&svcId=428000000105",
       "source": "행정안전부 공공서비스(혜택) 정보",
       "eligibilityStatus": "unverified"
@@ -57717,7 +57564,7 @@
       "apply": "방문신청",
       "deadline": "상시신청",
       "type": "현금(융자)",
-      "modifiedAt": "20261110110739",
+      "modifiedAt": "20261202154531",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1003657&bnefType=all&svcId=432000000239",
       "source": "행정안전부 공공서비스(혜택) 정보",
       "eligibilityStatus": "unverified"
@@ -58346,7 +58193,7 @@
       "apply": "신청불필요",
       "deadline": "상시신청",
       "type": "현물",
-      "modifiedAt": "20261022090248",
+      "modifiedAt": "20261201112419",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1004678&bnefType=all&svcId=434000000108",
       "source": "행정안전부 공공서비스(혜택) 정보",
       "eligibilityStatus": "unverified"
@@ -58720,7 +58567,7 @@
       "apply": "방문신청",
       "deadline": "상시신청",
       "type": "기타",
-      "modifiedAt": "20261104152032",
+      "modifiedAt": "20261207101900",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2153323&bnefType=all&svcId=435100000004",
       "source": "행정안전부 공공서비스(혜택) 정보",
       "eligibilityStatus": "unverified"
@@ -59423,23 +59270,6 @@
       "eligibilityStatus": "unverified"
     },
     {
-      "id": "gov24:439000000882",
-      "name": "미취업 청년 어학·자격증 취득 지원",
-      "provider": "충청북도 충주시",
-      "providerType": "시군구",
-      "category": "행정·안전",
-      "audience": "□ 지원조건 : 아래의 요건을 모두 충족하는 자\r\n (연령기준) 19~39세(1987.1.1.~2007.12.31.)\r\n\r\n (거주기간) 신청일 기준 1년 이상 충주시에 주민등록을 두고 있는 자\r\n\r\n (수강기준) 2026.1.1.~11.30. 기간 내 수강을 시작하여 완료한 자\r\n  ※ 지원분야 시험을 응시하기 위한 학원* 및 직업능력개발시설**에서 수강한 경우로 한정\r\n   * 교육청에 등록된 학원(나이스교육정보개방포털>데이터셋>학원교습소정보에서 조회가능한 학원(교습소 제외)\r\n   ** 직업능력개발시설(고용24>기업>직업능력개발>훈련기관·강사>훈련기관평가정보>집체훈련·원격훈련에서 확인\r\n\r\n (미취업기준) 수강시작일~수강완료일 기준 미취업자*\r\n  ※ 수강완료일 이후에 취업 또는 사업자등록을 한 경우는 신청 가능\r\n   * 미취업자 : 아래 요건을 모두 충족하는 자\r\n    ① 건강보험 자격득실 확인서 상 직장가입자가 아닌 자\r\n      ※ 단, 1년 이하 비정규직 단기근로자는 신청 가능(근로계약서 등 증빙 필요)\r\n    ② 사실증명(사업자등록사실여부) 상 사업자등록을 하지 않은 자\r\n      ※ 단, 수강시작일 전 휴업 또는 폐업한 자는 신청 가능(휴·폐업증명서 등 증빙 필요)",
-      "criteria": "",
-      "benefit": "○ 충주시 거주 19~39세 미취업 청년들의 어학·자격증 취득을 위한 수강료 1인 연 최대 30만원 지원\r\n※ 지원분야 : 어학·자격시험 907종(자세한 사항은 충주시청 홈페이지 내 공고문 참고)",
-      "apply": "정부24온라인신청||방문신청",
-      "deadline": "2026.01.01~2026.11.30",
-      "type": "현금",
-      "modifiedAt": "20261110160631",
-      "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2170430&bnefType=all&svcId=439000000882",
-      "source": "행정안전부 공공서비스(혜택) 정보",
-      "eligibilityStatus": "unverified"
-    },
-    {
       "id": "gov24:439000000883",
       "name": "청년농업인 선도농가 실습지원",
       "provider": "충청북도 충주시",
@@ -60131,7 +59961,7 @@
       "apply": "정부24온라인신청||방문신청",
       "deadline": "상시신청",
       "type": "현금",
-      "modifiedAt": "20261026102157",
+      "modifiedAt": "20261203104341",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2116204&bnefType=all&svcId=440000000189",
       "source": "행정안전부 공공서비스(혜택) 정보",
       "eligibilityStatus": "unverified"
@@ -60148,7 +59978,7 @@
       "apply": "정부24온라인신청||방문신청",
       "deadline": "상시신청",
       "type": "현금",
-      "modifiedAt": "20261026102329",
+      "modifiedAt": "20261203104235",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2118805&bnefType=all&svcId=440000000192",
       "source": "행정안전부 공공서비스(혜택) 정보",
       "eligibilityStatus": "unverified"
@@ -60335,7 +60165,7 @@
       "apply": "방문신청",
       "deadline": "상시신청",
       "type": "기타(교육)",
-      "modifiedAt": "20261110151457",
+      "modifiedAt": "20261202090335",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1003326&bnefType=all&svcId=442000000107",
       "source": "행정안전부 공공서비스(혜택) 정보",
       "eligibilityStatus": "unverified"
@@ -60556,7 +60386,7 @@
       "apply": "방문신청",
       "deadline": "상시신청",
       "type": "현금",
-      "modifiedAt": "20261110112219",
+      "modifiedAt": "20261202090412",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1004429&bnefType=all&svcId=442000000120",
       "source": "행정안전부 공공서비스(혜택) 정보",
       "eligibilityStatus": "unverified"
@@ -62817,7 +62647,7 @@
       "apply": "방문신청",
       "deadline": "연초(1~2월 경)",
       "type": "현금",
-      "modifiedAt": "20261112113414",
+      "modifiedAt": "20261207085716",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1004152&bnefType=all&svcId=446000000114",
       "source": "행정안전부 공공서비스(혜택) 정보",
       "eligibilityStatus": "unverified"
@@ -62902,7 +62732,7 @@
       "apply": "방문신청",
       "deadline": "상시신청",
       "type": "현금",
-      "modifiedAt": "20261110111841",
+      "modifiedAt": "20261207180904",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1005869&bnefType=all&svcId=446000000122",
       "source": "행정안전부 공공서비스(혜택) 정보",
       "eligibilityStatus": "unverified"
@@ -64415,7 +64245,7 @@
       "apply": "기타 온라인신청||방문신청",
       "deadline": "통장 유형별 모집기간이 상이하므로 자세한 사항은 주민센터 문의 또는 자산형성 포털(hope.welfareinfo.or.kr) 참조",
       "type": "현금",
-      "modifiedAt": "20261111153148",
+      "modifiedAt": "20261203172202",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1000213&bnefType=all&svcId=449000000101",
       "source": "행정안전부 공공서비스(혜택) 정보",
       "eligibilityStatus": "unverified"
@@ -64466,7 +64296,7 @@
       "apply": "정부24온라인신청||방문신청",
       "deadline": "상시신청",
       "type": "현금",
-      "modifiedAt": "20261109110348",
+      "modifiedAt": "20261204144648",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1000414&bnefType=all&svcId=449000000104",
       "source": "행정안전부 공공서비스(혜택) 정보",
       "eligibilityStatus": "unverified"
@@ -64497,10 +64327,10 @@
       "audience": "○ 공고일 기준 본인이 천안시에 주민등록을 두고 있거나 직계존속이 1년 이상 천안에 주민등록을 두고 있는 대학 재학생, 휴학생 및 졸업 후 2년 이내 미취업자 중 대출 당시 가구소득이 1~8분위에 속한 자",
       "criteria": "",
       "benefit": "○ 2017년부터 대출받은 학자금의 공고일 기준 직전 학기 발생 이자 지원(1학기분)",
-      "apply": "방문신청",
+      "apply": "기타 온라인신청||방문신청",
       "deadline": "매년 1월, 6월경",
       "type": "현금(융자)",
-      "modifiedAt": "20261110085415",
+      "modifiedAt": "20261201133203",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1000451&bnefType=all&svcId=449000000106",
       "source": "행정안전부 공공서비스(혜택) 정보",
       "eligibilityStatus": "unverified"
@@ -64517,7 +64347,7 @@
       "apply": "정부24온라인신청||방문신청",
       "deadline": "상시신청",
       "type": "현금",
-      "modifiedAt": "20261109133459",
+      "modifiedAt": "20261203171218",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1000604&bnefType=all&svcId=449000000107",
       "source": "행정안전부 공공서비스(혜택) 정보",
       "eligibilityStatus": "unverified"
@@ -64806,7 +64636,7 @@
       "apply": "방문신청",
       "deadline": "2025.02.01~2025.03.13",
       "type": "현물",
-      "modifiedAt": "20261110152552",
+      "modifiedAt": "20261204143826",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1005525&bnefType=all&svcId=449000000127",
       "source": "행정안전부 공공서비스(혜택) 정보",
       "eligibilityStatus": "unverified"
@@ -64857,7 +64687,7 @@
       "apply": "정부24온라인신청||방문신청",
       "deadline": "상시신청",
       "type": "현금",
-      "modifiedAt": "20261104100249",
+      "modifiedAt": "20261204092723",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=804792&bnefType=all&svcId=449000000130",
       "source": "행정안전부 공공서비스(혜택) 정보",
       "eligibilityStatus": "unverified"
@@ -65279,10 +65109,10 @@
       "audience": "주민등록상 천안시에 거주하는 18세~39세 청년",
       "criteria": "",
       "benefit": "시기 : 동계 하계 연2회운영\r\n내용: 청년들에게 시청, 사업소, 구청 등 행정체험 기회 제공(약 한달간 진행)",
-      "apply": "직접입력",
+      "apply": "기타 온라인신청||직접입력",
       "deadline": "하계(5월말) 동계(11월말)",
       "type": "서비스(일자리)",
-      "modifiedAt": "20261111135425",
+      "modifiedAt": "20261202091650",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2170437&bnefType=all&svcId=449000000523",
       "source": "행정안전부 공공서비스(혜택) 정보",
       "eligibilityStatus": "unverified"
@@ -66455,7 +66285,7 @@
       "apply": "방문신청",
       "deadline": "월별 공고시 기간설정",
       "type": "현금",
-      "modifiedAt": "20261111162130",
+      "modifiedAt": "20261202163132",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1002520&bnefType=all&svcId=451000000118",
       "source": "행정안전부 공공서비스(혜택) 정보",
       "eligibilityStatus": "unverified"
@@ -66710,7 +66540,7 @@
       "apply": "방문신청",
       "deadline": "상시신청",
       "type": "현금",
-      "modifiedAt": "20261110145812",
+      "modifiedAt": "20261202163148",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1003897&bnefType=all&svcId=451000000135",
       "source": "행정안전부 공공서비스(혜택) 정보",
       "eligibilityStatus": "unverified"
@@ -67118,7 +66948,7 @@
       "apply": "방문신청",
       "deadline": "접수기관 별 상이",
       "type": "현물",
-      "modifiedAt": "20261110164514",
+      "modifiedAt": "20261203100551",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1000201&bnefType=all&svcId=452000000102",
       "source": "행정안전부 공공서비스(혜택) 정보",
       "eligibilityStatus": "unverified"
@@ -67186,7 +67016,7 @@
       "apply": "정부24온라인신청||방문신청",
       "deadline": "상시신청",
       "type": "현금",
-      "modifiedAt": "20261110144439",
+      "modifiedAt": "20261202175603",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1001011&bnefType=all&svcId=452000000111",
       "source": "행정안전부 공공서비스(혜택) 정보",
       "eligibilityStatus": "unverified"
@@ -67305,7 +67135,7 @@
       "apply": "방문신청",
       "deadline": "접수기관 별 상이",
       "type": "현물",
-      "modifiedAt": "20261111172107",
+      "modifiedAt": "20261203100520",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1003891&bnefType=all&svcId=452000000149",
       "source": "행정안전부 공공서비스(혜택) 정보",
       "eligibilityStatus": "unverified"
@@ -67609,9 +67439,9 @@
       "criteria": "",
       "benefit": "? 지원대상 및 기준\r\n ○ (지원대상) \r\n   - 고용노동부 육아휴직 대체인력 지원금을 지원받는(우선지원대상기업)\r\n     사업장에서 근무하는 육아휴직 대체근로자\r\n ○ (근로자 요건) \r\n   - 육아휴직 등 대체인력으로 신규 채용되어 동일 사업장에 3개월 \r\n     이상 실근무한 자\r\n   - 사업주(법인인 경우 대표이사)의 배우자, 직계 존·비속, 4촌 이내의 \r\n     친인척 관계에 해당하지 않을 것\r\n   - 타 지자체 대체인력 근로자 인센티브 수급 이력이 없을 것\r\n   - 외국인 근로자가 아닐 것. 단, 외국인 중 거주(F-2), 영주(F-5), \r\n     결혼이민자(F-6)인 경우 또는 대체인력이 고용보험에 가입한 외국인인\r\n     경우에는 지원 가능\r\n ○ (주소지 기준) \r\n   - 사업장의 소재지는 아산시 관내로 한정 \r\n   - 근로자의 주민등록상 주소지는 제한하지 않음\r\n\r\n? 지원내용 및 지급기준\r\n ○ (지원내용) 동일 사업장 계속근로 시 3개월 근속 100만원\r\n ○ (신청방법)방문 또는 정부24 온라인 신청\r\n ○ (지원한도) 근로자 1인당 1회(사업장 변경·중복 지원 불가)\r\n   - 접수 순번 기준으로 선착순 지급 및 사업예산 소진 시 조기 종료",
       "apply": "정부24온라인신청||방문신청",
-      "deadline": "2026. 9.7. ~ 2026. 11. 30. 예산 소진시 종료",
+      "deadline": "2026. 9.7. ~ 2026. 12. 15. 예산 소진시 종료",
       "type": "현금",
-      "modifiedAt": "20261110183608",
+      "modifiedAt": "20261201142205",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2188216&bnefType=all&svcId=452000000353",
       "source": "행정안전부 공공서비스(혜택) 정보",
       "eligibilityStatus": "unverified"
@@ -68342,7 +68172,7 @@
       "apply": "정부24온라인신청||방문신청",
       "deadline": "상시신청",
       "type": "현금",
-      "modifiedAt": "20260730102438",
+      "modifiedAt": "20261130100041",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1000126&bnefType=all&svcId=454000000102",
       "source": "행정안전부 공공서비스(혜택) 정보",
       "eligibilityStatus": "unverified"
@@ -68478,7 +68308,7 @@
       "apply": "정부24온라인신청||방문신청",
       "deadline": "매년 1월 중(지자체 사정에 따라 기간이 변경될 수 있음)",
       "type": "현물",
-      "modifiedAt": "20260814171151",
+      "modifiedAt": "20261201113001",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1001842&bnefType=all&svcId=454000000114",
       "source": "행정안전부 공공서비스(혜택) 정보",
       "eligibilityStatus": "unverified"
@@ -68512,7 +68342,7 @@
       "apply": "방문신청",
       "deadline": "상시신청",
       "type": "현물",
-      "modifiedAt": "20260730102300",
+      "modifiedAt": "20261130095936",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1002256&bnefType=all&svcId=454000000116",
       "source": "행정안전부 공공서비스(혜택) 정보",
       "eligibilityStatus": "unverified"
@@ -68563,7 +68393,7 @@
       "apply": "방문신청",
       "deadline": "매년 1월 중(지자체 사정에 따라 기간이 변경될 수 있음)",
       "type": "현물",
-      "modifiedAt": "20260814171200",
+      "modifiedAt": "20261201112929",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1002484&bnefType=all&svcId=454000000120",
       "source": "행정안전부 공공서비스(혜택) 정보",
       "eligibilityStatus": "unverified"
@@ -68580,7 +68410,7 @@
       "apply": "정부24온라인신청||방문신청",
       "deadline": "매년 2월 중(지자체 사정에 따라 기간이 변경될 수 있음)",
       "type": "현물",
-      "modifiedAt": "20260814171208",
+      "modifiedAt": "20261201112840",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1002485&bnefType=all&svcId=454000000121",
       "source": "행정안전부 공공서비스(혜택) 정보",
       "eligibilityStatus": "unverified"
@@ -68733,7 +68563,7 @@
       "apply": "방문신청",
       "deadline": "상시신청",
       "type": "현금",
-      "modifiedAt": "20260915101155",
+      "modifiedAt": "20261130095952",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1003874&bnefType=all&svcId=454000000134",
       "source": "행정안전부 공공서비스(혜택) 정보",
       "eligibilityStatus": "unverified"
@@ -68835,7 +68665,7 @@
       "apply": "방문신청",
       "deadline": "2월 중(지자체 사정에 따라 기간이 변경될 수 있음)",
       "type": "현물",
-      "modifiedAt": "20261111170538",
+      "modifiedAt": "20261201112752",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1004129&bnefType=all&svcId=454000000141",
       "source": "행정안전부 공공서비스(혜택) 정보",
       "eligibilityStatus": "unverified"
@@ -68937,7 +68767,7 @@
       "apply": "방문신청",
       "deadline": "상시신청",
       "type": "현금",
-      "modifiedAt": "20260730102323",
+      "modifiedAt": "20261130100015",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1004653&bnefType=all&svcId=454000000150",
       "source": "행정안전부 공공서비스(혜택) 정보",
       "eligibilityStatus": "unverified"
@@ -68954,7 +68784,7 @@
       "apply": "정부24온라인신청||방문신청",
       "deadline": "상시신청",
       "type": "현물",
-      "modifiedAt": "20260730102454",
+      "modifiedAt": "20261130100004",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1004661&bnefType=all&svcId=454000000151",
       "source": "행정안전부 공공서비스(혜택) 정보",
       "eligibilityStatus": "unverified"
@@ -69056,7 +68886,7 @@
       "apply": "정부24온라인신청||방문신청",
       "deadline": "매년 2월 중(지자체 사정에 따라 기간이 변경될 수 있음)",
       "type": "현물",
-      "modifiedAt": "20260814171135",
+      "modifiedAt": "20261201113042",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1005792&bnefType=all&svcId=454000000160",
       "source": "행정안전부 공공서비스(혜택) 정보",
       "eligibilityStatus": "unverified"
@@ -69073,7 +68903,7 @@
       "apply": "정부24온라인신청||방문신청",
       "deadline": "상시신청",
       "type": "현물",
-      "modifiedAt": "20260730102427",
+      "modifiedAt": "20261130100029",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1005843&bnefType=all&svcId=454000000162",
       "source": "행정안전부 공공서비스(혜택) 정보",
       "eligibilityStatus": "unverified"
@@ -69192,7 +69022,7 @@
       "apply": "정부24온라인신청||방문신청",
       "deadline": "상시신청",
       "type": "현금",
-      "modifiedAt": "20260814170717",
+      "modifiedAt": "20261201105810",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2109602&bnefType=all&svcId=454000000179",
       "source": "행정안전부 공공서비스(혜택) 정보",
       "eligibilityStatus": "unverified"
@@ -69209,7 +69039,7 @@
       "apply": "방문신청",
       "deadline": "2026년  9월 중",
       "type": "현금",
-      "modifiedAt": "20260814170659",
+      "modifiedAt": "20261202083908",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2109921&bnefType=all&svcId=454000000180",
       "source": "행정안전부 공공서비스(혜택) 정보",
       "eligibilityStatus": "unverified"
@@ -69277,7 +69107,7 @@
       "apply": "방문신청",
       "deadline": "상시신청",
       "type": "현물",
-      "modifiedAt": "20260814170651",
+      "modifiedAt": "20261130112522",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2110147&bnefType=all&svcId=454000000184",
       "source": "행정안전부 공공서비스(혜택) 정보",
       "eligibilityStatus": "unverified"
@@ -69362,7 +69192,7 @@
       "apply": "방문신청",
       "deadline": "상시신청",
       "type": "서비스(의료)",
-      "modifiedAt": "20261111140520",
+      "modifiedAt": "20261203134146",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1003314&bnefType=all&svcId=455000000110",
       "source": "행정안전부 공공서비스(혜택) 정보",
       "eligibilityStatus": "unverified"
@@ -69685,7 +69515,7 @@
       "apply": "방문신청",
       "deadline": "출산 후 1년 이내에 진료 및 신청(분만당일 제외)",
       "type": "현금",
-      "modifiedAt": "20261111162303",
+      "modifiedAt": "20261207090640",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1002570&bnefType=all&svcId=457000000111",
       "source": "행정안전부 공공서비스(혜택) 정보",
       "eligibilityStatus": "unverified"
@@ -71229,10 +71059,10 @@
       "audience": "○ 출생신고일부터 3개월이 되는 날까지 계속하여 부,모, 자녀 모두 홍성군에 주민등록이 되어있는 출산가정(지급완료시까지 주소 유지)",
       "criteria": "",
       "benefit": "○ 관내 출산가정에 출생 순위별 출산축하금 차등 지급\r\n\r\n첫째 500만원(일시금), \r\n둘째 1,000만원(연 500만원씩 2회), \r\n셋째 1,500만원(연 500만원씩 3회), \r\n넷째 2,000만원(연 400만원씩 5회),\r\n다섯째 이상 3,000만원(연 600만원씩 5회) 지원 \r\n\r\n※ 2023. 1. 1일 출생아부터 적용\r\n\r\n* 둘째아 이상 연단위 분할 지급",
-      "apply": "방문신청",
+      "apply": "정부24온라인신청||방문신청",
       "deadline": "상시신청",
       "type": "현금",
-      "modifiedAt": "20261020114304",
+      "modifiedAt": "20261204143910",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1002313&bnefType=all&svcId=460000000132",
       "source": "행정안전부 공공서비스(혜택) 정보",
       "eligibilityStatus": "unverified"
@@ -71249,7 +71079,7 @@
       "apply": "방문신청",
       "deadline": "상시신청",
       "type": "현금",
-      "modifiedAt": "20261103110552",
+      "modifiedAt": "20261207091939",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1002315&bnefType=all&svcId=460000000133",
       "source": "행정안전부 공공서비스(혜택) 정보",
       "eligibilityStatus": "unverified"
@@ -71331,10 +71161,10 @@
       "audience": "○ 출생신고일 또는 전입일부터 3개월이 되는 날까지 계속하여 부,모, 자녀 모두 홍성군에 주민등록이 되어있으며\r\n생후27개월 이하인 셋째아 이상 자녀를 양육하는 가정(지급완료 시까지 주소 유지 필요)",
       "criteria": "",
       "benefit": "○ 셋째아 이상 양육가정에 월 15만원씩 24회 지급",
-      "apply": "방문신청",
+      "apply": "정부24온라인신청||방문신청",
       "deadline": "상시신청",
       "type": "현금",
-      "modifiedAt": "20261020114217",
+      "modifiedAt": "20261204143901",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1003888&bnefType=all&svcId=460000000142",
       "source": "행정안전부 공공서비스(혜택) 정보",
       "eligibilityStatus": "unverified"
@@ -71487,7 +71317,7 @@
       "apply": "방문신청",
       "deadline": "상시신청",
       "type": "현금",
-      "modifiedAt": "20261020114412",
+      "modifiedAt": "20261204172223",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=809953&bnefType=all&svcId=460000000165",
       "source": "행정안전부 공공서비스(혜택) 정보",
       "eligibilityStatus": "unverified"
@@ -71640,7 +71470,7 @@
       "apply": "방문신청",
       "deadline": "상시신청",
       "type": "현금",
-      "modifiedAt": "20261109141802",
+      "modifiedAt": "20261202163131",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1000227&bnefType=all&svcId=461000000105",
       "source": "행정안전부 공공서비스(혜택) 정보",
       "eligibilityStatus": "unverified"
@@ -72031,7 +71861,7 @@
       "apply": "방문신청",
       "deadline": "매년 1~2월 신청",
       "type": "현금",
-      "modifiedAt": "20261111104409",
+      "modifiedAt": "20261202105508",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1005394&bnefType=all&svcId=461000000130",
       "source": "행정안전부 공공서비스(혜택) 정보",
       "eligibilityStatus": "unverified"
@@ -74020,7 +73850,7 @@
       "apply": "방문신청",
       "deadline": "접수기관 별 상이",
       "type": "현물",
-      "modifiedAt": "20261111101544",
+      "modifiedAt": "20261203175932",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1004457&bnefType=all&svcId=467000000119",
       "source": "행정안전부 공공서비스(혜택) 정보",
       "eligibilityStatus": "unverified"
@@ -74088,7 +73918,7 @@
       "apply": "방문신청",
       "deadline": "2026.01.29~2026.02.25",
       "type": "현물",
-      "modifiedAt": "20261111102301",
+      "modifiedAt": "20261203175905",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1005946&bnefType=all&svcId=467000000125",
       "source": "행정안전부 공공서비스(혜택) 정보",
       "eligibilityStatus": "unverified"
@@ -74836,7 +74666,7 @@
       "apply": "기타 온라인신청||방문신청",
       "deadline": "상시신청",
       "type": "현금",
-      "modifiedAt": "20261112205806",
+      "modifiedAt": "20261204110342",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2167917&bnefType=all&svcId=468100000005",
       "source": "행정안전부 공공서비스(혜택) 정보",
       "eligibilityStatus": "unverified"
@@ -76468,7 +76298,7 @@
       "apply": "방문신청",
       "deadline": "상시신청",
       "type": "현금(보험)",
-      "modifiedAt": "20261113131719",
+      "modifiedAt": "20261202133046",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1006280&bnefType=all&svcId=471000000128",
       "source": "행정안전부 공공서비스(혜택) 정보",
       "eligibilityStatus": "unverified"
@@ -76621,7 +76451,7 @@
       "apply": "방문신청",
       "deadline": "상시신청",
       "type": "현금",
-      "modifiedAt": "20261111171914",
+      "modifiedAt": "20261203155432",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1000500&bnefType=all&svcId=472000000105",
       "source": "행정안전부 공공서비스(혜택) 정보",
       "eligibilityStatus": "unverified"
@@ -76961,7 +76791,7 @@
       "apply": "방문신청",
       "deadline": "사업 공모기간에 신청(매년 2월중)",
       "type": "기타",
-      "modifiedAt": "20261111105806",
+      "modifiedAt": "20261203155359",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2132622&bnefType=all&svcId=472100000005",
       "source": "행정안전부 공공서비스(혜택) 정보",
       "eligibilityStatus": "unverified"
@@ -77658,7 +77488,7 @@
       "apply": "방문신청",
       "deadline": "매년1월",
       "type": "현금",
-      "modifiedAt": "20261112101820",
+      "modifiedAt": "20261207085058",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1000323&bnefType=all&svcId=474000000105",
       "source": "행정안전부 공공서비스(혜택) 정보",
       "eligibilityStatus": "unverified"
@@ -77740,10 +77570,10 @@
       "audience": "무주군에 전입한 지 3년 이내의 귀농·귀촌·귀향인으로 본인·배우자 소유 또는 본인·배우자의 직계존속 소유이면서 부기등기(사업완료일부터 7년간)가 가능한 노후화 된 단독 주택 수리예정자 \r\n ** 본인·배우자의 직계존속소유 : 본인·배우자의 소유가 아닌 직계 소유의 단독주택 시 해당 주택의 수리 동의서 제출 필요(그 외 임대한 농가주택 지원불가)\r\n\r\n다음 각 호에 해당하는 경우 지원 제외\r\n  1. 신축한 지 5년 이내의 주택\r\n 2. 불법건축물(건축물대장 미등재 주택, 불법 증축), 아파트, 다세대, 다가구 주택, 공동주택, 숙박시설, 건물 등기부등본 미등기 주택\r\n 3. 건물 등기부등본 상 을구의 등기목적이 소유권 이외의 다른 목적으로 설정되어 있는 경우(근저당, 압류, 공유자 존재 등)에는 그 목적을 해제한 후 사업 신청 가능\r\n 4. 지붕 및 주택과 직접적인 관련 없는 창고 개보수, 담벼락, 담·석축 축조, 대문 설치 및 수리, 울타리, 진출입로 개설, 조경, 마당조성, 벽난로 설치, 가구·비품류(붙박이장, 신발장 등) 구입 등\r\n 5. 농촌주택 개량사업, 귀농귀촌팀 소관 주거·생활 부분 지원사업 기지원가구(1가구당 중복지원 불가)\r\n 6. 본 사업을 기 지원받거나 사업선정 이전 주택수리가 진행 중이거나 완료한 세대 및 가구\r\n 7. 지방세 및 세외수입 체납자",
       "criteria": "",
       "benefit": "주택과 직접적 관련 있는 수리비 600만원 지원(보조 540만원, 자부담 60만원)",
-      "apply": "방문신청",
+      "apply": "정부24온라인신청||방문신청",
       "deadline": "접수기관 별 상이",
       "type": "현금",
-      "modifiedAt": "20261111141959",
+      "modifiedAt": "20261207165855",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1002297&bnefType=all&svcId=474000000112",
       "source": "행정안전부 공공서비스(혜택) 정보",
       "eligibilityStatus": "unverified"
@@ -77757,10 +77587,10 @@
       "audience": "전년도 1월 1일 이후 무주군으로 전입한 귀농ㆍ귀촌인 중 마을주민(최소 5명)과 집들이를 하려는 가구\r\n\r\n다음 각 호에 해당하는 경우 지원 제외\r\n 1. 합가 및 단순 세대분리 가구 (단, 합가 시 기존 가구의 미 지원 가구는 지원가능)\r\n 2. 관외거주자 및 친인척과의 집들이를 하고자 하는 가구\r\n 3. 귀농인의 집, 체재형 가족실습농장 현(現) 거주자\r\n 4. 신청자 전입 후 최근 2년 내(2025.1.1.이후) (사)무주군귀농귀촌협의회 마을환영회 사업 기수혜 마을 거주자",
       "criteria": "",
       "benefit": "마을주민(최소 5명)과 집들이를 하려는 귀농·귀촌·귀향인에게 집들이 비용 지원(최대 30만원)",
-      "apply": "방문신청",
+      "apply": "정부24온라인신청||방문신청",
       "deadline": "2026.01.15~2026.12.04",
       "type": "현금",
-      "modifiedAt": "20261111141841",
+      "modifiedAt": "20261207165832",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1002298&bnefType=all&svcId=474000000113",
       "source": "행정안전부 공공서비스(혜택) 정보",
       "eligibilityStatus": "unverified"
@@ -77774,10 +77604,10 @@
       "audience": "무주군으로 전입한 지 5년이내의 귀농·귀향인으로 사업신청일 기준 영농경력 5년 이내인 자\r\n     * 영농경력 5년 이내 : 사업신청자의 농업경영체 등록 최초날짜가 5년이내이며, 신청자가 농업경영주\r\n\r\n<지원 제외>\r\n 1. 농업경영체등록자가 신청 시 모두 지원되는 퇴비, 비료, 부직포, 차광막, 멀칭비닐, 타과 지원사업인 천마 농자재, 포장박스   ※ 양액 재배품목 (양액)비료는 지원가능\r\n 2. 농업기계, 전동 (농)기자재, 기타 기계, 재배사 태양광 설치, 가축입식, 저온저장고․창고․농막 조성 및 개보수 등\r\n 3. 가공용 소모품 및 장비 수리․시설 개보수\r\n 4. 본 지원사업을 포함하여 귀농귀촌팀 소관 영농 부분 지원사업 기지원가구(1가구당 중복지원 불가)\r\n 5. 청년농업인(전북형·무주형 청년창업농 포함) 영농정착 지원사업 대상자 및 기지원 가구\r\n 6. 지방세 및 세외수입 체납자",
       "criteria": "",
       "benefit": "○ 영농에 필요한 농업용 소모성 자재 구입비 지원(보조 540만원, 자부담 60만원)\r\n  - 농림축산식품분야 재정사업관리 기본규정 제60조에 해당하는 취득가액 500만원 미만의 보온커튼, 지주대, 미니스프링쿨러 및 묘목, 콘티박스, 농약 등 소모성 자재 및 시설하우스, 관정, 재배사, 비가림시설 등은 개보수에 소요되는 소모성 자재",
-      "apply": "방문신청",
+      "apply": "정부24온라인신청||방문신청",
       "deadline": "접수기관 별 상이",
       "type": "현금",
-      "modifiedAt": "20261111141822",
+      "modifiedAt": "20261207174808",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1002299&bnefType=all&svcId=474000000114",
       "source": "행정안전부 공공서비스(혜택) 정보",
       "eligibilityStatus": "unverified"
@@ -77791,10 +77621,10 @@
       "audience": "3년이내 무주로 전입한 귀농**·귀향인\r\n   ** 사업신청자의 농업경영체 등록 최초 날짜가 3년 이내이며, 신청자가 농업경영주\r\n\r\n 다음 각 호에 해당하는 경우 지원 제외\r\n 1. 본인·배우자 가족 소유 거주지 임대\r\n 2. 임대차 계약기간 내 임시거주지와 주민등록 상 주소가 상이할 경우\r\n   ※ 임대차 계약기간 내 임시거주지와 주민등록 상 주소가 같은 기간(최대1년)까지만 지원\r\n 3. 농막, 가설건축물 등 무허가 및 숙박시설, 불법 건축물 임차\r\n 4. 관내 임시거주시설(귀농인의 집, 체재형 가족실습농장) 현 거주자\r\n 5. 본 사업을 포함하여 귀농귀촌팀 소관 지원사업 주거 분야 지원사업 기지원가구\r\n 6. 청년월세 한시 특별지원, 무주군 청년 취업자 주거비 지원 사업대상자(같은 임대차계약에 대해 가구당 1회만 지원)\r\n 7. 전세금, 전세대출이자 등",
       "criteria": "",
       "benefit": "관내 거주시설에 사용된 임대료(월세, 연세) 일부 지원 / 최대 180만원(15만원/월, 12개월)",
-      "apply": "방문신청",
+      "apply": "정부24온라인신청||방문신청",
       "deadline": "2026.01.15~2026.12.04",
       "type": "현금",
-      "modifiedAt": "20261111141857",
+      "modifiedAt": "20261207165708",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1002300&bnefType=all&svcId=474000000115",
       "source": "행정안전부 공공서비스(혜택) 정보",
       "eligibilityStatus": "unverified"
@@ -78182,10 +78012,10 @@
       "audience": "① 3년이내 무주군으로 전입한 귀농·귀촌인\r\n② 전년도 10~12월, 당해 연도 준공완료 한 건축주\r\n- 준공완료 기준은 건축물 사용승인 처리알림 공문이 발급되어 해당 주소로 전입신고 완료한 건축주\r\n   ※ 지원대상 요건①, ② 모두 충족 시 신청 가능\r\n   ※ 지원제외 : 창고, 농막, 근린생활시설, 신축한 지 5년 이내의 주택",
       "criteria": "",
       "benefit": "단독주택 신축·증축·개축·대수선 시 필요한 건축설계 비용 일부 지원(최대 200만원)",
-      "apply": "방문신청",
+      "apply": "정부24온라인신청||방문신청",
       "deadline": "2026.01.15~2026.12.04",
       "type": "현금",
-      "modifiedAt": "20261111142013",
+      "modifiedAt": "20261207165653",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1005513&bnefType=all&svcId=474000000151",
       "source": "행정안전부 공공서비스(혜택) 정보",
       "eligibilityStatus": "unverified"
@@ -78318,10 +78148,10 @@
       "audience": "전년도 12월 1일 이후 무주군으로 전입한 귀농·귀촌·귀향인\r\n\r\n다음 각 호에 해당하는 경우 지원 제외\r\n 1. 농막, 가설건축물 등 무허가 및 숙박시설, 불법 건축물 전입자, 위장전입자\r\n 2. 합가(동거인 포함) 및 단순 세대분리를 통한 이중지원\r\n 3. 본 사업 기 지원가구(1가구당 중복지원 불가)\r\n 4. 귀농인의 집, 체재형 가족실습농장 현(現) 거주자(기간만료 및 교육수료 후 무주군 내 \r\n    다른 거주지로 이사 시 지원 가능(관내 거주지로 이사 시 발생한 비용)",
       "criteria": "",
       "benefit": "관내 전입 시 이사업체를 이용해 실제 소요된 이사 비용 지원(최대 50만원)",
-      "apply": "방문신청",
+      "apply": "정부24온라인신청||방문신청",
       "deadline": "2026.01.15~2026.12.04",
       "type": "현금",
-      "modifiedAt": "20261111141909",
+      "modifiedAt": "20261207165534",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2123320&bnefType=all&svcId=474100000005",
       "source": "행정안전부 공공서비스(혜택) 정보",
       "eligibilityStatus": "unverified"
@@ -79171,7 +79001,7 @@
       "apply": "방문신청",
       "deadline": "매년 연초",
       "type": "현물",
-      "modifiedAt": "20261113103203",
+      "modifiedAt": "20261203163336",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1006518&bnefType=all&svcId=475000000225",
       "source": "행정안전부 공공서비스(혜택) 정보",
       "eligibilityStatus": "unverified"
@@ -79273,7 +79103,7 @@
       "apply": "방문신청",
       "deadline": "매년 1월중( 혹은 전년도 12월)",
       "type": "현물",
-      "modifiedAt": "20261113103011",
+      "modifiedAt": "20261202090357",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2104246&bnefType=all&svcId=475000000238",
       "source": "행정안전부 공공서비스(혜택) 정보",
       "eligibilityStatus": "unverified"
@@ -79392,7 +79222,7 @@
       "apply": "신청불필요",
       "deadline": "상시신청",
       "type": "현금(보험)",
-      "modifiedAt": "20261110100532",
+      "modifiedAt": "20261201180512",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1001090&bnefType=all&svcId=476000000107",
       "source": "행정안전부 공공서비스(혜택) 정보",
       "eligibilityStatus": "unverified"
@@ -79460,7 +79290,7 @@
       "apply": "신청불필요",
       "deadline": "상시신청",
       "type": "현금",
-      "modifiedAt": "20261111140205",
+      "modifiedAt": "20261201180508",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1002777&bnefType=all&svcId=476000000111",
       "source": "행정안전부 공공서비스(혜택) 정보",
       "eligibilityStatus": "unverified"
@@ -79494,7 +79324,7 @@
       "apply": "신청불필요",
       "deadline": "미신청",
       "type": "현금",
-      "modifiedAt": "20261113095610",
+      "modifiedAt": "20261201180458",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1002800&bnefType=all&svcId=476000000114",
       "source": "행정안전부 공공서비스(혜택) 정보",
       "eligibilityStatus": "unverified"
@@ -79936,7 +79766,7 @@
       "apply": "직접입력",
       "deadline": "상시신청",
       "type": "현금(감면)",
-      "modifiedAt": "20261112110959",
+      "modifiedAt": "20261201180507",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1006517&bnefType=all&svcId=476000000143",
       "source": "행정안전부 공공서비스(혜택) 정보",
       "eligibilityStatus": "unverified"
@@ -80140,7 +79970,7 @@
       "apply": "방문신청||직접입력",
       "deadline": "1월~11월 중 프로그램 운영시",
       "type": "기타(교육)",
-      "modifiedAt": "20261109141530",
+      "modifiedAt": "20261201180528",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=804094&bnefType=all&svcId=476000000161",
       "source": "행정안전부 공공서비스(혜택) 정보",
       "eligibilityStatus": "unverified"
@@ -80157,7 +79987,7 @@
       "apply": "직접입력",
       "deadline": "9월~10월 중 접수",
       "type": "기타(교육)",
-      "modifiedAt": "20261109141551",
+      "modifiedAt": "20261201180526",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=804095&bnefType=all&svcId=476000000162",
       "source": "행정안전부 공공서비스(혜택) 정보",
       "eligibilityStatus": "unverified"
@@ -80497,7 +80327,7 @@
       "apply": "직접입력",
       "deadline": "사고발생 후 3년 이내 신청 가능",
       "type": "현금",
-      "modifiedAt": "20261110112141",
+      "modifiedAt": "20261201180509",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2128803&bnefType=all&svcId=476100000008",
       "source": "행정안전부 공공서비스(혜택) 정보",
       "eligibilityStatus": "unverified"
@@ -80684,7 +80514,7 @@
       "apply": "방문신청||직접입력",
       "deadline": "2월~4월",
       "type": "현금",
-      "modifiedAt": "20261110101643",
+      "modifiedAt": "20261201180511",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2169754&bnefType=all&svcId=476100000020",
       "source": "행정안전부 공공서비스(혜택) 정보",
       "eligibilityStatus": "unverified"
@@ -80701,7 +80531,7 @@
       "apply": "신청불필요",
       "deadline": "상반기, 하반기 배부",
       "type": "이용권",
-      "modifiedAt": "20261109171639",
+      "modifiedAt": "20261201180525",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2169639&bnefType=all&svcId=476100000023",
       "source": "행정안전부 공공서비스(혜택) 정보",
       "eligibilityStatus": "unverified"
@@ -80718,7 +80548,7 @@
       "apply": "신청불필요",
       "deadline": "상반기, 하반기 1회 지급",
       "type": "이용권",
-      "modifiedAt": "20261109171652",
+      "modifiedAt": "20261201180516",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2169640&bnefType=all&svcId=476100000024",
       "source": "행정안전부 공공서비스(혜택) 정보",
       "eligibilityStatus": "unverified"
@@ -80735,7 +80565,7 @@
       "apply": "신청불필요",
       "deadline": "신청불필요",
       "type": "현물",
-      "modifiedAt": "20261110092952",
+      "modifiedAt": "20261201180515",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2169648&bnefType=all&svcId=476100000028",
       "source": "행정안전부 공공서비스(혜택) 정보",
       "eligibilityStatus": "unverified"
@@ -80888,7 +80718,7 @@
       "apply": "방문신청",
       "deadline": "매년 3월 중 2주간(연도별 공고일 확인필요)",
       "type": "현금",
-      "modifiedAt": "20261111151316",
+      "modifiedAt": "20261202110725",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1000444&bnefType=all&svcId=477000000103",
       "source": "행정안전부 공공서비스(혜택) 정보",
       "eligibilityStatus": "unverified"
@@ -82939,13 +82769,13 @@
       "provider": "전남광주통합특별시 여수시",
       "providerType": "시군구",
       "category": "생활안정",
-      "audience": "○ 여수시 거주 국가보훈대상자\r\n - 보훈명예수당 : 만65세 이상 보훈처에 등록된 국가유공자 및 유족\r\n - 참전명예수당 : 보훈처에 등록된 6.25 및 월남전 참전유공자\r\n - 미망인명예수당 : 참전유공자의 미망인",
+      "audience": "○ 여수시 거주 국가보훈대상자\r\n - 보훈명예수당 : 만65세 이상 국가보훈부에 등록된 국가보훈대상자 및 유족\r\n - 참전명예수당 : 국가보훈부에 등록된 6.25 및 월남전 참전유공자\r\n - 참전유공자 배우자 명예수당 : 참전유공자의 배우자(참전유공자 사망 이후 신청 가능)",
       "criteria": "",
-      "benefit": "○ 국가보훈대상자 수당 및 사망위로금 지원\r\n - 여수시 거주 국가유공자 및 유족에게 수당 지원\r\n  ㆍ보훈명예수당 : 130,000원\r\n  ㆍ참전명예수당 : 120,000원\r\n  ㆍ미망인명예수당 : 100,000원\r\n - 여수시 거주 국가유공자 본인 사망 시 사망위로금 지원(300,000원)",
+      "benefit": "○ 국가보훈대상자 수당 및 사망위로금 지원\r\n - 여수시 거주 국가보훈대상자 및 유족에게 수당 지원\r\n  ㆍ보훈명예수당 : 150,000원\r\n  ㆍ참전명예수당 : 150,000원\r\n  ㆍ참전유공자 배우자 명예수당 : 100,000원\r\n - 여수시 거주 국가보훈대상자 본인 사망 시 사망위로금 지원(500,000원)",
       "apply": "방문신청",
       "deadline": "상시신청",
       "type": "현금",
-      "modifiedAt": "20260424110309",
+      "modifiedAt": "20261207110139",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1005910&bnefType=all&svcId=481000000122",
       "source": "행정안전부 공공서비스(혜택) 정보",
       "eligibilityStatus": "unverified"
@@ -87671,7 +87501,7 @@
       "apply": "방문신청",
       "deadline": "상시신청",
       "type": "현금(장학금)",
-      "modifiedAt": "20261109142320",
+      "modifiedAt": "20261202090742",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1000278&bnefType=all&svcId=489000000101",
       "source": "행정안전부 공공서비스(혜택) 정보",
       "eligibilityStatus": "unverified"
@@ -87705,7 +87535,7 @@
       "apply": "방문신청",
       "deadline": "상시신청",
       "type": "현금(장학금)",
-      "modifiedAt": "20261109105535",
+      "modifiedAt": "20261202090536",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1000402&bnefType=all&svcId=489000000103",
       "source": "행정안전부 공공서비스(혜택) 정보",
       "eligibilityStatus": "unverified"
@@ -87807,7 +87637,7 @@
       "apply": "방문신청",
       "deadline": "상시신청",
       "type": "현금(장학금)",
-      "modifiedAt": "20261109165635",
+      "modifiedAt": "20261202090801",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1002906&bnefType=all&svcId=489000000109",
       "source": "행정안전부 공공서비스(혜택) 정보",
       "eligibilityStatus": "unverified"
@@ -87858,7 +87688,7 @@
       "apply": "방문신청",
       "deadline": "상시신청",
       "type": "현금(장학금)",
-      "modifiedAt": "20261109165745",
+      "modifiedAt": "20261202090815",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1002936&bnefType=all&svcId=489000000116",
       "source": "행정안전부 공공서비스(혜택) 정보",
       "eligibilityStatus": "unverified"
@@ -89337,7 +89167,7 @@
       "apply": "방문신청",
       "deadline": "매년 초 별도 공고",
       "type": "현금",
-      "modifiedAt": "20261111150526",
+      "modifiedAt": "20261207091536",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2124904&bnefType=all&svcId=491000000281",
       "source": "행정안전부 공공서비스(혜택) 정보",
       "eligibilityStatus": "unverified"
@@ -92533,7 +92363,7 @@
       "apply": "방문신청",
       "deadline": "2025.02.01~2025.05.31",
       "type": "현금",
-      "modifiedAt": "20261113162242",
+      "modifiedAt": "20261203135042",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1004528&bnefType=all&svcId=496000000120",
       "source": "행정안전부 공공서비스(혜택) 정보",
       "eligibilityStatus": "unverified"
@@ -93077,7 +92907,7 @@
       "apply": "방문신청",
       "deadline": "2026. 1. ~ 3.",
       "type": "현물",
-      "modifiedAt": "20261111101139",
+      "modifiedAt": "20261204170512",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1000098&bnefType=all&svcId=498000000101",
       "source": "행정안전부 공공서비스(혜택) 정보",
       "eligibilityStatus": "unverified"
@@ -93094,7 +92924,7 @@
       "apply": "방문신청",
       "deadline": "2026. 1. ~ 3.",
       "type": "현물",
-      "modifiedAt": "20261111101057",
+      "modifiedAt": "20261204170523",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1000542&bnefType=all&svcId=498000000103",
       "source": "행정안전부 공공서비스(혜택) 정보",
       "eligibilityStatus": "unverified"
@@ -93111,7 +92941,7 @@
       "apply": "방문신청",
       "deadline": "2025. 10. ~ 11.",
       "type": "현금",
-      "modifiedAt": "20261111162420",
+      "modifiedAt": "20261204170638",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1002690&bnefType=all&svcId=498000000105",
       "source": "행정안전부 공공서비스(혜택) 정보",
       "eligibilityStatus": "unverified"
@@ -93128,7 +92958,7 @@
       "apply": "방문신청",
       "deadline": "상시신청",
       "type": "현금",
-      "modifiedAt": "20261111100711",
+      "modifiedAt": "20261204171838",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1003073&bnefType=all&svcId=498000000106",
       "source": "행정안전부 공공서비스(혜택) 정보",
       "eligibilityStatus": "unverified"
@@ -93145,7 +92975,7 @@
       "apply": "방문신청",
       "deadline": "상시신청",
       "type": "현금",
-      "modifiedAt": "20261111100510",
+      "modifiedAt": "20261204170918",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1003074&bnefType=all&svcId=498000000107",
       "source": "행정안전부 공공서비스(혜택) 정보",
       "eligibilityStatus": "unverified"
@@ -93162,7 +92992,7 @@
       "apply": "방문신청",
       "deadline": "상시신청",
       "type": "현물",
-      "modifiedAt": "20261111100457",
+      "modifiedAt": "20261204171017",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1003075&bnefType=all&svcId=498000000108",
       "source": "행정안전부 공공서비스(혜택) 정보",
       "eligibilityStatus": "unverified"
@@ -93179,7 +93009,7 @@
       "apply": "방문신청",
       "deadline": "상시신청",
       "type": "현금",
-      "modifiedAt": "20261111100930",
+      "modifiedAt": "20261204171402",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1003076&bnefType=all&svcId=498000000109",
       "source": "행정안전부 공공서비스(혜택) 정보",
       "eligibilityStatus": "unverified"
@@ -93196,7 +93026,7 @@
       "apply": "방문신청",
       "deadline": "상시신청",
       "type": "현금",
-      "modifiedAt": "20261111100617",
+      "modifiedAt": "20261204171736",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1003077&bnefType=all&svcId=498000000110",
       "source": "행정안전부 공공서비스(혜택) 정보",
       "eligibilityStatus": "unverified"
@@ -93213,7 +93043,7 @@
       "apply": "방문신청",
       "deadline": "2026. 1. ~ 3.",
       "type": "서비스(돌봄)",
-      "modifiedAt": "20261111101038",
+      "modifiedAt": "20261204170534",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1003132&bnefType=all&svcId=498000000112",
       "source": "행정안전부 공공서비스(혜택) 정보",
       "eligibilityStatus": "unverified"
@@ -93230,7 +93060,7 @@
       "apply": "신청불필요",
       "deadline": "국민건강보험공단 지원대상 추출",
       "type": "현금(감면)",
-      "modifiedAt": "20261111100942",
+      "modifiedAt": "20261204171335",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1003385&bnefType=all&svcId=498000000113",
       "source": "행정안전부 공공서비스(혜택) 정보",
       "eligibilityStatus": "unverified"
@@ -93247,7 +93077,7 @@
       "apply": "방문신청",
       "deadline": "2026.1. ~ 3.",
       "type": "현물",
-      "modifiedAt": "20261111100828",
+      "modifiedAt": "20261204170614",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1003780&bnefType=all&svcId=498000000115",
       "source": "행정안전부 공공서비스(혜택) 정보",
       "eligibilityStatus": "unverified"
@@ -93264,7 +93094,7 @@
       "apply": "방문신청",
       "deadline": "상시신청",
       "type": "현금",
-      "modifiedAt": "20261111101011",
+      "modifiedAt": "20261204171310",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1004523&bnefType=all&svcId=498000000119",
       "source": "행정안전부 공공서비스(혜택) 정보",
       "eligibilityStatus": "unverified"
@@ -93281,7 +93111,7 @@
       "apply": "방문신청",
       "deadline": "상시신청",
       "type": "현금",
-      "modifiedAt": "20261111100956",
+      "modifiedAt": "20261204171437",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1004894&bnefType=all&svcId=498000000120",
       "source": "행정안전부 공공서비스(혜택) 정보",
       "eligibilityStatus": "unverified"
@@ -93298,7 +93128,7 @@
       "apply": "방문신청",
       "deadline": "접수기관 별 상이",
       "type": "현금(감면)",
-      "modifiedAt": "20261111100644",
+      "modifiedAt": "20261204171717",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1005302&bnefType=all&svcId=498000000122",
       "source": "행정안전부 공공서비스(혜택) 정보",
       "eligibilityStatus": "unverified"
@@ -93315,7 +93145,7 @@
       "apply": "방문신청",
       "deadline": "상시신청",
       "type": "현금",
-      "modifiedAt": "20261111100748",
+      "modifiedAt": "20261204170900",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1005303&bnefType=all&svcId=498000000123",
       "source": "행정안전부 공공서비스(혜택) 정보",
       "eligibilityStatus": "unverified"
@@ -93332,7 +93162,7 @@
       "apply": "신청불필요",
       "deadline": "상시신청",
       "type": "이용권",
-      "modifiedAt": "20261111100424",
+      "modifiedAt": "20261204170953",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1005448&bnefType=all&svcId=498000000124",
       "source": "행정안전부 공공서비스(혜택) 정보",
       "eligibilityStatus": "unverified"
@@ -93349,7 +93179,7 @@
       "apply": "방문신청",
       "deadline": "상시신청",
       "type": "기타",
-      "modifiedAt": "20261113112223",
+      "modifiedAt": "20261207105719",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1005540&bnefType=all&svcId=498000000125",
       "source": "행정안전부 공공서비스(혜택) 정보",
       "eligibilityStatus": "unverified"
@@ -93366,7 +93196,7 @@
       "apply": "방문신청",
       "deadline": "상시신청",
       "type": "이용권",
-      "modifiedAt": "20261111100655",
+      "modifiedAt": "20261204171811",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1005652&bnefType=all&svcId=498000000126",
       "source": "행정안전부 공공서비스(혜택) 정보",
       "eligibilityStatus": "unverified"
@@ -93383,7 +93213,7 @@
       "apply": "방문신청",
       "deadline": "2024.01.10~2024.02.02",
       "type": "기타",
-      "modifiedAt": "20261113112243",
+      "modifiedAt": "20261204170430",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1005725&bnefType=all&svcId=498000000127",
       "source": "행정안전부 공공서비스(혜택) 정보",
       "eligibilityStatus": "unverified"
@@ -93400,7 +93230,7 @@
       "apply": "방문신청",
       "deadline": "2026. 1.~ 3.",
       "type": "현물",
-      "modifiedAt": "20261111100848",
+      "modifiedAt": "20261204170601",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1006173&bnefType=all&svcId=498000000128",
       "source": "행정안전부 공공서비스(혜택) 정보",
       "eligibilityStatus": "unverified"
@@ -93417,7 +93247,7 @@
       "apply": "기타 온라인신청||방문신청",
       "deadline": "상시신청",
       "type": "이용권",
-      "modifiedAt": "20261111100630",
+      "modifiedAt": "20261204171630",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1006485&bnefType=all&svcId=498000000129",
       "source": "행정안전부 공공서비스(혜택) 정보",
       "eligibilityStatus": "unverified"
@@ -93434,7 +93264,7 @@
       "apply": "기타 온라인신청||방문신청",
       "deadline": "상시신청",
       "type": "현금",
-      "modifiedAt": "20261111100802",
+      "modifiedAt": "20261204170751",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2114521&bnefType=all&svcId=498000000472",
       "source": "행정안전부 공공서비스(혜택) 정보",
       "eligibilityStatus": "unverified"
@@ -93451,7 +93281,7 @@
       "apply": "방문신청",
       "deadline": "상시신청",
       "type": "현금",
-      "modifiedAt": "20261111101727",
+      "modifiedAt": "20261204170716",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2128776&bnefType=all&svcId=498000000474",
       "source": "행정안전부 공공서비스(혜택) 정보",
       "eligibilityStatus": "unverified"
@@ -93468,7 +93298,7 @@
       "apply": "방문신청",
       "deadline": "상시신청",
       "type": "현금",
-      "modifiedAt": "20261109133009",
+      "modifiedAt": "20261206140704",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1000070&bnefType=all&svcId=499000000101",
       "source": "행정안전부 공공서비스(혜택) 정보",
       "eligibilityStatus": "unverified"
@@ -93553,7 +93383,7 @@
       "apply": "방문신청",
       "deadline": "상시신청",
       "type": "현금",
-      "modifiedAt": "20261109143033",
+      "modifiedAt": "20261206140617",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1000299&bnefType=all&svcId=499000000107",
       "source": "행정안전부 공공서비스(혜택) 정보",
       "eligibilityStatus": "unverified"
@@ -94505,7 +94335,7 @@
       "apply": "방문신청",
       "deadline": "매년 3~4월 중(상황에 따라 변경될 수 있음)",
       "type": "기타",
-      "modifiedAt": "20261117153604",
+      "modifiedAt": "20261202090719",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2133716&bnefType=all&svcId=500000000143",
       "source": "행정안전부 공공서비스(혜택) 정보",
       "eligibilityStatus": "unverified"
@@ -96188,7 +96018,7 @@
       "apply": "방문신청",
       "deadline": "접수기관 별 상이",
       "type": "현금",
-      "modifiedAt": "20261110161525",
+      "modifiedAt": "20261206125049",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1005283&bnefType=all&svcId=506000000125",
       "source": "행정안전부 공공서비스(혜택) 정보",
       "eligibilityStatus": "unverified"
@@ -96613,7 +96443,7 @@
       "apply": "방문신청",
       "deadline": "연초 신청",
       "type": "현물",
-      "modifiedAt": "20261111162339",
+      "modifiedAt": "20261202114717",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1001964&bnefType=all&svcId=507000000754",
       "source": "행정안전부 공공서비스(혜택) 정보",
       "eligibilityStatus": "unverified"
@@ -99758,7 +99588,7 @@
       "apply": "방문신청",
       "deadline": "상시신청",
       "type": "서비스(의료)",
-      "modifiedAt": "20261112162010",
+      "modifiedAt": "20261203132518",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2186417&bnefType=all&svcId=513000000366",
       "source": "행정안전부 공공서비스(혜택) 정보",
       "eligibilityStatus": "unverified"
@@ -99911,7 +99741,7 @@
       "apply": "방문신청",
       "deadline": "상시신청",
       "type": "현금",
-      "modifiedAt": "20261110110333",
+      "modifiedAt": "20261201190333",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1004248&bnefType=all&svcId=514000000117",
       "source": "행정안전부 공공서비스(혜택) 정보",
       "eligibilityStatus": "unverified"
@@ -100904,7 +100734,7 @@
     },
     {
       "id": "gov24:516000000161",
-      "name": "친환경 해충 방제지원 시범",
+      "name": "친환경 해충 방제지원",
       "provider": "경상북도 청송군",
       "providerType": "시군구",
       "category": "농림축산어업",
@@ -100912,9 +100742,9 @@
       "criteria": "",
       "benefit": "- 친환경 농자재(끈끈이 평판트랩 )를 활용한 과수 돌발해충 피해 저감과 방제비 절감",
       "apply": "방문신청",
-      "deadline": "상시신청",
+      "deadline": "접수기관 별 상이",
       "type": "기타",
-      "modifiedAt": "20261113084952",
+      "modifiedAt": "20261202133005",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=806342&bnefType=all&svcId=516000000161",
       "source": "행정안전부 공공서비스(혜택) 정보",
       "eligibilityStatus": "unverified"
@@ -101713,7 +101543,7 @@
       "apply": "방문신청",
       "deadline": "상시신청",
       "type": "현금",
-      "modifiedAt": "20261110101138",
+      "modifiedAt": "20261203145831",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1002153&bnefType=all&svcId=519000000116",
       "source": "행정안전부 공공서비스(혜택) 정보",
       "eligibilityStatus": "unverified"
@@ -103283,23 +103113,6 @@
       "eligibilityStatus": "unverified"
     },
     {
-      "id": "gov24:523000000124",
-      "name": "친환경 육묘상 처리약제 지원",
-      "provider": "경상북도 예천군",
-      "providerType": "시군구",
-      "category": "농림축산어업",
-      "audience": "○ 친환경인증을 받아 친환경농산물 재배중인 농업인 단체 등",
-      "criteria": "",
-      "benefit": "○ 친환경 육묘상처리약제 구입비 지원",
-      "apply": "방문신청",
-      "deadline": "상시신청",
-      "type": "현금",
-      "modifiedAt": "20261109112153",
-      "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1000430&bnefType=all&svcId=523000000124",
-      "source": "행정안전부 공공서비스(혜택) 정보",
-      "eligibilityStatus": "unverified"
-    },
-    {
       "id": "gov24:523000000125",
       "name": "과수 생력화 기자재 지원",
       "provider": "경상북도 예천군",
@@ -103500,23 +103313,6 @@
       "type": "현금",
       "modifiedAt": "20261112172105",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1001909&bnefType=all&svcId=523000000139",
-      "source": "행정안전부 공공서비스(혜택) 정보",
-      "eligibilityStatus": "unverified"
-    },
-    {
-      "id": "gov24:523000000140",
-      "name": "친환경 쌀 톤백 포장재 구입비 지원",
-      "provider": "경상북도 예천군",
-      "providerType": "시군구",
-      "category": "농림축산어업",
-      "audience": "○ 친환경인증을 받아 친환경농산물 재배중인 농업인 단체 등",
-      "criteria": "",
-      "benefit": "○ 친환경인증 벼 매입용 톤백포장재 구입비 지원",
-      "apply": "방문신청",
-      "deadline": "상시신청",
-      "type": "현금",
-      "modifiedAt": "20261109162346",
-      "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1001910&bnefType=all&svcId=523000000140",
       "source": "행정안전부 공공서비스(혜택) 정보",
       "eligibilityStatus": "unverified"
     },
@@ -105351,7 +105147,7 @@
       "apply": "방문신청",
       "deadline": "상시신청",
       "type": "이용권",
-      "modifiedAt": "20261109171111",
+      "modifiedAt": "20261203100850",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1002514&bnefType=all&svcId=525000000115",
       "source": "행정안전부 공공서비스(혜택) 정보",
       "eligibilityStatus": "unverified"
@@ -105436,7 +105232,7 @@
       "apply": "방문신청",
       "deadline": "접수기관 별 상이",
       "type": "현금",
-      "modifiedAt": "20261111100805",
+      "modifiedAt": "20261203100741",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1004418&bnefType=all&svcId=525000000122",
       "source": "행정안전부 공공서비스(혜택) 정보",
       "eligibilityStatus": "unverified"
@@ -105691,7 +105487,7 @@
       "apply": "방문신청",
       "deadline": "상시신청",
       "type": "현금",
-      "modifiedAt": "20261110102416",
+      "modifiedAt": "20261204150128",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1002186&bnefType=all&svcId=526000000108",
       "source": "행정안전부 공공서비스(혜택) 정보",
       "eligibilityStatus": "unverified"
@@ -105895,7 +105691,7 @@
       "apply": "기타 온라인신청",
       "deadline": "운영프로그램별상이",
       "type": "기타(교육)",
-      "modifiedAt": "20261028152019",
+      "modifiedAt": "20261203102131",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2137922&bnefType=all&svcId=526000000130",
       "source": "행정안전부 공공서비스(혜택) 정보",
       "eligibilityStatus": "unverified"
@@ -106320,7 +106116,7 @@
       "apply": "방문신청",
       "deadline": "2월 부터 예산 소진시 까지",
       "type": "기술지원",
-      "modifiedAt": "20261023140832",
+      "modifiedAt": "20261202102925",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2187424&bnefType=all&svcId=531000000649",
       "source": "행정안전부 공공서비스(혜택) 정보",
       "eligibilityStatus": "unverified"
@@ -106677,7 +106473,7 @@
       "apply": "방문신청",
       "deadline": "상시신청",
       "type": "현금",
-      "modifiedAt": "20261105105114",
+      "modifiedAt": "20261204113904",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1005555&bnefType=all&svcId=533000000125",
       "source": "행정안전부 공공서비스(혜택) 정보",
       "eligibilityStatus": "unverified"
@@ -108298,6 +108094,40 @@
       "eligibilityStatus": "unverified"
     },
     {
+      "id": "gov24:536000000617",
+      "name": "4~6세 아동 대상 수두 추가 예방접종 무료 지원",
+      "provider": "경상남도 밀양시",
+      "providerType": "시군구",
+      "category": "보건·의료",
+      "audience": "밀양시 4-6세 아동(생후 48개월 이상~)",
+      "criteria": "",
+      "benefit": "지원대상: 밀양시에 주소를 둔 4~6세 아동(생후 48개월 이상~)\r\n지원내용: 수두 추가 무료 접종 1회 지원\r\n접종기관: 관내 위탁의료기관 2개소(미르아이병원, 이보형소아청소년과의원)",
+      "apply": "방문신청",
+      "deadline": "2027.01.01~2027.12.31",
+      "type": "서비스(의료)",
+      "modifiedAt": "20261207110049",
+      "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2190920&bnefType=all&svcId=536000000617",
+      "source": "행정안전부 공공서비스(혜택) 정보",
+      "eligibilityStatus": "unverified"
+    },
+    {
+      "id": "gov24:536000000618",
+      "name": "밀양시 55세 이상 저소득층 대상포진 예방접종비용 일부 지원",
+      "provider": "경상남도 밀양시",
+      "providerType": "시군구",
+      "category": "보건·의료",
+      "audience": "밀양시에 주소를 둔 55세 이상 기초생활수급자 또는 차상위계층",
+      "criteria": "",
+      "benefit": "지원대상: 밀양시 55세 이상 기초생활수급자 또는 차상위계층\r\n지원내용: 대상포진 사백신 접종비용 일부 지원\r\n                (1회 당 5만 원, 총 10만 원 지원)\r\n접종기관: 밀양시보건소",
+      "apply": "방문신청",
+      "deadline": "2027.02.01~2027.12.31",
+      "type": "현금(감면)",
+      "modifiedAt": "20261207110058",
+      "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2190921&bnefType=all&svcId=536000000618",
+      "source": "행정안전부 공공서비스(혜택) 정보",
+      "eligibilityStatus": "unverified"
+    },
+    {
       "id": "gov24:537000000101",
       "name": "거제시 장애인가정 출산비 지원",
       "provider": "경상남도 거제시",
@@ -108700,7 +108530,7 @@
       "apply": "방문신청",
       "deadline": "상시신청",
       "type": "이용권",
-      "modifiedAt": "20261109163820",
+      "modifiedAt": "20261202153946",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1006598&bnefType=all&svcId=537000000132",
       "source": "행정안전부 공공서비스(혜택) 정보",
       "eligibilityStatus": "unverified"
@@ -109263,6 +109093,23 @@
       "type": "현금(보험)",
       "modifiedAt": "20261109152621",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2128611&bnefType=all&svcId=537000001446",
+      "source": "행정안전부 공공서비스(혜택) 정보",
+      "eligibilityStatus": "unverified"
+    },
+    {
+      "id": "gov24:537000001450",
+      "name": "거제시 중장년 재취업 자격증 응시료 지원사업",
+      "provider": "경상남도 거제시",
+      "providerType": "시군구",
+      "category": "보육·교육",
+      "audience": "○ 주민등록상 거제시 거주 40~64세 이하 중장년층(1962~86년생)",
+      "criteria": "",
+      "benefit": "○중장년층 자격증 응시료 지원\r\n - 지원기간: 2026. 1월 ~ 12월    ※ 접수기간: 2026. 8월 ~ 11월\r\n - 지원대상: 주민등록상 거제시 거주 40~64세 이하 중장년(1962~86년생) \r\n - 지원내용: 2026년도 실시한 자격증 및 어학시험 등 응시 시, 실제 소요된 응시료 지원\r\n - 지원금액: 1인 연 최대 10만원 한도 내 실비 지원(자부담 10%)",
+      "apply": "직접입력",
+      "deadline": "상시신청",
+      "type": "현금",
+      "modifiedAt": "20261201003000",
+      "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2173643&bnefType=all&svcId=537000001450",
       "source": "행정안전부 공공서비스(혜택) 정보",
       "eligibilityStatus": "unverified"
     },
@@ -109958,7 +109805,7 @@
       "apply": "방문신청",
       "deadline": "매년 1월 ~ 2월 중",
       "type": "현금",
-      "modifiedAt": "20261111133132",
+      "modifiedAt": "20261202134557",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1005057&bnefType=all&svcId=539000000119",
       "source": "행정안전부 공공서비스(혜택) 정보",
       "eligibilityStatus": "unverified"
@@ -111845,7 +111692,7 @@
       "apply": "방문신청",
       "deadline": "상시신청",
       "type": "현물",
-      "modifiedAt": "20260813091549",
+      "modifiedAt": "20261201160251",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1000918&bnefType=all&svcId=543000000106",
       "source": "행정안전부 공공서비스(혜택) 정보",
       "eligibilityStatus": "unverified"
@@ -112080,10 +111927,10 @@
       "audience": "○ 남해군에 주소를 두고 산모신생아 건강관리서비스를 제공받으려는 중위소득 180%이하인 가정",
       "criteria": "",
       "benefit": "○ 기준중위소득 180% 이하인  출산가정의 산모신생아서비스 본인부담금의 90%지원\r\n(산모신생아 건강관리 지원 서비스 신청일 기준 산모의 주민등록상 주소지가 남해군이고 본인부담금 신청시 산모 및 출산아의 주민등록상 주소지가 경남 도내일 경우)",
-      "apply": "방문신청",
+      "apply": "정부24온라인신청||방문신청",
       "deadline": "상시신청",
       "type": "현금",
-      "modifiedAt": "20261123150149",
+      "modifiedAt": "20261201154151",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1006021&bnefType=all&svcId=543000000123",
       "source": "행정안전부 공공서비스(혜택) 정보",
       "eligibilityStatus": "unverified"
@@ -113457,10 +113304,10 @@
       "audience": "○ 결혼이민자 중 요양보호사, 운전면허증, 한국어능력시험, 컴퓨터관련자격증, 기능사자격증 등 취·창업에 필요한 자격증 취득을 원하는 자",
       "criteria": "",
       "benefit": "○ 사업내용 : 결혼이민자의 능력개발을 촉진하여 기능자격증 취득을 지원\r\n \r\n○ 지원자격증 및 지원예상인원\r\n    ① 요양보호사 2명\r\n    ② 운전면허증 3명\r\n    ③ 한국어능력시험 2명\r\n    ④ 컴퓨터관련자격증 1명\r\n    ⑤ 기능사자격증 (제과/제빵/떡제조) 1명\r\n    ⑥ 조리사 자격증 (한식/일시/중식) 1명\r\n    ⑦ 미용국가자격증 (헤어/이용사/메이크업/피부) 1명\r\n     * 지원자격증 및 인원수는 예산 범위 내에서 조정 가능\r\n \r\n○ 지원금액 \r\n    ① 자격취득에 대한 비용은 수강료 영수증 금액의 80%를 지원하도록 함.\r\n    ② 수강료가 없는 경우 응시료 전액 지원\r\n    ③ 모든 지원금의 상한선을 600,000원으로 함",
-      "apply": "방문신청",
+      "apply": "정부24온라인신청||방문신청",
       "deadline": "상시신청",
       "type": "현금",
-      "modifiedAt": "20261022125931",
+      "modifiedAt": "20261201133531",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1000198&bnefType=all&svcId=547000000102",
       "source": "행정안전부 공공서비스(혜택) 정보",
       "eligibilityStatus": "unverified"
@@ -113474,10 +113321,10 @@
       "audience": "❍ 한국에 거주한지 3년이상 된 다문화가정 중 2년이상 해외 방문 경험이 없는 결혼이민자와 다문화가족 \r\n❍ 사업공고일 현재 거창군 관내에 거주하며 주민등록에 등재되어 있어야 함\r\n❍ 3~4가정 지원(예산에 따라 지원 가정 상이함)",
       "criteria": "",
       "benefit": "다문화가족 고향방문 왕복항공료 및 여행경비 일부 지원",
-      "apply": "방문신청",
+      "apply": "정부24온라인신청||방문신청",
       "deadline": "접수기관 별 상이",
       "type": "현금",
-      "modifiedAt": "20261022125921",
+      "modifiedAt": "20261201132504",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1000298&bnefType=all&svcId=547000000103",
       "source": "행정안전부 공공서비스(혜택) 정보",
       "eligibilityStatus": "unverified"
@@ -113732,7 +113579,7 @@
       "apply": "방문신청",
       "deadline": "상시신청",
       "type": "현금(보험)",
-      "modifiedAt": "20261110151034",
+      "modifiedAt": "20261204110058",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1003973&bnefType=all&svcId=547000000123",
       "source": "행정안전부 공공서비스(혜택) 정보",
       "eligibilityStatus": "unverified"
@@ -114171,10 +114018,10 @@
       "audience": "언어평가 및 언어교육이 필요한 12세 이하 다문화가족 자녀･중도입국자녀, 외국인가족･재외동포･난민가족 자녀, 북한이탈 아동･청소년",
       "criteria": "",
       "benefit": "○다문화가족 자녀 언어평가\r\n - 대상 아동에게 적합한 평가도구를 활용하여 아동의 언어발달정도를 평가\r\n○다문화가족 자녀 언어교육\r\n - 언어발달 평가 결과 교육이 필요한 아동을 대상으로 어휘･구문 발달 촉진, 대화･사회적 의사소통 능력 향상, 읽기 및 이야기하기 등의 발달 촉진을 위한 언어교육 실시\r\n○부모상담 및 교육\r\n - 대상 아동 부모와의 공감대 형성을 위한 부모상담 및 자녀의 언어발달을 지원하기 위한 부모교육",
-      "apply": "방문신청||직접입력",
+      "apply": "기타 온라인신청||방문신청||직접입력",
       "deadline": "접수기관 별 상이",
       "type": "기타(교육)",
-      "modifiedAt": "20261022125855",
+      "modifiedAt": "20261201134934",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2188718&bnefType=all&svcId=547000000529",
       "source": "행정안전부 공공서비스(혜택) 정보",
       "eligibilityStatus": "unverified"
@@ -115024,7 +114871,7 @@
       "apply": "정부24온라인신청||방문신청",
       "deadline": "검사일로 부터 6개월 이내",
       "type": "현금",
-      "modifiedAt": "20261030131012",
+      "modifiedAt": "20261130132430",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2117415&bnefType=all&svcId=553000000582",
       "source": "행정안전부 공공서비스(혜택) 정보",
       "eligibilityStatus": "unverified"
@@ -116084,6 +115931,40 @@
       "eligibilityStatus": "unverified"
     },
     {
+      "id": "gov24:554000000208",
+      "name": "광주시 임신축하금 지원",
+      "provider": "경기도 광주시",
+      "providerType": "시군구",
+      "category": "임신·출산",
+      "audience": "○ 기본지원: 2027년 1월 1일 이후 임신확인을 받은 광주시 임산부\r\n  -신청일 현재 광주시에 주민등록이 되어 있고 실제 거주하는 임산부\r\n  -임신확인일은 최초 발급 임신확인서 기준으로 함.\r\n\r\n○ 예외지원(외국인): 2027년 1월 1일 이후 임신확인을 받은 임산부\r\n  -결혼이민자로서 신청일 현재 광주시에 외국인등록이 되어 있고 실제 거주하는 임산부\r\n  -배우자가 대한민국 국적인 경우에 한함.",
+      "criteria": "",
+      "benefit": "○ 지  원  액 : 임신 1회당 20만원\r\n   \r\n○ 지급방식 : 광주사랑카드(지역화폐)로 지급\r\n\r\n○ 사용범위 : 임신부의 건강, 생활 편의 및 산모·육아용품 구입 등\r\n \r\n○ 사  용  처 : 광주시 지역화폐 가맹점(주류·유흥업소는 사용 제한)",
+      "apply": "방문신청",
+      "deadline": "2027. 1. 1. 부터",
+      "type": "기타",
+      "modifiedAt": "20261204170010",
+      "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2191425&bnefType=all&svcId=554000000208",
+      "source": "행정안전부 공공서비스(혜택) 정보",
+      "eligibilityStatus": "unverified"
+    },
+    {
+      "id": "gov24:554000000209",
+      "name": "광주시 산후조리비 지원",
+      "provider": "경기도 광주시",
+      "providerType": "시군구",
+      "category": "보건·의료",
+      "audience": "○ 기본지원: 2027년 1월 1일 이후 출산한 광주시 가정\r\n -영아의 출생일부터 신청일까지 계속하여 광주시에 주민등록이 되어 있고 실제 거주하는 모 또는 부\r\n -2027.1.1.이후 출생아부터 적용되며, 광주시에 출생등록이 되어야 함.\r\n\r\n○ 예외지원: 외국인의 경우\r\n -결혼이민자로서 영아의 출생일부터 신청일까지 계속하여 광주시에 외국인등록이 되어 있고 실제 거주하는 모 또는 부\r\n -2027.1.1.이후 출생아부터 적용되며, 광주시에 출생등록이 되어야 함.",
+      "criteria": "",
+      "benefit": "○ 광주시 산후조리비 지원\r\n -광주시 출산가정 대상으로 2027년 1월 1일 이후 출산 1회에 대하여 산후조리비로 50만원을 광주사랑카드(지역화폐)로 지원\r\n (다태아를 출산한 경우에도 1회로 본다)",
+      "apply": "방문신청",
+      "deadline": "2027년 1월 1일 ~",
+      "type": "현금",
+      "modifiedAt": "20261204162737",
+      "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2191426&bnefType=all&svcId=554000000209",
+      "source": "행정안전부 공공서비스(혜택) 정보",
+      "eligibilityStatus": "unverified"
+    },
+    {
       "id": "gov24:557000000101",
       "name": "과수 노력절감 생산 장비 지원",
       "provider": "충청북도 증평군",
@@ -116747,6 +116628,57 @@
       "eligibilityStatus": "unverified"
     },
     {
+      "id": "gov24:558000000308",
+      "name": "계룡시 미혼남녀 결혼지원금 지원",
+      "provider": "충청남도 계룡시",
+      "providerType": "시군구",
+      "category": "생활안정",
+      "audience": "혼인신고일 기준 18세 이상 49세 이하인 부부 모두가 혼인신고일로부터 1년 이내에 시에 주민등록을 두고 1차 지원은 부부 모두 계속하여 6개월 동안, 2차 지원은 부부 모두 계속하여 3년 동안 시에 주민등록을 유지하는 경우",
+      "criteria": "",
+      "benefit": "연령 : 혼인신고일 기준 만18세 이상 ~ 49세 이하인 부부\r\n혼인 : 2022. 1. 1. 이후 혼인신고한 부부 ※2022년 신규사업\r\n거주 : 부부 모두 혼인신고일 기준 1년 이내에 계룡시에 주소를 두어야 함\r\n1차 : 부부 모두 계속하여 6개월 동안 주소 유지\r\n2차 : 부부 모두 계속하여 3년 동안 주소 유지\r\n기타주의사항\r\n부부 중 한명이라도 결혼지원금 지급 전 관외 전출하거나 전출 후 재전입 시 지원 불가\r\n부부 모두 계룡시 미혼남녀 결혼지원금을 지원받은 적이 없어야 함\r\n과거(혼인신고 기간 2022.1.1.~2023.11.9.) 1차 조건을 충족하지 못해 신청하지 못한 자가 현재 결혼지원금 조건을 만족할 경우 1, 2차 신청 후 지원 가능\r\n계룡시 인구증가 시책사업은 시정 여건 변화 시 「계룡시 인구증가 시책 지원 조례」의 개정을 통해 보완·추진하고 있습니다.\r\n미혼남녀 결혼지원금 지원에 관한 세부사항은 담당부서(전략기획감사실, 042-840-2093)로 사전 문의 바랍니다.",
+      "apply": "방문신청",
+      "deadline": "상시신청",
+      "type": "현금",
+      "modifiedAt": "20261202145230",
+      "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2191420&bnefType=all&svcId=558000000308",
+      "source": "행정안전부 공공서비스(혜택) 정보",
+      "eligibilityStatus": "unverified"
+    },
+    {
+      "id": "gov24:558000000309",
+      "name": "계룡시 다자녀가정 입학지원금",
+      "provider": "충청남도 계룡시",
+      "providerType": "시군구",
+      "category": "보육·교육",
+      "audience": "계룡시에 주민등록을 둔 다자녀 가정의 둘째 이상 자녀(다자녀 가정이라도 첫째 자녀는 지원대상 아님)",
+      "criteria": "",
+      "benefit": "계룡시에 주민등록을 둔 다자녀 가정의 둘째 이상 자녀(다자녀 가정이라도 첫째 자녀는 지원대상 아님)에게 입학지원금 지원",
+      "apply": "방문신청",
+      "deadline": "상시신청",
+      "type": "현금",
+      "modifiedAt": "20261202145029",
+      "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2191421&bnefType=all&svcId=558000000309",
+      "source": "행정안전부 공공서비스(혜택) 정보",
+      "eligibilityStatus": "unverified"
+    },
+    {
+      "id": "gov24:558000000310",
+      "name": "계룡시 제대군인 정착지원금 지원",
+      "provider": "충청남도 계룡시",
+      "providerType": "시군구",
+      "category": "보육·교육",
+      "audience": "5년 이상 현역으로 복무하다 장교 또는 부사관으로 전역하여 관내에 정착 또는 전입하는 사람(이하 제대군인)",
+      "criteria": "",
+      "benefit": "5년 이상 현역으로 복무하다 장교 또는 부사관으로 전역하여 관내에 정착 또는 전입하는 사람(이하 제대군인)에게 지원금 지급(20만원)",
+      "apply": "방문신청",
+      "deadline": "상시신청",
+      "type": "현금",
+      "modifiedAt": "20261202144844",
+      "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2191422&bnefType=all&svcId=558000000310",
+      "source": "행정안전부 공공서비스(혜택) 정보",
+      "eligibilityStatus": "unverified"
+    },
+    {
       "id": "gov24:558000000311",
       "name": "학습나래(평생학습이용권) 지원",
       "provider": "충청남도 계룡시",
@@ -116758,7 +116690,7 @@
       "apply": "직접입력",
       "deadline": "사업계획에 따라 기간 설정하여 추진 예정",
       "type": "이용권",
-      "modifiedAt": "20261125092932",
+      "modifiedAt": "20261202102247",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2191523&bnefType=all&svcId=558000000311",
       "source": "행정안전부 공공서비스(혜택) 정보",
       "eligibilityStatus": "unverified"
@@ -116775,7 +116707,7 @@
       "apply": "방문신청",
       "deadline": "상시신청",
       "type": "기타(상담)",
-      "modifiedAt": "20261125092702",
+      "modifiedAt": "20261202102310",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2191524&bnefType=all&svcId=558000000312",
       "source": "행정안전부 공공서비스(혜택) 정보",
       "eligibilityStatus": "unverified"
@@ -117117,23 +117049,6 @@
       "type": "이용권",
       "modifiedAt": "20261109160924",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1006596&bnefType=all&svcId=559000000136",
-      "source": "행정안전부 공공서비스(혜택) 정보",
-      "eligibilityStatus": "unverified"
-    },
-    {
-      "id": "gov24:559000000144",
-      "name": "양주시 초등학생 입학축하금 지원",
-      "provider": "경기도 양주시",
-      "providerType": "시군구",
-      "category": "보육·교육",
-      "audience": "○ 최초로 초등학교 입학하는 학생 대상\r\n  - 입학일 기준 양주시에 주민등록을 두고 초등학교 1학년에 최초 입학한 학생(양주시를 체류지로 등록한 외국인 포함)",
-      "criteria": "",
-      "benefit": "○ 지원대상\r\n  - 입학일을 기준으로 양주시에 주민등록을 두고 초등학교에 최초 입학하는 학생 대상\r\n\r\n○ 신청자\r\n  - 지원 대상자의 친권자, 후견인 또는 그 밖의 사람으로서 지원 대상자와 주민등록이 같이 등재되어있는 실질적인 보호·양육하고 있는 보호자가 신청\r\n\r\n○ 지원내용\r\n  - 초등학생 1인당 20만원 (지역화폐, 계좌 입금 중 택 1) : 중복 선택 시 계좌 입금의 방법으로 지원되며 지급 완료 후 다른 방법으로의 수정 지급은 불가함\r\n\r\n○ 신청기간\r\n  - 2026. 3. ~ 2026. 6. (3개월간)\r\n  \r\n○ 지급시기\r\n  - 2026. 4월 말부터 (신청  후 익월 말에 지급 예정)\r\n\r\n※ FAQ\r\nQ-1. 지역화폐 지급과 계좌 입금을 모두 선택할 경우 어떤 방법으로 지급이 되나요?\r\n\r\nA-1. 지급방법을 중복으로 선택하셨을 경우 계좌 입금의 방법으로 지급되며 지급된 후 다른 방법으로의 수정 지급은 불가합니다.\r\n\r\n\r\nQ-2. 신청시 필요서류는 어떻게 되나요?\r\n\r\nA-2. 신청서를 제출하면 됩니다.(읍면동 행정복지센터 방문신청시 신분증, 계좌이체용 통장사본 지참)\r\n\r\n\r\nQ-3. 신청은 어떻게 하나요?\r\n\r\nA-3.\r\n온라인 : 정부24(혜택알리미)(지금 접속 중인 사이트에서 가능)\r\n방문접수 : 주민등록상 주소지 읍면동 행정복지센터 방문신청\r\n\r\nQ-4. 아동의 양육자가 부모가 아닌 경우 입학축하금을 받을 수 없나요?\r\n\r\nA-4. 가능합니다. 신청 아동과 주민등록이 같이 되어있는 실질적인 보호자는 입학축하금을 신청할 수 있습니다.\r\n\r\nQ-5. 입학일 이후 전입했을 경우 입학축하금을 받을 수 있나요?\r\n\r\nA-5. 없습니다. 입학일(2026. 3. 3.) 당시 양주시에 주소지를 두고 있어야 가능합니다.\r\n\r\nQ-6. 지역화폐카드가 없는 경우 어떻게 하나요?\r\n\r\nA-6. 계좌 입금이 아닌 지역화폐 지급을 선택하였으나 카드가 없으신 경우 주소지로 양주지역화폐가 자동 배송되므로 주소지를 정확히 입력하여 주시고, \r\n경기지역화폐 앱에 가입하시면 신청이 최종 완료됩니다. 또한 신청시 신청인(보호자) 본인 명의의 휴대폰 번호를 기재하지 않을 경우 지역화폐 지급 시 오류 되오니 정확한 휴대폰 번호를 기재해 주시기 바랍니다.",
-      "apply": "정부24온라인신청||직접입력",
-      "deadline": "2026.03.03~2026.06.04",
-      "type": "현금",
-      "modifiedAt": "20261106150625",
-      "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2109832&bnefType=all&svcId=559000000144",
       "source": "행정안전부 공공서비스(혜택) 정보",
       "eligibilityStatus": "unverified"
     },
@@ -117826,11 +117741,28 @@
       "audience": "○ 지원대상: 아래 2가지 조건 모두 충족하는 자\r\n    - 신청 공고일 기준 공공임대주택(포애뜰·신읍동 행복주택, 송우파인빌)에 거주하는 *청년·**신혼부부\r\n    - 신청 공고일 기준 해당 주택에 주민등록을 둔 자\r\n     * 청년: 19 ~ 39세 이하(1986. 1. 1.~2007. 12. 31. 출생) 미혼 청년\r\n    ** 신혼부부: 혼인기간 7년 이내(2019. 1. 1.이후 혼인신고) 또는 신청일 기준 3개월 이내 혼인 예정인 부부\r\n\r\n   ※ 단, 송우파인빌의 경우 2026년 1월 이전 입주자는 월 임대료로 신청(2026년 1월 이후 신규 입주자는 임대보증금으로 신청)\r\n\r\n  ○ 지원 제외 대상(아래 대상 중 어느 하나에 해당하는 경우)\r\n    - 「국민기초생활보장법」 제7조제1항제2호에 따른 주거급여수급자\r\n    - 정부 및 지자체의 월 임대료·보증금 지원 등 유사한 주거지원을 받고 있는 세대\r\n       (청년월세특별 한시지원, 신혼부부·다자녀·청년 전·월세 보증금 대출이자 지원사업 등)\r\n    - 「국가공무원법」또는「지방공무원법」 에 따른 공무원  \r\n        단, 소속기관의 주거지원 미수혜자의 경우 신청 가능(※소속기관의 주거 지원 미수혜 여부 확인)\r\n    - 3개월 이상 임대료 체납, 관리비 체납 등 임대차 계약 의무를 성실히 이행하지 않은 세대",
       "criteria": "",
       "benefit": "○ 대상주택: 청년, 신혼부부 대상으로 공급하는 공공임대주택(송우파인빌, 포애뜰·신읍동 행복주택)\r\n  ※ 단, 송우파인빌의 경우 2026년 1월 이전 입주자만 신청 가능(2026년 1월 이후 신규 입주자는 임대보증금으로 신청)\r\n\r\n○ 지원내용\r\n    - 월 임대료 50% 지원(최대 10만원)",
-      "apply": "방문신청",
+      "apply": "정부24온라인신청||방문신청",
       "deadline": "2026.12.01~2026.12.10",
       "type": "현금",
-      "modifiedAt": "20261127164243",
+      "modifiedAt": "20261207173704",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2179119&bnefType=all&svcId=560000000144",
+      "source": "행정안전부 공공서비스(혜택) 정보",
+      "eligibilityStatus": "unverified"
+    },
+    {
+      "id": "gov24:560000000145",
+      "name": "포천시 청년·신혼부부 공공임대주택 주거비 지원(월 임대료)(기 선정자 신청)",
+      "provider": "경기도 포천시",
+      "providerType": "시군구",
+      "category": "주거·자립",
+      "audience": "○ 지원대상: 아래 2가지 조건 모두 충족하는 자\r\n    - 신청 공고일 기준 공공임대주택(포애뜰·신읍동 행복주택, 송우파인빌)에 거주하는 *청년·**신혼부부\r\n    - 신청 공고일 기준 해당 주택에 주민등록을 둔 자\r\n     * 청년: 19 ~ 39세 이하(1986. 1. 1.~2007. 12. 31. 출생) 미혼 청년\r\n    ** 신혼부부: 혼인기간 7년 이내(2019. 1. 1.이후 혼인신고) 또는 신청일 기준 3개월 이내 혼인 예정인 부부\r\n\r\n   ※ 단, 송우파인빌의 경우 2026년 1월 이전 입주자는 월 임대료로 신청(2026년 1월 이후 신규 입주자는 임대보증금으로 신청)\r\n\r\n  ○ 지원 제외 대상(아래 대상 중 어느 하나에 해당하는 경우)\r\n    - 「국민기초생활보장법」 제7조제1항제2호에 따른 주거급여수급자\r\n    - 정부 및 지자체의 월 임대료·보증금 지원 등 유사한 주거지원을 받고 있는 세대\r\n       (청년월세특별 한시지원, 신혼부부·다자녀·청년 전·월세 보증금 대출이자 지원사업 등)\r\n    - 「국가공무원법」또는「지방공무원법」 에 따른 공무원  \r\n        단, 소속기관의 주거지원 미수혜자의 경우 신청 가능(※소속기관의 주거 지원 미수혜 여부 확인)\r\n    - 3개월 이상 임대료 체납, 관리비 체납 등 임대차 계약 의무를 성실히 이행하지 않은 세대",
+      "criteria": "",
+      "benefit": "○ 대상주택: 청년, 신혼부부 대상으로 공급하는 공공임대주택(송우파인빌, 포애뜰·신읍동 행복주택)\r\n  ※ 단, 송우파인빌의 경우 2026년 1월 이전 입주자만 신청 가능(2026년 1월 이후 신규 입주자는 임대보증금으로 신청)\r\n\r\n○ 지원내용\r\n    - 월 임대료 50% 지원(최대 10만원)",
+      "apply": "정부24온라인신청||방문신청",
+      "deadline": "2026.12.01~2026.12.10",
+      "type": "현금",
+      "modifiedAt": "20261201105326",
+      "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2191620&bnefType=all&svcId=560000000145",
       "source": "행정안전부 공공서비스(혜택) 정보",
       "eligibilityStatus": "unverified"
     },
@@ -118900,7 +118832,7 @@
       "apply": "신청불필요",
       "deadline": "상시신청",
       "type": "현금(보험)",
-      "modifiedAt": "20261028100934",
+      "modifiedAt": "20261207152843",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1001192&bnefType=all&svcId=569000000335",
       "source": "행정안전부 공공서비스(혜택) 정보",
       "eligibilityStatus": "unverified"
@@ -119087,7 +119019,7 @@
       "apply": "방문신청",
       "deadline": "연말 신청",
       "type": "이용권",
-      "modifiedAt": "20261105141136",
+      "modifiedAt": "20261207173801",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1003465&bnefType=all&svcId=569000000348",
       "source": "행정안전부 공공서비스(혜택) 정보",
       "eligibilityStatus": "unverified"
@@ -119342,7 +119274,7 @@
       "apply": "방문신청",
       "deadline": "상시신청",
       "type": "현금",
-      "modifiedAt": "20261028101039",
+      "modifiedAt": "20261207152829",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1006168&bnefType=all&svcId=569000000364",
       "source": "행정안전부 공공서비스(혜택) 정보",
       "eligibilityStatus": "unverified"
@@ -119458,10 +119390,10 @@
       "audience": "○ (신청자격) 신청일 기준 주민등록상 주소지가 세종시에 있는 19세 이상 성인 중 등록장애인\r\n     ※ 기초생활수급자, 차상위계층 우선선발 \r\n   \r\n○ (신청기간) 2026년 7월 15일(수) 10:00 ~ 7월 30일(목) 17:00\r\n     ※ 마감 시한 이후 제출 불가\r\n\r\n○ (지원규모) 15명 / 1인당 연간 35만원",
       "criteria": "",
       "benefit": "○ (신청자격) 신청일 기준 세종시에 주민등록상 주소지를 두고있는 19세 이상 등록장애인(2007년 12월 31일 이전 출생자)\r\n     ※ 기초생활수급자, 차상위계층 우선선발 \r\n   \r\n○ (신청기간) 2026년 7월 15일(수) 10:00 ~ 7월 30일(목) 17:00 \r\n    ※ 마감시한 이후 제출불가\r\n\r\n○ (지원규모) 15명 / 1인당 연간 35만원\r\n \r\n○ (사용기관) ‘평생교육이용권 누리집’(www.lllcard.kr)에 등록된 기관에서만 사용 가능하며, 수강료 및 강좌 교재비 가능",
-      "apply": "직접입력",
+      "apply": "방문신청||직접입력",
       "deadline": "2026년 7월 15일 10:00~2026년 7월 30일 17:00",
       "type": "이용권",
-      "modifiedAt": "20261028172818",
+      "modifiedAt": "20261207164344",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2122102&bnefType=all&svcId=569000000384",
       "source": "행정안전부 공공서비스(혜택) 정보",
       "eligibilityStatus": "unverified"
@@ -119509,10 +119441,10 @@
       "audience": "(거주) 공고일 기준 세종시 거주(주민등록)된 자\r\n(연령) 19~39세(청년) 구직(미취업)자\r\n※ 관내 직업계고 졸업예정자 포함(구직자에 한함)\r\n(근로) 미취업 혹은 근로시간 주 30시간 미만, 워크넷 구직등록자\r\n(소득) 가구 단위 기준 중위소득 150% 이하(1인 기준 3,342,668원 이하)\r\n(제외대상)\r\n- 세종청년희망내일센터 구직·창업활동비 지원을 이미 받은 자\r\n- 정기소득이 있는 주 30시간 이상 취업근로자(고용보험 가입자)\r\n- 기타 국가 및 지자체가 운영하는 취·창업 지원사업 참여했던 자\r\n- 현재 실업급여 수급 중인 자\r\n- 고등·대학교 혹은 대학원 재학생(휴학생 포함)",
       "criteria": "",
       "benefit": "월 50만원씩 최대 6개월 간 지원(총 300만원)\r\n※ 지원금 총액 300만원 한도 내에서 조기취업성공금(150만원) 지급",
-      "apply": "기타 온라인신청",
+      "apply": "정부24온라인신청||기타 온라인신청",
       "deadline": "상시신청",
       "type": "현금",
-      "modifiedAt": "20261109095121",
+      "modifiedAt": "20261203152045",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2128546&bnefType=all&svcId=569000000390",
       "source": "행정안전부 공공서비스(혜택) 정보",
       "eligibilityStatus": "unverified"
@@ -119756,6 +119688,23 @@
       "eligibilityStatus": "unverified"
     },
     {
+      "id": "gov24:570000000104",
+      "name": "여주시 아빠 육아휴직 장려금 지원",
+      "provider": "경기도 여주시",
+      "providerType": "시군구",
+      "category": "보육·교육",
+      "audience": "○ 신청일 기준 1년 이상 여주시에 주민등록이 되어있는 3개월 이상 육아휴직 중인 남성근로자로 가구 기준중위소득 150% 이하인 자\r\n(대상자녀도 여주시에 주민등록이 되어있어야 함)\r\n\r\n* 6+6육아휴직특례자 지원제외",
+      "criteria": "",
+      "benefit": "○ 지원대상 : 신청일 기준 여주시에 1년 이상 거주하고 있으며, 가구 기준중위소득이 150% 이하인 여주시 남성 근로자(고용보험에 가입되어 있는 3개월 이상 육아휴직자) *6+6육아휴직특례적용 지원제외\r\n○ 지원내용 : 고용보험법 제70조(육아휴직급여)에 따른 월 30만원 (최대5개월) 지급 \r\n   * 월별 육아휴직급여 지급결정통지서를 첨부해야 하므로 육아휴직 5개월 경과 후 신청하시면 더욱 간편합니다.\r\n\r\n○ 지원기준 : 신청일 기준 여주시에 1년 이상 계속하여 주민등록이 되어있는 경우(대상 자녀도 여주시 주민등록이 되어있어야 함), 가구 기준중위소득 150% 이하\r\n\r\n   * 예산 소진 시 사업 종료\r\n\r\n○ 신청기한 : 육아휴직 종료일 이후 1년 이내 신청",
+      "apply": "정부24온라인신청||직접입력",
+      "deadline": "상시신청",
+      "type": "현금",
+      "modifiedAt": "20261201003000",
+      "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1001290&bnefType=all&svcId=570000000104",
+      "source": "행정안전부 공공서비스(혜택) 정보",
+      "eligibilityStatus": "unverified"
+    },
+    {
       "id": "gov24:570000000105",
       "name": "여성장애인 출산지원금 지원",
       "provider": "경기도 여주시",
@@ -119909,23 +119858,6 @@
       "eligibilityStatus": "unverified"
     },
     {
-      "id": "gov24:570000000116",
-      "name": "여주시 다자녀 가정 입학축하금 지원",
-      "provider": "경기도 여주시",
-      "providerType": "시군구",
-      "category": "보육·교육",
-      "audience": "○ 입학일 현재 시에 주민등록을 두고, 초중고에 입학하는 자녀와 함께 실제 시에 거주하는 다자녀 가정의 부 또는 모(신청 익월 15일 경 지급)",
-      "criteria": "",
-      "benefit": "2자녀 이상 가정의 초·중·고 입학 자녀 1인당 입학축하금 지원",
-      "apply": "정부24온라인신청||방문신청",
-      "deadline": "상시신청",
-      "type": "기타",
-      "modifiedAt": "20261027155009",
-      "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1003308&bnefType=all&svcId=570000000116",
-      "source": "행정안전부 공공서비스(혜택) 정보",
-      "eligibilityStatus": "unverified"
-    },
-    {
       "id": "gov24:570000000117",
       "name": "여주시 국가보훈대상자 보훈수당 지원",
       "provider": "경기도 여주시",
@@ -119988,7 +119920,7 @@
       "apply": "신청불필요",
       "deadline": "상시신청",
       "type": "현금",
-      "modifiedAt": "20261106091929",
+      "modifiedAt": "20261202164310",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1004852&bnefType=all&svcId=570000000121",
       "source": "행정안전부 공공서비스(혜택) 정보",
       "eligibilityStatus": "unverified"
@@ -123949,7 +123881,7 @@
       "apply": "기타 온라인신청||직접입력",
       "deadline": "3월말",
       "type": "현물",
-      "modifiedAt": "20261111155357",
+      "modifiedAt": "20261203181508",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1000359&bnefType=all&svcId=627000000102",
       "source": "행정안전부 공공서비스(혜택) 정보",
       "eligibilityStatus": "unverified"
@@ -124901,7 +124833,7 @@
       "apply": "정부24온라인신청||방문신청",
       "deadline": "상시신청",
       "type": "현금",
-      "modifiedAt": "20261118161252",
+      "modifiedAt": "20261207133617",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2172838&bnefType=all&svcId=627000000757",
       "source": "행정안전부 공공서비스(혜택) 정보",
       "eligibilityStatus": "unverified"
@@ -125139,7 +125071,7 @@
       "apply": "기타 온라인신청||방문신청",
       "deadline": "상시신청",
       "type": "현금",
-      "modifiedAt": "20260727103138",
+      "modifiedAt": "20261204135928",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1002923&bnefType=all&svcId=628000000122",
       "source": "행정안전부 공공서비스(혜택) 정보",
       "eligibilityStatus": "unverified"
@@ -126125,7 +126057,7 @@
       "apply": "방문신청",
       "deadline": "상시신청",
       "type": "현금(감면)",
-      "modifiedAt": "20260727103206",
+      "modifiedAt": "20261204141806",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2153334&bnefType=all&svcId=628000000768",
       "source": "행정안전부 공공서비스(혜택) 정보",
       "eligibilityStatus": "unverified"
@@ -126159,7 +126091,7 @@
       "apply": "방문신청",
       "deadline": "상시신청",
       "type": "기타",
-      "modifiedAt": "20260807132218",
+      "modifiedAt": "20261204140035",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2159819&bnefType=all&svcId=628000000770",
       "source": "행정안전부 공공서비스(혜택) 정보",
       "eligibilityStatus": "unverified"
@@ -126261,7 +126193,7 @@
       "apply": "정부24온라인신청||방문신청",
       "deadline": "아동의 생일 이후 120일 이내(신청 기간이 지나면 당해연도 천사지원금 지원불가)",
       "type": "기타",
-      "modifiedAt": "20261127095329",
+      "modifiedAt": "20261201145748",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2171418&bnefType=all&svcId=628000000781",
       "source": "행정안전부 공공서비스(혜택) 정보",
       "eligibilityStatus": "unverified"
@@ -128692,7 +128624,7 @@
       "apply": "정부24온라인신청||기타 온라인신청||방문신청",
       "deadline": "상시신청",
       "type": "현금(감면)",
-      "modifiedAt": "20261125155007",
+      "modifiedAt": "20261201102702",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2142819&bnefType=all&svcId=630000000660",
       "source": "행정안전부 공공서비스(혜택) 정보",
       "eligibilityStatus": "unverified"
@@ -129389,7 +129321,7 @@
       "apply": "방문신청",
       "deadline": "유기질비료(전년 6 ~ 7월), 토양개량제(전년 11~ 12월)",
       "type": "현물",
-      "modifiedAt": "20261111133643",
+      "modifiedAt": "20261202110242",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1004871&bnefType=all&svcId=631000000122",
       "source": "행정안전부 공공서비스(혜택) 정보",
       "eligibilityStatus": "unverified"
@@ -129457,7 +129389,7 @@
       "apply": "방문신청",
       "deadline": "상시신청",
       "type": "현금",
-      "modifiedAt": "20261110133031",
+      "modifiedAt": "20261204161641",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1005673&bnefType=all&svcId=631000000128",
       "source": "행정안전부 공공서비스(혜택) 정보",
       "eligibilityStatus": "unverified"
@@ -129644,7 +129576,7 @@
       "apply": "정부24온라인신청||방문신청",
       "deadline": "출생신고일 기준 3개월 이내",
       "type": "현금",
-      "modifiedAt": "20261104104106",
+      "modifiedAt": "20261130102643",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2101716&bnefType=all&svcId=631000000139",
       "source": "행정안전부 공공서비스(혜택) 정보",
       "eligibilityStatus": "unverified"
@@ -131140,7 +131072,7 @@
       "apply": "정부24온라인신청||방문신청",
       "deadline": "상시신청",
       "type": "현금",
-      "modifiedAt": "20261103171447",
+      "modifiedAt": "20261130135542",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=804387&bnefType=all&svcId=641000000183",
       "source": "행정안전부 공공서비스(혜택) 정보",
       "eligibilityStatus": "unverified"
@@ -131282,6 +131214,23 @@
       "eligibilityStatus": "unverified"
     },
     {
+      "id": "gov24:641000000668",
+      "name": "경기청년 사다리프로그램(해외연수 지원)",
+      "provider": "경기도",
+      "providerType": "광역시도",
+      "category": "보육·교육",
+      "audience": "도내 19~39세 청년",
+      "criteria": "",
+      "benefit": "○ 경기청년 사다리프로그램\r\n  - 해외대학 연수를 위한 사전교육, 해외대학 연수, 사후관리 등 프로그램 운영비용\r\n  - 항공료, 연수비, 숙박비, 식비 지원",
+      "apply": "기타 온라인신청",
+      "deadline": "2026. 3월",
+      "type": "기타(교육)",
+      "modifiedAt": "20261204003000",
+      "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2128516&bnefType=all&svcId=641000000668",
+      "source": "행정안전부 공공서비스(혜택) 정보",
+      "eligibilityStatus": "unverified"
+    },
+    {
       "id": "gov24:641000000669",
       "name": "경기청년 일자리 매치업 플러스",
       "provider": "경기도",
@@ -131306,11 +131255,11 @@
       "category": "임신·출산",
       "audience": "○ 임산부가 다음 요건을 모두 충족하는 경우\r\n   - 신청일 기준으로 6개월 이상 계속하여 경기도 분만취약지 시·군*에 주민등록을 두고 있을 것(경기도 분만취약지 내 이동시 거주 기간 합산 가능)\r\n         * 대상 시·군(6개) : 안성시, 포천시, 양평군, 여주시, 가평군, 연천군\r\n   - 신청기간 :  임신 3개월 ~ 출산 후 3개월\r\n※ 단, 부부 모두가 외국인인 경우, 임산부의 국내 체류자격 비자 F-2(거주), F-5(영주), \r\n       F-6(결혼이민)인 경우에 한함",
       "criteria": "",
-      "benefit": "분만취약지 임신부 교통비 지원(최대 1백만원/인)\r\n- 대중교통비, 택시 교통비 및 자가용 유류비\r\n\r\n* 신한카드  국민행복카드로 포인트(바우처)  최대 1백만원 지급\r\n   - 신한카드 국민행복카드가 없는 경우 카드 발급 필수\r\n\r\n[기타 안내사항]\r\n사업수행 시군이 보건복지부 분만취약지 지정 취소 또는 도 보조금사업에서 제외되는 경우 해당 교통비 지원사업은 중단되며, 시군 전체 사업예산 소진 시 교통비 신청·지원 및 기 발급 바우처 사용이 정지될 수 있습니다.",
+      "benefit": "분만취약지 임신부 교통비 지원(최대 1백만원/인)\r\n- 대중교통비, 택시 교통비 및 자가용 유류비\r\n\r\n* 신한카드  국민행복카드로 포인트(바우처)  최대 1백만원 지급\r\n   - 신한카드 국민행복카드가 없는 경우 카드 발급 필수\r\n\r\n[기타 안내사항]\r\n사업수행 시군이 보건복지부 분만취약지 지정 취소 또는 도 보조금사업에서 제외되는 경우 해당 교통비 지원사업은 중단되며, 시군 전체 사업예산 소진 시 교통비 신청·지원 및 기 발급 바우처 사용이 정지될 수 있습니다.    \r\n\r\n* 2026년 예산 소진에 따라 신규자 접수는 중단 되었음을 양해해 주시기 바랍니다.(접수 중단일 : 2026.12.01.)",
       "apply": "정부24온라인신청||방문신청",
       "deadline": "상시신청",
       "type": "기타",
-      "modifiedAt": "20261026212309",
+      "modifiedAt": "20261202102812",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2132623&bnefType=all&svcId=641000000671",
       "source": "행정안전부 공공서비스(혜택) 정보",
       "eligibilityStatus": "unverified"
@@ -132625,6 +132574,23 @@
       "eligibilityStatus": "unverified"
     },
     {
+      "id": "gov24:641000000874",
+      "name": "플랫폼노동자 산재보험료 지원",
+      "provider": "경기도",
+      "providerType": "광역시도",
+      "category": "행정·안전",
+      "audience": "○ 도내 플랫폼노동자(배달·대리·화물차주*)\r\n    *화물차주 : 개인운송사업자 또는 위·수탁 계약 차주(노란색 번호판 차량 소유자)",
+      "criteria": "",
+      "benefit": "○ 플랫폼노동자 산재보험료 지원\r\n - 플랫폼노동자(배달·대리·화물차주) 산재보험료 본인부담액 최대 80% 지원",
+      "apply": "직접입력",
+      "deadline": "2026.05.18~2026.07.16",
+      "type": "현금",
+      "modifiedAt": "20261204003000",
+      "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2185627&bnefType=all&svcId=641000000874",
+      "source": "행정안전부 공공서비스(혜택) 정보",
+      "eligibilityStatus": "unverified"
+    },
+    {
       "id": "gov24:641000000875",
       "name": "청소년 국제교류 지원",
       "provider": "경기도",
@@ -133044,7 +133010,7 @@
       "apply": "방문신청",
       "deadline": "상시신청",
       "type": "현금",
-      "modifiedAt": "20261113173840",
+      "modifiedAt": "20261202130527",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1002045&bnefType=all&svcId=642000000691",
       "source": "행정안전부 공공서비스(혜택) 정보",
       "eligibilityStatus": "unverified"
@@ -133316,7 +133282,7 @@
       "apply": "방문신청",
       "deadline": "상시신청",
       "type": "서비스(의료)",
-      "modifiedAt": "20261107152004",
+      "modifiedAt": "20261203134030",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1004870&bnefType=all&svcId=642000000713",
       "source": "행정안전부 공공서비스(혜택) 정보",
       "eligibilityStatus": "unverified"
@@ -133707,7 +133673,7 @@
       "apply": "방문신청",
       "deadline": "상시신청",
       "type": "현금",
-      "modifiedAt": "20261112154950",
+      "modifiedAt": "20261202203852",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1001223&bnefType=all&svcId=643000000108",
       "source": "행정안전부 공공서비스(혜택) 정보",
       "eligibilityStatus": "unverified"
@@ -133860,7 +133826,7 @@
       "apply": "방문신청",
       "deadline": "상시신청",
       "type": "서비스(돌봄)",
-      "modifiedAt": "20261112163539",
+      "modifiedAt": "20261204085040",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1003396&bnefType=all&svcId=643000000120",
       "source": "행정안전부 공공서비스(혜택) 정보",
       "eligibilityStatus": "unverified"
@@ -133877,7 +133843,7 @@
       "apply": "방문신청",
       "deadline": "상시신청",
       "type": "기타",
-      "modifiedAt": "20261112155003",
+      "modifiedAt": "20261202203905",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1003424&bnefType=all&svcId=643000000123",
       "source": "행정안전부 공공서비스(혜택) 정보",
       "eligibilityStatus": "unverified"
@@ -133979,7 +133945,7 @@
       "apply": "방문신청",
       "deadline": "상반기, 하반기",
       "type": "현금(장학금)",
-      "modifiedAt": "20261111133546",
+      "modifiedAt": "20261207165843",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1005112&bnefType=all&svcId=643000000129",
       "source": "행정안전부 공공서비스(혜택) 정보",
       "eligibilityStatus": "unverified"
@@ -134081,7 +134047,7 @@
       "apply": "방문신청",
       "deadline": "상시신청",
       "type": "기타",
-      "modifiedAt": "20261112155040",
+      "modifiedAt": "20261202203830",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1005816&bnefType=all&svcId=643000000137",
       "source": "행정안전부 공공서비스(혜택) 정보",
       "eligibilityStatus": "unverified"
@@ -134438,7 +134404,7 @@
       "apply": "방문신청",
       "deadline": "접수기관 별 상이",
       "type": "현금",
-      "modifiedAt": "20261113163526",
+      "modifiedAt": "20261203183238",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2131733&bnefType=all&svcId=643000000744",
       "source": "행정안전부 공공서비스(혜택) 정보",
       "eligibilityStatus": "unverified"
@@ -135668,6 +135634,23 @@
       "eligibilityStatus": "unverified"
     },
     {
+      "id": "gov24:644000000853",
+      "name": "2026년 상반기 충청남도 청년 주택임차보증금 이자 지원(2025년 선정자 대상)",
+      "provider": "충청남도",
+      "providerType": "광역시도",
+      "category": "주거·자립",
+      "audience": "충남 청년 주택임차보증금 이자 지원 2025년 선정자",
+      "criteria": "",
+      "benefit": "충청남도 청년 주택임차보증금 이자 지원사업 2025년 선정자를 대상으로 2026년 상반기분 이자 지원",
+      "apply": "직접입력",
+      "deadline": "2026.06.04~2026.06.12",
+      "type": "현금",
+      "modifiedAt": "20261203003000",
+      "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2159119&bnefType=all&svcId=644000000853",
+      "source": "행정안전부 공공서비스(혜택) 정보",
+      "eligibilityStatus": "unverified"
+    },
+    {
       "id": "gov24:644000000854",
       "name": "충남 홍성 공공산후조리원 운영",
       "provider": "충청남도",
@@ -135795,10 +135778,10 @@
       "audience": "○ 도내 주소를 둔 주택도시기금 개인전세자금대출을 이용중인 19세 ∼ 39세* 무주택 청년\r\n - 버팀목전세자금(청년전용 포함), 신혼부부전용 전세자금대출, 신생아 특례 버팀목대출 이용자  \r\n - 생년월일이 1986년 1월 1일 ~ 2007년 12월 31일인 경우 신청 가능\r\n - 소득기준 :  ‘신생아 특례 버팀목대출’은 부부합산 소득 1억원 이하인 경우 지원",
       "criteria": "",
       "benefit": "○ 2026. 1. 이후 본인이 납입한 대출이자의 30% ∼ 50% 지원 \r\n -  차상위계층·자립준비청년* 및 신혼·육아** 청년은 50% 지원\r\n  ㆍ 차상위계층(중위소득 50% 이하), 자립준비청년(보호종료아동)\r\n  ㆍ 신혼부부는 혼인신고일로부터 7년 이내, 육아는 민법상 미성년 자녀가 있는 경우\r\n -  그 외 청년은 30% 지원",
-      "apply": "정부24온라인신청||직접입력",
+      "apply": "직접입력",
       "deadline": "2026.10.12~2026.10.30",
       "type": "현금",
-      "modifiedAt": "20261127164900",
+      "modifiedAt": "20261203235900",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2190022&bnefType=all&svcId=644000000863",
       "source": "행정안전부 공공서비스(혜택) 정보",
       "eligibilityStatus": "unverified"
@@ -135812,10 +135795,10 @@
       "audience": "충청남도 청년 주택임차보증금 이자 지원 2025년 선정자",
       "criteria": "",
       "benefit": "충청남도 청년 주택임차보증금 이자 지원사업 2025년 선정자를 대상으로 2026년 하반기분 이자 지원",
-      "apply": "정부24온라인신청||직접입력",
+      "apply": "직접입력",
       "deadline": "2026.11.01~2026.12.03",
       "type": "현금",
-      "modifiedAt": "20261119161337",
+      "modifiedAt": "20261207235900",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2190223&bnefType=all&svcId=644000000864",
       "source": "행정안전부 공공서비스(혜택) 정보",
       "eligibilityStatus": "unverified"
@@ -138467,7 +138450,7 @@
       "apply": "방문신청",
       "deadline": "상시신청",
       "type": "현물",
-      "modifiedAt": "20261109171915",
+      "modifiedAt": "20261207142659",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1001980&bnefType=all&svcId=647000000124",
       "source": "행정안전부 공공서비스(혜택) 정보",
       "eligibilityStatus": "unverified"
@@ -138552,7 +138535,7 @@
       "apply": "직접입력",
       "deadline": "2026.04.13~2026.10.31",
       "type": "현물",
-      "modifiedAt": "20261110154149",
+      "modifiedAt": "20261202180125",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1002177&bnefType=all&svcId=647000000130",
       "source": "행정안전부 공공서비스(혜택) 정보",
       "eligibilityStatus": "unverified"
@@ -138705,7 +138688,7 @@
       "apply": "방문신청",
       "deadline": "상시신청",
       "type": "현물",
-      "modifiedAt": "20251127191732",
+      "modifiedAt": "20261207142702",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1004569&bnefType=all&svcId=647000000143",
       "source": "행정안전부 공공서비스(혜택) 정보",
       "eligibilityStatus": "unverified"
@@ -138909,7 +138892,7 @@
       "apply": "방문신청",
       "deadline": "상시신청",
       "type": "현물",
-      "modifiedAt": "20251127191759",
+      "modifiedAt": "20261207142701",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1006310&bnefType=all&svcId=647000000160",
       "source": "행정안전부 공공서비스(혜택) 정보",
       "eligibilityStatus": "unverified"
@@ -139094,9 +139077,9 @@
       "criteria": "",
       "benefit": "○ 지원내용\r\n - 실제 이사에 소요된 이사 관련 비용 최대 40만원 한도 내 실비 지원\r\n - `26년 1월 이후부터 신청일 전일까지 지출 완료한 비용 지원\r\n  ㆍ(이사비) 사다리차 이용비, 이사업체 포장비, 이사업체 운반비, 용달차량 임차비, 가전 이전 설치비 등\r\n  ㆍ(부동산 중개보수비) 전입지 주택 매매·임대차 계약 체결 시 소요되는 중개 수수료\r\n  ㆍ(입주청소비) 청소업체 등을 통한 입주청소 비용\r\n\r\n○ 지원불가\r\n - 택배비, 대중교통비, 택시비, 개인적인 차량 렌트비(렌터카), 개인 아르바이트 고용 용역비, 개인 간 개약·거래를 통한 청소비, 자산취득 물품 및 생필품 구입 등 제외",
       "apply": "정부24온라인신청||직접입력",
-      "deadline": "2026.03.03~2026.12.14",
+      "deadline": "2026.03.03~2026.12.04",
       "type": "현금",
-      "modifiedAt": "20261012175400",
+      "modifiedAt": "20261207165117",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2122932&bnefType=all&svcId=647000000176",
       "source": "행정안전부 공공서비스(혜택) 정보",
       "eligibilityStatus": "unverified"
@@ -139232,7 +139215,7 @@
       "apply": "기타 온라인신청",
       "deadline": "3월/9월",
       "type": "현금",
-      "modifiedAt": "20261020100429",
+      "modifiedAt": "20261202145555",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2173638&bnefType=all&svcId=647000000196",
       "source": "행정안전부 공공서비스(혜택) 정보",
       "eligibilityStatus": "unverified"
@@ -140116,7 +140099,7 @@
       "apply": "직접입력",
       "deadline": "상시신청",
       "type": "현물",
-      "modifiedAt": "20261105141622",
+      "modifiedAt": "20261203111515",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1006025&bnefType=all&svcId=648000001076",
       "source": "행정안전부 공공서비스(혜택) 정보",
       "eligibilityStatus": "unverified"
@@ -141567,23 +141550,6 @@
       "eligibilityStatus": "unverified"
     },
     {
-      "id": "gov24:650000000259",
-      "name": "제주특별자치도 학자금 대출이자 지원",
-      "provider": "제주특별자치도",
-      "providerType": "광역시도",
-      "category": "보육·교육",
-      "audience": "ㅇ 지원대상\r\n  - 공고일 기준 국내 대학(원)* 재학 중이거나 휴학 중인 자\r\n  - 공고일 기준 국내 대학(원)* 졸업자(중퇴ㆍ자퇴ㆍ수료 포함)로서 졸업한 날로부터 10년 이내** 의 미취업자*** \r\n   * ‘국내 대학(원)’이란 「한국장학재단 설립 등에 관한 법률」 제2조 제6호 가목부터 다목에 해당하는 고등교육기관\r\n   ** ‘졸업한 날로부터 10년 이내’란 졸업일을 기준으로 공고일 현재 10년이 경과하지 아니한 경우를 말함\r\n   *** ‘미취업자’란 공고일 현재 취업하지 아니한 자를 말하며, 지원대상 해당 여부는 제출서류 및 행정정보공동이용 등을 통해 확인\r\n ㅇ 지원요건( ※ ①, ② 중 하나에 해당하면 지원 가능)\r\n  ① 도내 고등학교를 졸업한 자\r\n  ② 공고일 6개월 이전부터 최종 대상자 확정일까지 계속하여 제주도에 주민등록이 되어있는 자\r\n    ※ (예시) 공고일이 2026. 7. 1.인 경우, 2026. 1. 1. 이전부터 대상자 확정 시까지 주민등록이 유지되어야 함",
-      "criteria": "",
-      "benefit": "<2026년 제주특별자치도 하반기 학자금 대출이자 지원사업>\r\n - 2010년 이후부터 한국장학재단을 통해 대출받은 학자금 대출에 따라 발생한 이자 중 지원 공고일 기준 직전학기에 발생한 이자 전액 지원",
-      "apply": "직접입력",
-      "deadline": "상반기: 1~4월, 하반기: 7~9월",
-      "type": "현금(융자)",
-      "modifiedAt": "20261112203243",
-      "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1002534&bnefType=all&svcId=650000000259",
-      "source": "행정안전부 공공서비스(혜택) 정보",
-      "eligibilityStatus": "unverified"
-    },
-    {
       "id": "gov24:650000000260",
       "name": "저소득층 간병 인부임 지원",
       "provider": "제주특별자치도",
@@ -142706,23 +142672,6 @@
       "eligibilityStatus": "unverified"
     },
     {
-      "id": "gov24:650000001095",
-      "name": "제주특별자치도 학자금 대출 신용회복 지원",
-      "provider": "제주특별자치도",
-      "providerType": "광역시도",
-      "category": "보육·교육",
-      "audience": "○ 신청일 기준 6개월 이전부터 제주도에 주민등록이 되어 있는 19세~39세 청년으로 한국장학재단 학자금 대출로 한국신용정보원에 신용유의자로 등록된 자\r\n  ※ 1인 1회만 지원, 타 지자체, 기관지원과 중복 불가\r\n  ※ 지원 예산 소진 시까지 신청 및 분할상환약정 체결 확정 우선순으로 지원\r\n  ※ 지원 예산 소진 시 조기 마감될 수 있음",
-      "criteria": "",
-      "benefit": "○ 한국장학재단과의 분할상환약정체결을 위한 초입금(채무금액의 10%) 지원\r\n○ 초입금 지원으로 완제 여부와 상관없이 신용유의정보 등록해제",
-      "apply": "정부24온라인신청||직접입력",
-      "deadline": "접수기관 별 상이",
-      "type": "현금(융자)",
-      "modifiedAt": "20261110105050",
-      "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2121707&bnefType=all&svcId=650000001095",
-      "source": "행정안전부 공공서비스(혜택) 정보",
-      "eligibilityStatus": "unverified"
-    },
-    {
       "id": "gov24:650000001096",
       "name": "제주시 산후조리원비, 산모신생아 건강관리 본인부담금 지원사업",
       "provider": "제주특별자치도",
@@ -143029,23 +142978,6 @@
       "eligibilityStatus": "unverified"
     },
     {
-      "id": "gov24:650000001132",
-      "name": "제주특별자치도 산후조리비 지원",
-      "provider": "제주특별자치도",
-      "providerType": "광역시도",
-      "category": "임신·출산",
-      "audience": "○ 「제주특별자치도 산후조리비 지원 조례」 제7조(지원대상)의 각 호의 요건을 모두 충족하는 자\r\n  1. 부 또는 모가 영아의 출생일 기준 도에 6개월 이상 주민등록을 두고 거주하고 있을 것\r\n  2. 지원신청일 현재 부또는 모가 도에 주민등록을 두고 거주하고 있을 것\r\n  3. 지원신청일 현재 영아의 출생일이 12개월이 지나지 않았을 것\r\n  4. 영아는 도에 주민등록을 두고 거주하고 있을 것",
-      "criteria": "",
-      "benefit": "출산 후 제주특별자치도내 산후조리원을 이용한 경우 지출한 금액의 최대 40만원 이내 지원",
-      "apply": "정부24온라인신청||방문신청",
-      "deadline": "상시신청",
-      "type": "현금",
-      "modifiedAt": "20261026103437",
-      "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2154326&bnefType=all&svcId=650000001132",
-      "source": "행정안전부 공공서비스(혜택) 정보",
-      "eligibilityStatus": "unverified"
-    },
-    {
       "id": "gov24:650000001133",
       "name": "제주특별자치도 대상포진 예방접종 지원",
       "provider": "제주특별자치도",
@@ -143278,7 +143210,7 @@
       "apply": "방문신청",
       "deadline": "상시신청",
       "type": "기타",
-      "modifiedAt": "20261113163322",
+      "modifiedAt": "20261204090427",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2190425&bnefType=all&svcId=650000001153",
       "source": "행정안전부 공공서비스(혜택) 정보",
       "eligibilityStatus": "unverified"
@@ -146865,7 +146797,7 @@
       "apply": "직접입력",
       "deadline": "상시신청",
       "type": "현물",
-      "modifiedAt": "20261112113309",
+      "modifiedAt": "20261207203107",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2001870&bnefType=all&svcId=800000000017",
       "source": "행정안전부 공공서비스(혜택) 정보",
       "eligibilityStatus": "unverified"
@@ -148276,7 +148208,7 @@
       "apply": "직접입력",
       "deadline": "전, 편입시",
       "type": "현물",
-      "modifiedAt": "20261111142821",
+      "modifiedAt": "20261204110011",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2001846&bnefType=all&svcId=929000000213",
       "source": "행정안전부 공공서비스(혜택) 정보",
       "eligibilityStatus": "unverified"
@@ -153393,7 +153325,7 @@
       "apply": "방문신청",
       "deadline": "상시신청",
       "type": "현금(감면)",
-      "modifiedAt": "20261027132549",
+      "modifiedAt": "20261202103042",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2110157&bnefType=all&svcId=B55121000003",
       "source": "행정안전부 공공서비스(혜택) 정보",
       "eligibilityStatus": "unverified"
@@ -153648,7 +153580,7 @@
       "apply": "기타 온라인신청||방문신청",
       "deadline": "상시신청",
       "type": "현금(감면)",
-      "modifiedAt": "20261106161412",
+      "modifiedAt": "20261207143156",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=94779&bnefType=all&svcId=B55145700016",
       "source": "행정안전부 공공서비스(혜택) 정보",
       "eligibilityStatus": "unverified"
@@ -153886,7 +153818,7 @@
       "apply": "기타 온라인신청||방문신청",
       "deadline": "상시신청",
       "type": "현금(보험)",
-      "modifiedAt": "20261104162647",
+      "modifiedAt": "20261207173426",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2000505&bnefType=all&svcId=B55201500201",
       "source": "행정안전부 공공서비스(혜택) 정보",
       "eligibilityStatus": "unverified"
@@ -153937,7 +153869,7 @@
       "apply": "기타 온라인신청||직접입력",
       "deadline": "상시신청",
       "type": "시설이용",
-      "modifiedAt": "20261106103909",
+      "modifiedAt": "20261203133851",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2001111&bnefType=all&svcId=B55206100004",
       "source": "행정안전부 공공서비스(혜택) 정보",
       "eligibilityStatus": "unverified"
@@ -161553,7 +161485,7 @@
       "apply": "신청불필요",
       "deadline": "별도의 신청절차가 필요없음",
       "type": "시설이용",
-      "modifiedAt": "20261023101451",
+      "modifiedAt": "20261130084333",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2000007&bnefType=all&svcId=O00007100001",
       "source": "행정안전부 공공서비스(혜택) 정보",
       "eligibilityStatus": "unverified"
@@ -161570,7 +161502,7 @@
       "apply": "방문신청",
       "deadline": "상시신청",
       "type": "시설이용",
-      "modifiedAt": "20261029084135",
+      "modifiedAt": "20261130083755",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2000008&bnefType=all&svcId=O00007100002",
       "source": "행정안전부 공공서비스(혜택) 정보",
       "eligibilityStatus": "unverified"
@@ -161587,7 +161519,7 @@
       "apply": "방문신청",
       "deadline": "상시신청",
       "type": "기타(교육)",
-      "modifiedAt": "20261106102138",
+      "modifiedAt": "20261130083733",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2000019&bnefType=all&svcId=O00007100003",
       "source": "행정안전부 공공서비스(혜택) 정보",
       "eligibilityStatus": "unverified"
@@ -161621,7 +161553,7 @@
       "apply": "기타 온라인신청",
       "deadline": "상시신청",
       "type": "시설이용",
-      "modifiedAt": "20261029084104",
+      "modifiedAt": "20261130083835",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2000028&bnefType=all&svcId=O00007100006",
       "source": "행정안전부 공공서비스(혜택) 정보",
       "eligibilityStatus": "unverified"
@@ -161638,7 +161570,7 @@
       "apply": "기타 온라인신청||방문신청",
       "deadline": "상시신청",
       "type": "시설이용",
-      "modifiedAt": "20261023101515",
+      "modifiedAt": "20261130084312",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2000051&bnefType=all&svcId=O00007100010",
       "source": "행정안전부 공공서비스(혜택) 정보",
       "eligibilityStatus": "unverified"
@@ -161655,7 +161587,7 @@
       "apply": "기타 온라인신청||방문신청",
       "deadline": "상시신청",
       "type": "시설이용",
-      "modifiedAt": "20261029084125",
+      "modifiedAt": "20261130083803",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2000061&bnefType=all&svcId=O00007100011",
       "source": "행정안전부 공공서비스(혜택) 정보",
       "eligibilityStatus": "unverified"
@@ -161672,7 +161604,7 @@
       "apply": "방문신청",
       "deadline": "상시신청",
       "type": "시설이용",
-      "modifiedAt": "20261106101547",
+      "modifiedAt": "20261130083745",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2000063&bnefType=all&svcId=O00007100012",
       "source": "행정안전부 공공서비스(혜택) 정보",
       "eligibilityStatus": "unverified"
@@ -161689,7 +161621,7 @@
       "apply": "직접입력",
       "deadline": "상시신청",
       "type": "현금(감면)",
-      "modifiedAt": "20261029084029",
+      "modifiedAt": "20261130092526",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2000064&bnefType=all&svcId=O00007100013",
       "source": "행정안전부 공공서비스(혜택) 정보",
       "eligibilityStatus": "unverified"
@@ -161706,7 +161638,7 @@
       "apply": "기타 온라인신청||방문신청",
       "deadline": "상시신청",
       "type": "시설이용",
-      "modifiedAt": "20261029084053",
+      "modifiedAt": "20261130083844",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2000073&bnefType=all&svcId=O00007100014",
       "source": "행정안전부 공공서비스(혜택) 정보",
       "eligibilityStatus": "unverified"
@@ -161723,7 +161655,7 @@
       "apply": "기타 온라인신청||방문신청",
       "deadline": "상시신청",
       "type": "시설이용",
-      "modifiedAt": "20261029084114",
+      "modifiedAt": "20261130083823",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2000075&bnefType=all&svcId=O00007100015",
       "source": "행정안전부 공공서비스(혜택) 정보",
       "eligibilityStatus": "unverified"
@@ -161740,7 +161672,7 @@
       "apply": "기타 온라인신청||방문신청",
       "deadline": "상시신청",
       "type": "시설이용",
-      "modifiedAt": "20261023101319",
+      "modifiedAt": "20261130084403",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2001598&bnefType=all&svcId=O00007100018",
       "source": "행정안전부 공공서비스(혜택) 정보",
       "eligibilityStatus": "unverified"
@@ -161757,7 +161689,7 @@
       "apply": "기타 온라인신청",
       "deadline": "별도의 신청절차가 없음",
       "type": "시설이용",
-      "modifiedAt": "20261029084042",
+      "modifiedAt": "20261130083852",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2002228&bnefType=all&svcId=O00007100019",
       "source": "행정안전부 공공서비스(혜택) 정보",
       "eligibilityStatus": "unverified"
@@ -161774,7 +161706,7 @@
       "apply": "기타 온라인신청||방문신청",
       "deadline": "상시신청",
       "type": "기타",
-      "modifiedAt": "20261023101353",
+      "modifiedAt": "20261130084350",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2112704&bnefType=all&svcId=O00007100020",
       "source": "행정안전부 공공서비스(혜택) 정보",
       "eligibilityStatus": "unverified"
@@ -161791,7 +161723,7 @@
       "apply": "기타 온라인신청||방문신청",
       "deadline": "상시신청",
       "type": "기타",
-      "modifiedAt": "20261023094254",
+      "modifiedAt": "20261130084419",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2112705&bnefType=all&svcId=O00007100021",
       "source": "행정안전부 공공서비스(혜택) 정보",
       "eligibilityStatus": "unverified"
@@ -161808,7 +161740,7 @@
       "apply": "기타 온라인신청||방문신청",
       "deadline": "상시신청",
       "type": "시설이용",
-      "modifiedAt": "20261029083939",
+      "modifiedAt": "20261130084304",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2172516&bnefType=all&svcId=O00007100022",
       "source": "행정안전부 공공서비스(혜택) 정보",
       "eligibilityStatus": "unverified"
@@ -161825,7 +161757,7 @@
       "apply": "기타 온라인신청||방문신청",
       "deadline": "상시신청",
       "type": "시설이용",
-      "modifiedAt": "20261029083952",
+      "modifiedAt": "20261130084247",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2178016&bnefType=all&svcId=O00007100023",
       "source": "행정안전부 공공서비스(혜택) 정보",
       "eligibilityStatus": "unverified"
@@ -162250,7 +162182,7 @@
       "apply": "방문신청",
       "deadline": "상시신청",
       "type": "현금(감면)",
-      "modifiedAt": "20261106152558",
+      "modifiedAt": "20261202142521",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2001588&bnefType=all&svcId=O00008900001",
       "source": "행정안전부 공공서비스(혜택) 정보",
       "eligibilityStatus": "unverified"
@@ -164766,7 +164698,7 @@
       "apply": "기타 온라인신청",
       "deadline": "상시신청",
       "type": "시설이용",
-      "modifiedAt": "20261106143812",
+      "modifiedAt": "20261203172451",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2001334&bnefType=all&svcId=O00021200003",
       "source": "행정안전부 공공서비스(혜택) 정보",
       "eligibilityStatus": "unverified"
@@ -166755,7 +166687,7 @@
       "apply": "방문신청",
       "deadline": "상시신청",
       "type": "시설이용",
-      "modifiedAt": "20261106143705",
+      "modifiedAt": "20261202153046",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2001325&bnefType=all&svcId=O00023800002",
       "source": "행정안전부 공공서비스(혜택) 정보",
       "eligibilityStatus": "unverified"
@@ -168880,7 +168812,7 @@
       "apply": "기타 온라인신청||방문신청",
       "deadline": "상시신청",
       "type": "시설이용",
-      "modifiedAt": "20261106145742",
+      "modifiedAt": "20261207161715",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2001613&bnefType=all&svcId=O00026700005",
       "source": "행정안전부 공공서비스(혜택) 정보",
       "eligibilityStatus": "unverified"
@@ -168914,7 +168846,7 @@
       "apply": "기타 온라인신청",
       "deadline": "상시신청",
       "type": "이용권",
-      "modifiedAt": "20261104181538",
+      "modifiedAt": "20261207161950",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2104443&bnefType=all&svcId=O00026700007",
       "source": "행정안전부 공공서비스(혜택) 정보",
       "eligibilityStatus": "unverified"
@@ -169696,7 +169628,7 @@
       "apply": "방문신청",
       "deadline": "상시신청",
       "type": "현금(감면)",
-      "modifiedAt": "20260814170836",
+      "modifiedAt": "20261201142715",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2001990&bnefType=all&svcId=O00031700001",
       "source": "행정안전부 공공서비스(혜택) 정보",
       "eligibilityStatus": "unverified"
@@ -171096,6 +171028,23 @@
       "eligibilityStatus": "unverified"
     },
     {
+      "id": "gov24:O00043900003",
+      "name": "2026년 경기도 장애인 평생교육이용권 지원(우수이용자[2차] 모집)",
+      "provider": "경기도평생교육진흥원",
+      "providerType": "지방출자_출연기관",
+      "category": "보육·교육",
+      "audience": "< 지원대상 >\r\n ○ 신청자격 : 2026년 경기도 장애인 평생교육이용권 이용자* 로 2026.11.27.(금)까지 이용권 지원금(35만원) 전액을 사용한 자(잔액 0원)  \r\n     - 경기도 장애인 평생교육이용권(1차) 선정자 : '26년 경기도 장애인 평생교육이용권 이용자로 2026. 11. 27.(금)**까지 지원금 전액(35만원) 사용한 자\r\n     - 경기도 장애인 평생교육이용권(추가모집) 선정자 : '26년 경기도 장애인 평생교육이용권 이용자로 2026. 11. 27.(금)**까지 지원금 전액(35만원) 사용한 자\r\n   *  선정 후 카드발급하여 포인트 부여 완료한 자(선정포기자 및 카드 미발급자는 제외), 2026년 우수이용자(1차) 선정자는 제외 \r\n   ** 개인사정 및 수강기관의 사정(폐강, 폐업) 등 어떠한 사유와 관계없이 해당 기한 이후 취소 및 환불로 인한 잔액 보유가 확인된 경우, 전액 미 사용자로 간주하며 우수이용자 신청 및 선정 불가\r\n  ※ 이용자 선정 관련하여 공고문 필히 확인\r\n ○ 지원규모 : 17개 시군 대상, 총 261명 ※ 기초자치단체별 모집규모가 상이(모집인원 확인 필요) / 14개 시군의 경우 예산 소진으로 미모집(미모집 시군구 : 성남, 부천, 남양주, 안산, 평택, 안양, 시흥, 김포, 광주, 광명, 구리, 양평, 여주, 과천)",
+      "criteria": "",
+      "benefit": "< 2026년 경기도 장애인 평생교육이용권 지원(우수이용자[2차] 모집) 개요 >\r\n\r\n○ 신청기간 : 2026. 12. 1.(화) 10:00 ~ 12. 1.(목) 18:00\r\n\r\n○ 신청대상 : 2026년 경기도 장애인 평생교육이용권 이용자* 로 2026.11.27.(금)까지 이용권 지원금(35만원) 전액을 사용한 자(잔액 0원) \r\n     - 경기도 장애인 평생교육이용권(1차) 선정자 : ‘26년 경기도 장애인 평생교육이용권 이용자로 2026. 11. 27.(금)**까지 지원금 전액(35만원) 사용한 자\r\n     - 경기도 장애인 평생교육이용권(추가모집) 선정자 : ‘26년 경기도 장애인 평생교육이용권 이용자로 2026. 11. 27.(금)**까지 지원금 전액(35만원) 사용한 자\r\n   *  선정 후 카드발급하여 포인트 부여 완료한 자(선정포기자 및 카드 미발급자는 제외), 2026년 우수이용자(1차) 선정자는 제외 \r\n   ** 개인사정 및 수강기관의 사정(폐강, 폐업) 등 어떠한 사유와 관계없이 해당 기한 이후 취소 및 환불로 인한 잔액 보유가 확인된 경우, 전액 미 사용자로 간주하며 우수이용자 신청 및 선정 불가\r\n  ※ 이용자 선정 관련하여 공고문 필히 확인(저소득층(기초생활수급자, 차상위계층 순) 우선 선정 후에도 잔여 인원 있을 시 무작위 추첨. 동순위 내에서 초과 신청 시 무작위 추첨 실시)\r\n\r\n○ 신청방법 : 혜택알리미(정부24)를 통한 온라인 신청(http://www.gov.kr)(원칙)*  또는 시·군 방문 신청**\r\n     * 온라인 신청 시 본인인증(공동인증서 등) 절차 필수\r\n     ** 온라인 신청을 원칙으로 하나 중증장애 등으로 온라인 신청이 불가할 경우 기간 내 방문 신청 접수(평일 10:00~18:00, 토·일요일·공휴일·점심시간 제외, 마감 시간 최소 30분 전 방문 신청 권고)\r\n   ※ 신청자가 장애 등으로 신청에 어려움을 겪을 경우, 가족 구성원·보호자·대리인 등이 지원 가능(방문접수 가능 기관 1544-6500 유선 문의, 사전 방문 일정 협의 필요)\r\n   ※ 방문 접수 시 구비서류\r\n  < 본인 방문 시 > 장애인증명서, 신분증(민원인, 원본)\r\n  < 대리인 방문 시 > 장애인증명서, 위임자 신분증(원본), 위임장*, 대리인(피위임자) 신분증(원본)\r\n  * www.lllcard.kr/gyeonggi > 공지사항 > 2026년 경기도 장애인 평생교육이용권 우수이용자(2차) 신청 접수 공고문 내 위임장 서식 활용\r\n\r\n○ 지원내용 : 2026년 시작하는 평생교육강좌 수강료 및 해당 강좌 수강에 필요한 교재비에 사용할 수 있는 평생교육이용권 포인트 추가 지원(1인당 35만원)\r\n  ※ 선정후 NH농협카드(구, 채움카드, 체크/신용 모두 가능)에 포인트 지급 예정 \r\n\r\n○ 사용기관 : 경기도 평생교육이용권 누리집(http://www.lllcard.kr/gyeonggi)에 등록된 기관에서 평생교육 프로그램 수강\r\n  ※ 지역에 관계없이 평생교육 프로그램 수강 가능\r\n\r\n○ 문의사항 : 경기도 평생교육이용권 상담콜센터(1544-6500) / 누리집(www.lllcard.kr/gyeonggi)",
+      "apply": "직접입력",
+      "deadline": "2026.12.01~2026.12.03",
+      "type": "이용권",
+      "modifiedAt": "20261203175900",
+      "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2138326&bnefType=all&svcId=O00043900003",
+      "source": "행정안전부 공공서비스(혜택) 정보",
+      "eligibilityStatus": "unverified"
+    },
+    {
       "id": "gov24:O00044100001",
       "name": "경기도민텃밭(용인흥덕) 경작지 분양 제공",
       "provider": "경기도농수산진흥원",
@@ -171838,7 +171787,7 @@
       "apply": "직접입력",
       "deadline": "상시신청",
       "type": "기타(상담)",
-      "modifiedAt": "20261111092736",
+      "modifiedAt": "20261204110125",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2001379&bnefType=all&svcId=O00045800002",
       "source": "행정안전부 공공서비스(혜택) 정보",
       "eligibilityStatus": "unverified"
@@ -171849,13 +171798,13 @@
       "provider": "재단법인경기도사회서비스원",
       "providerType": "지방출자_출연기관",
       "category": "보호·돌봄",
-      "audience": "경기도민 만40~65세미만  중장년 및 중장년 가족",
+      "audience": "경기도민 40~65세미만  중장년 및 중장년 가족",
       "criteria": "",
       "benefit": "○ 경기도 거주 중장년 대상 심리∙정서지원 전화심리상담, 온라인 심리검사, 찾아가는 집단상담, 사례관리 등 종합적인 마음돌봄 프로그램 진행\r\n - 상담번호 : 031-269-5064 (만40세~65세 미만)",
       "apply": "직접입력",
       "deadline": "상시신청",
       "type": "기타(상담)",
-      "modifiedAt": "20261113165832",
+      "modifiedAt": "20261202141513",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2001380&bnefType=all&svcId=O00045800003",
       "source": "행정안전부 공공서비스(혜택) 정보",
       "eligibilityStatus": "unverified"
@@ -175000,7 +174949,7 @@
       "apply": "기타 온라인신청||방문신청",
       "deadline": "상시신청",
       "type": "시설이용",
-      "modifiedAt": "20261106103602",
+      "modifiedAt": "20261207091747",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2000299&bnefType=all&svcId=O00083900002",
       "source": "행정안전부 공공서비스(혜택) 정보",
       "eligibilityStatus": "unverified"
@@ -176490,13 +176439,13 @@
       "provider": "전남광주통합특별시강진의료원",
       "providerType": "지방출자_출연기관",
       "category": "생활안정",
-      "audience": "○ 국가유공자, 참전유공자, 5·18 민주유공자\r\n\r\n○ 행려사망자\r\n\r\n○ 임직원 및 조합원 그가족 (배우자, 직계존비속)",
+      "audience": "○ 국가유공자, 참전유공자, 5·18 민주유공자\r\n\r\n○ 기초생활수급자\r\n\r\n○ 행려·무연고사망자등",
       "criteria": "",
-      "benefit": "○ 장례식장 이용시 사용료 감면 \r\n - 국가유공자, 참전유공자, 5·18 민주유공자 장례식장  시설사용료 감면 (30%)\r\n - 행려사망자 등 (100%)\r\n - 업무제휴 협약을 통한 임직원 및 조합원 그가족 (배우자, 직계존비속)\r\n - 본인부담 : 20천원",
+      "benefit": "○ 장례식장 이용시 시설사용료 감면 \r\n - 국가유공자, 참전유공자, 5·18 민주유공자 (30%)\r\n - 기초생활수급자 (30%) \r\n - 행려· 무연고사망자 등 (100%)",
       "apply": "방문신청",
       "deadline": "상시신청",
       "type": "시설이용",
-      "modifiedAt": "20261110152514",
+      "modifiedAt": "20261201152502",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2000773&bnefType=all&svcId=O00092900002",
       "source": "행정안전부 공공서비스(혜택) 정보",
       "eligibilityStatus": "unverified"
@@ -183432,7 +183381,7 @@
       "apply": "기타 온라인신청||방문신청",
       "deadline": "상시신청",
       "type": "문화/여가지원||현금(감면)",
-      "modifiedAt": "20261106162024",
+      "modifiedAt": "20261202161252",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=744392&bnefType=all&svcId=SD0000016521",
       "source": "행정안전부 공공서비스(혜택) 정보",
       "eligibilityStatus": "unverified"
